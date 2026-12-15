@@ -1,0 +1,79 @@
+---
+syllabus: Ver.9.1
+card: binary-search
+---
+
+<Talk who="you">
+線形探索は、データが多いと時間がかかりそうですね。
+</Talk>
+
+<Talk who="tsukino">
+そこで**二分探索**です。辞書を引くとき、真ん中あたりを開いて、前か後ろかを決めますよね。あれです。ただし、データが**整列されている**ことが条件です。
+</Talk>
+
+## ■ 二分探索のしくみ
+
+<Flow title="二分探索の手順" steps="真ん中を見る:探す範囲の真ん中の要素と、目的の値を比べる,一致:見つかった,目的の値のほうが小さい:真ん中より前半に範囲をしぼる,目的の値のほうが大きい:真ん中より後半に範囲をしぼる,範囲がなくなる:見つからなかった" />
+
+<Pseudo title="二分探索（data は昇順に整列済み）">
+
+```
+○整数型: binarySearch(整数型の配列: data, 整数型: target)
+  整数型: low ← 1
+  整数型: high ← data の要素数
+  整数型: mid
+  while (low ≦ high)
+    mid ← (low ＋ high) ÷ 2
+    if (data[mid] ＝ target)
+      return mid
+    elseif (data[mid] ＜ target)
+      low ← mid ＋ 1
+    else
+      high ← mid － 1
+    endif
+  endwhile
+  return －1
+```
+
+</Pseudo>
+
+<Trace title="data ← {2, 5, 8, 12, 16, 23, 38}、target ← 23" vars="low,high,mid,data[mid],判定" rows="1,7,4,12,12 ＜ 23 → low ← 5/5,7,6,23,一致 → 6 を返す" />
+
+<Talk who="you">
+2回で見つかりました！
+</Talk>
+
+<Fig name="binsearch-steps" title="二分探索で 23 を探す" />
+
+## ■ 比較回数
+
+<Talk who="tsukino">
+1回比べるごとに、範囲が**半分**になります。だから、データが2倍になっても、比較回数は1回しか増えません。
+</Talk>
+
+| データの個数 | 最大の比較回数（目安） |
+| --- | --- |
+| 7個 | 3回 |
+| 1,000個 | 10回 |
+| 100万個 | 20回 |
+
+<Formula title="二分探索の最大比較回数">
+
+**約 log₂ n 回**（線形探索の n 回に比べて、ずっと少ない）
+
+</Formula>
+
+<Caution>
+
+空欄でよく問われるのは、**low ← mid ＋ 1 と high ← mid － 1** の部分です。「＋1」「－1」を忘れると、同じ範囲をくり返して終わらなくなることがあります。真ん中はもう調べたので、そこを除いた範囲にしぼる、と理解しておきましょう。
+
+</Caution>
+
+<Summary>
+
+- **二分探索**は、**整列済み**のデータで、真ん中と比べて範囲を半分ずつしぼる
+- mid ← (low ＋ high) ÷ 2。小さければ high ← mid － 1、大きければ low ← mid ＋ 1
+- 最大比較回数は約 **log₂ n** 回（1,000個で約10回）
+- 範囲がなくなったら（low ＞ high）見つからなかった
+
+</Summary>

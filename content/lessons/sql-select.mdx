@@ -1,0 +1,92 @@
+---
+syllabus: Ver.9.1
+card: sql-select
+---
+
+<Talk who="you">
+SQLって、データベースに話しかける言葉ですか？
+</Talk>
+
+<Talk who="tsukino">
+そうです。関係データベースを操作するための言語が **SQL** です。今日はいちばん使う「データを取り出す」SELECT文を、条件・並べ替え・集計まで学びます。
+</Talk>
+
+## ■ SELECT 文の基本
+
+<Pseudo title="基本の形">
+
+```
+SELECT 取り出す列 FROM 表 WHERE 条件
+```
+
+</Pseudo>
+
+<Talk who="tsukino">
+次の「社員」表で試してみましょう。
+</Talk>
+
+| 社員番号 | 氏名 | 部署 | 給与 |
+| --- | --- | --- | --- |
+| 1 | 佐藤 | 営業 | 30 |
+| 2 | 鈴木 | 開発 | 35 |
+| 3 | 高橋 | 営業 | 28 |
+| 4 | 田中 | 開発 | 40 |
+
+<Pseudo title="営業部の社員の氏名">
+
+```
+SELECT 氏名 FROM 社員 WHERE 部署 = '営業'
+```
+
+</Pseudo>
+
+<Talk who="you">
+結果は、佐藤と高橋ですね。
+</Talk>
+
+## ■ 条件の書き方
+
+| 書き方 | 意味 |
+| --- | --- |
+| **AND / OR / NOT** | 条件を組み合わせる |
+| **BETWEEN 30 AND 40** | 30以上40以下 |
+| **IN ('営業', '開発')** | いずれかに一致 |
+| **LIKE '佐%'** | 「佐」で始まる（**%** は0文字以上の任意の文字、**_** は任意の1文字） |
+| **IS NULL** | 値が空 |
+
+## ■ 並べ替えと集計
+
+| 句・関数 | 意味 |
+| --- | --- |
+| **ORDER BY 給与 DESC** | 給与の降順（大きい順）に並べる。ASC は昇順 |
+| **COUNT(\*)・SUM・AVG・MAX・MIN** | 件数・合計・平均・最大・最小 |
+| **GROUP BY 部署** | 部署ごとにまとめて集計する |
+| **HAVING** | グループに対する条件 |
+| **DISTINCT** | 重複を除く |
+
+<Pseudo title="部署ごとの平均給与（平均が32を超える部署だけ）">
+
+```
+SELECT 部署, AVG(給与) FROM 社員
+  GROUP BY 部署
+  HAVING AVG(給与) > 32
+```
+
+</Pseudo>
+
+<Calc title="上のSQLの結果" steps="営業：(30 ＋ 28) ÷ 2 ＝ 29 → 条件に合わない / 開発：(35 ＋ 40) ÷ 2 ＝ 37.5 → 条件に合う / 結果：開発 37.5" />
+
+<Caution>
+
+**WHERE は「行」を、HAVING は「グループ」を絞り込みます**。集計関数（AVG など）を使った条件は、WHERE ではなく HAVING に書きます。
+
+</Caution>
+
+<Summary>
+
+- **SELECT 列 FROM 表 WHERE 条件** でデータを取り出す
+- 条件には AND・OR、BETWEEN、IN、LIKE（% と _）、IS NULL が使える
+- **ORDER BY** で並べ替え（DESC は降順）、**GROUP BY** でグループごとに集計
+- 行の条件は **WHERE**、グループの条件は **HAVING**
+
+</Summary>

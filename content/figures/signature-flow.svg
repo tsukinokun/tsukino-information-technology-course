@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" style="max-width:640px">
+<text x="150.0" y="16.0" text-anchor="middle" dominant-baseline="central" class="b">送信者</text>
+<text x="490.0" y="16.0" text-anchor="middle" dominant-baseline="central" class="b">受信者</text>
+<line x1="320.0" y1="10.0" x2="320.0" y2="270.0" class="ln mu d"/>
+<rect x="20.0" y="35.0" width="110.0" height="40.0" rx="6" class="pl"/>
+<text x="75.0" y="55.0" text-anchor="middle" dominant-baseline="central">データ</text>
+<line x1="130.0" y1="55.0" x2="170.0" y2="55.0" class="ln"/>
+<polygon points="170.0,55.0 161.8,58.8 161.8,51.2" class="hd"/>
+<rect x="170.0" y="35.0" width="120.0" height="40.0" rx="6" class="bx"/>
+<text x="230.0" y="55.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">ハッシュ値</text>
+<line x1="230.0" y1="75.0" x2="230.0" y2="115.0" class="ln"/>
+<polygon points="230.0,115.0 226.2,106.8 233.8,106.8" class="hd"/>
+<text x="168.0" y="95.0" text-anchor="middle" dominant-baseline="central" class="s">送信者の秘密鍵で</text>
+<rect x="170.0" y="115.0" width="120.0" height="40.0" rx="6" class="ac"/>
+<text x="230.0" y="135.0" text-anchor="middle" dominant-baseline="central" class="b">署名</text>
+<line x1="130.0" y1="55.0" x2="130.0" y2="55.0" class="ln"/>
+<polygon points="130.0,55.0 121.8,58.8 121.8,51.2" class="hd"/>
+<polyline points="75.0,75.0 75.0,200.0 350.0,200.0" class="ln"/>
+<polygon points="350.0,200.0 341.8,203.8 341.8,196.2" class="hd"/>
+<polyline points="230.0,155.0 230.0,175.0 350.0,175.0" class="ln"/>
+<polygon points="350.0,175.0 341.8,178.8 341.8,171.2" class="hd"/>
+<text x="110.0" y="215.0" text-anchor="middle" dominant-baseline="central" class="s">データと署名をいっしょに送る</text>
+<rect x="350.0" y="160.0" width="100.0" height="30.0" rx="6" class="ac"/>
+<text x="400.0" y="175.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">署名</text>
+<rect x="350.0" y="190.0" width="100.0" height="30.0" rx="6" class="pl"/>
+<text x="400.0" y="205.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">データ</text>
+<line x1="450.0" y1="175.0" x2="500.0" y2="120.0" class="ln"/>
+<polygon points="500.0,120.0 497.3,128.6 491.7,123.5" class="hd"/>
+<text x="420.0" y="128.0" text-anchor="middle" dominant-baseline="central" class="s">送信者の公開鍵で</text>
+<rect x="500.0" y="85.0" width="120.0" height="36.0" rx="6" class="bx"/>
+<text x="560.0" y="103.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">ハッシュ値</text>
+<line x1="450.0" y1="205.0" x2="500.0" y2="240.0" class="ln"/>
+<polygon points="500.0,240.0 491.1,238.4 495.5,232.2" class="hd"/>
+<text x="495.0" y="214.5" text-anchor="middle" dominant-baseline="central" class="s">計算</text>
+<rect x="500.0" y="225.0" width="120.0" height="36.0" rx="6" class="bx"/>
+<text x="560.0" y="243.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">ハッシュ値</text>
+<text x="560.0" y="164.2" text-anchor="middle" dominant-baseline="central" class="g" style="font-size:12px">一致すれば</text>
+<text x="560.0" y="179.8" text-anchor="middle" dominant-baseline="central" class="g" style="font-size:12px">本人・改ざんなし</text>
+</svg>

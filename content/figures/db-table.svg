@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 230" style="max-width:640px">
+<rect x="70.0" y="40.0" width="110.0" height="34.0" rx="0" class="ac"/>
+<text x="125.0" y="57.0" text-anchor="middle" dominant-baseline="central" class="b">社員番号</text>
+<rect x="180.0" y="40.0" width="130.0" height="34.0" rx="0" class="ac"/>
+<text x="245.0" y="57.0" text-anchor="middle" dominant-baseline="central" class="b">氏名</text>
+<rect x="310.0" y="40.0" width="110.0" height="34.0" rx="0" class="ac"/>
+<text x="365.0" y="57.0" text-anchor="middle" dominant-baseline="central" class="b">部署コード</text>
+<rect x="70.0" y="74.0" width="110.0" height="34.0" rx="0" class="pl"/>
+<text x="125.0" y="91.0" text-anchor="middle" dominant-baseline="central">1001</text>
+<rect x="180.0" y="74.0" width="130.0" height="34.0" rx="0" class="pl"/>
+<text x="245.0" y="91.0" text-anchor="middle" dominant-baseline="central">月野 ゆい</text>
+<rect x="310.0" y="74.0" width="110.0" height="34.0" rx="0" class="pl"/>
+<text x="365.0" y="91.0" text-anchor="middle" dominant-baseline="central">D01</text>
+<rect x="70.0" y="108.0" width="110.0" height="34.0" rx="0" class="wn"/>
+<text x="125.0" y="125.0" text-anchor="middle" dominant-baseline="central">1002</text>
+<rect x="180.0" y="108.0" width="130.0" height="34.0" rx="0" class="wn"/>
+<text x="245.0" y="125.0" text-anchor="middle" dominant-baseline="central">星川 りく</text>
+<rect x="310.0" y="108.0" width="110.0" height="34.0" rx="0" class="wn"/>
+<text x="365.0" y="125.0" text-anchor="middle" dominant-baseline="central">D02</text>
+<rect x="70.0" y="142.0" width="110.0" height="34.0" rx="0" class="pl"/>
+<text x="125.0" y="159.0" text-anchor="middle" dominant-baseline="central">1003</text>
+<rect x="180.0" y="142.0" width="130.0" height="34.0" rx="0" class="pl"/>
+<text x="245.0" y="159.0" text-anchor="middle" dominant-baseline="central">空野 はる</text>
+<rect x="310.0" y="142.0" width="110.0" height="34.0" rx="0" class="pl"/>
+<text x="365.0" y="159.0" text-anchor="middle" dominant-baseline="central">D01</text>
+<text x="125.0" y="20.0" text-anchor="middle" dominant-baseline="central" class="g">主キー</text>
+<rect x="70.0" y="40.0" width="110.0" height="136.0" rx="0" class="nf"/>
+<line x1="445.0" y1="125.0" x2="425.0" y2="125.0" class="ln"/>
+<polygon points="425.0,125.0 433.2,121.2 433.2,128.8" class="hd"/>
+<text x="450.0" y="125.0" text-anchor="start" dominant-baseline="central" class="s">行（タプル・レコード）</text>
+<polyline points="245.0,190.0 245.0,178.0" class="ln"/>
+<polygon points="245.0,178.0 248.8,186.2 241.2,186.2" class="hd"/>
+<text x="245.0" y="205.0" text-anchor="middle" dominant-baseline="central" class="s">列（属性・フィールド）</text>
+<text x="370.0" y="20.0" text-anchor="middle" dominant-baseline="central" class="s">表＝関係（リレーション）</text>
+<line x1="445.0" y1="57.0" x2="425.0" y2="57.0" class="ln"/>
+<polygon points="425.0,57.0 433.2,53.2 433.2,60.8" class="hd"/>
+<text x="450.0" y="57.0" text-anchor="start" dominant-baseline="central" class="s">外部キー</text>
+<text x="450.0" y="75.0" text-anchor="start" dominant-baseline="central" class="s" style="font-size:11px">部署の表の主キーを参照</text>
+</svg>

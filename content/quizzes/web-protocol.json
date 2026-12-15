@@ -1,0 +1,7 @@
+{"questions":[
+{"q":"HTTPのステータスコード 404 の意味はどれ？","choices":["要求されたページが見つからない","正常に処理された","サーバ内部でエラーが起きた","別の場所に移動した"],"answer":0,"explanation":"404はNot Found（見つからない）です。200は成功、500はサーバエラーです。"},
+{"q":"Webサーバがブラウザに小さなデータを保存させ、次のアクセスで送り返させることで利用者を識別するしくみはどれ？","choices":["Cookie","DNS","CSS","FTP"],"answer":0,"explanation":"Cookieを使って、ステートレスなHTTPでもセッションを管理します。"},
+{"q":"HTTPの通信を TLS で暗号化したプロトコルはどれ？","choices":["HTTPS","FTP","SMTP","SSH"],"answer":0,"explanation":"HTTPをTLSで暗号化したものがHTTPSです。"},
+{"q":"Webページの見た目（色や配置）を指定するための言語はどれ？","choices":["CSS","HTML","SQL","XML"],"answer":0,"explanation":"構造はHTML、見た目はCSSで指定します。"},
+{"q":"URL「https://www.example.co.jp/news/index.html」のうち、ホスト名にあたる部分はどれ？","choices":["www.example.co.jp","https","/news/index.html","index.html"],"answer":0,"explanation":"httpsはスキーム、www.example.co.jpはホスト名、/news/index.htmlはパスです。"}
+]}

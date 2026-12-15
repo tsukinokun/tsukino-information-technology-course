@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 230" style="max-width:640px">
+<text x="160.0" y="20.0" text-anchor="middle" dominant-baseline="central" class="b">デュアルシステム</text>
+<rect x="30.0" y="50.0" width="110.0" height="50.0" rx="6" class="ac"/>
+<text x="85.0" y="67.0" text-anchor="middle" dominant-baseline="central">システム1</text>
+<text x="85.0" y="86.0" text-anchor="middle" dominant-baseline="central" class="s">処理中</text>
+<rect x="180.0" y="50.0" width="110.0" height="50.0" rx="6" class="ac"/>
+<text x="235.0" y="67.0" text-anchor="middle" dominant-baseline="central">システム2</text>
+<text x="235.0" y="86.0" text-anchor="middle" dominant-baseline="central" class="s">同じ処理中</text>
+<line x1="140.0" y1="75.0" x2="180.0" y2="75.0" class="ln"/>
+<polygon points="180.0,75.0 171.8,78.8 171.8,71.2" class="hd"/>
+<polygon points="140.0,75.0 148.2,71.2 148.2,78.8" class="hd"/>
+<rect x="85.0" y="140.0" width="150.0" height="44.0" rx="6" class="pl"/>
+<text x="160.0" y="162.0" text-anchor="middle" dominant-baseline="central">結果を照合</text>
+<line x1="85.0" y1="100.0" x2="130.0" y2="140.0" class="ln"/>
+<polygon points="130.0,140.0 121.4,137.4 126.4,131.7" class="hd"/>
+<line x1="235.0" y1="100.0" x2="190.0" y2="140.0" class="ln"/>
+<polygon points="190.0,140.0 193.6,131.7 198.6,137.4" class="hd"/>
+<text x="160.0" y="210.0" text-anchor="middle" dominant-baseline="central" class="s">2組とも働き、結果を比べる</text>
+<line x1="320.0" y1="15.0" x2="320.0" y2="215.0" class="ln mu"/>
+<text x="480.0" y="20.0" text-anchor="middle" dominant-baseline="central" class="b">デュプレックスシステム</text>
+<rect x="350.0" y="50.0" width="110.0" height="50.0" rx="6" class="ac"/>
+<text x="405.0" y="67.0" text-anchor="middle" dominant-baseline="central">主系</text>
+<text x="405.0" y="86.0" text-anchor="middle" dominant-baseline="central" class="s">本番の処理</text>
+<rect x="500.0" y="50.0" width="110.0" height="50.0" rx="6" class="bx"/>
+<text x="555.0" y="67.0" text-anchor="middle" dominant-baseline="central">待機系</text>
+<text x="555.0" y="86.0" text-anchor="middle" dominant-baseline="central" class="s">控えている</text>
+<rect x="350.0" y="140.0" width="110.0" height="44.0" rx="6" class="ng"/>
+<text x="405.0" y="162.0" text-anchor="middle" dominant-baseline="central" class="r">故障！</text>
+<line x1="405.0" y1="100.0" x2="405.0" y2="140.0" class="ln rd"/>
+<polygon points="405.0,140.0 401.2,131.8 408.8,131.8" class="hd rd"/>
+<polyline points="460.0,162.0 555.0,162.0 555.0,100.0" class="ln gr"/>
+<polygon points="555.0,100.0 558.8,108.2 551.2,108.2" class="hd gr"/>
+<text x="555.0" y="182.0" text-anchor="middle" dominant-baseline="central" class="g">切り替えて引き継ぐ</text>
+<text x="480.0" y="210.0" text-anchor="middle" dominant-baseline="central" class="s" style="font-size:11px">ホットスタンバイ（速い）／コールドスタンバイ（遅い）</text>
+</svg>

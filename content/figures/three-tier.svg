@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 190" style="max-width:640px">
+<rect x="15.0" y="30.0" width="185.0" height="70.0" rx="6" class="bx"/>
+<text x="107.5" y="57.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:13px">プレゼンテーション層</text>
+<text x="107.5" y="76.0" text-anchor="middle" dominant-baseline="central" class="s">画面の表示・入力</text>
+<rect x="37.0" y="125.0" width="140.0" height="40.0" rx="6" class="pl"/>
+<text x="107.0" y="145.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">ブラウザ</text>
+<line x1="107.0" y1="100.0" x2="107.0" y2="125.0" class="ln mu"/>
+<rect x="230.0" y="30.0" width="185.0" height="70.0" rx="6" class="ac"/>
+<text x="322.5" y="57.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:13px">ファンクション層</text>
+<text x="322.5" y="76.0" text-anchor="middle" dominant-baseline="central" class="s">業務の処理</text>
+<rect x="252.0" y="125.0" width="140.0" height="40.0" rx="6" class="pl"/>
+<text x="322.0" y="145.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">アプリケーションサーバ</text>
+<line x1="322.0" y1="100.0" x2="322.0" y2="125.0" class="ln mu"/>
+<rect x="445.0" y="30.0" width="185.0" height="70.0" rx="6" class="bx"/>
+<text x="537.5" y="57.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:13px">データベースアクセス層</text>
+<text x="537.5" y="76.0" text-anchor="middle" dominant-baseline="central" class="s">データの保存・取出し</text>
+<rect x="467.0" y="125.0" width="140.0" height="40.0" rx="6" class="pl"/>
+<text x="537.0" y="145.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">データベースサーバ</text>
+<line x1="537.0" y1="100.0" x2="537.0" y2="125.0" class="ln mu"/>
+<line x1="200.0" y1="55.0" x2="230.0" y2="55.0" class="ln"/>
+<polygon points="230.0,55.0 221.8,58.8 221.8,51.2" class="hd"/>
+<line x1="230.0" y1="75.0" x2="200.0" y2="75.0" class="ln"/>
+<polygon points="200.0,75.0 208.2,71.2 208.2,78.8" class="hd"/>
+<line x1="415.0" y1="55.0" x2="445.0" y2="55.0" class="ln"/>
+<polygon points="445.0,55.0 436.8,58.8 436.8,51.2" class="hd"/>
+<line x1="445.0" y1="75.0" x2="415.0" y2="75.0" class="ln"/>
+<polygon points="415.0,75.0 423.2,71.2 423.2,78.8" class="hd"/>
+</svg>

@@ -1,0 +1,7 @@
+{"questions":[
+{"q":"表を作成するSQL文はどれ？","choices":["CREATE TABLE","INSERT INTO","SELECT","GRANT"],"answer":0,"explanation":"表の定義（DDL）は CREATE TABLE で行います。"},
+{"q":"SQLのうち、INSERT・UPDATE・DELETE が属する分類はどれ？","choices":["DML（データ操作言語）","DDL（データ定義言語）","DCL（データ制御言語）","HTML"],"answer":0,"explanation":"データを操作する文はDMLに属します。"},
+{"q":"利用者に表へのアクセス権限を与えるSQL文はどれ？","choices":["GRANT","REVOKE","COMMIT","CREATE VIEW"],"answer":0,"explanation":"権限を与えるのがGRANT、取り消すのがREVOKEです。"},
+{"q":"ビューの説明として正しいものはどれ？","choices":["SELECT文の結果を表のように扱える仮想の表で、見せる列を絞ることができる","データを物理的にコピーして保存した別の表","表を削除するための命令","主キーを自動で作成する機能"],"answer":0,"explanation":"ビューは仮想の表です。必要な列だけを見せることでセキュリティにも役立ちます。"},
+{"q":"「UPDATE 社員 SET 給与 = 給与 + 2」をWHERE句なしで実行するとどうなる？","choices":["社員表のすべての行の給与が2増える","最初の1行だけ給与が2増える","エラーになり何も起きない","給与が2の行だけが更新される"],"answer":0,"explanation":"WHEREがないと全行が対象になります。書き忘れには十分注意しましょう。"}
+]}

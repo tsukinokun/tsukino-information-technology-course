@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 190" style="max-width:640px">
+<rect x="20.0" y="20.0" width="190.0" height="110.0" rx="6" class="bx"/>
+<text x="115.0" y="48.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:18px">知識</text>
+<text x="115.0" y="78.0" text-anchor="middle" dominant-baseline="central">知っているもの</text>
+<text x="115.0" y="105.0" text-anchor="middle" dominant-baseline="central" class="s">パスワード・PIN・秘密の質問</text>
+<rect x="230.0" y="20.0" width="190.0" height="110.0" rx="6" class="ac"/>
+<text x="325.0" y="48.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:18px">所持</text>
+<text x="325.0" y="78.0" text-anchor="middle" dominant-baseline="central">持っているもの</text>
+<text x="325.0" y="105.0" text-anchor="middle" dominant-baseline="central" class="s">ICカード・スマートフォン</text>
+<rect x="440.0" y="20.0" width="190.0" height="110.0" rx="6" class="bx"/>
+<text x="535.0" y="48.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:18px">生体</text>
+<text x="535.0" y="78.0" text-anchor="middle" dominant-baseline="central">本人の体の特徴</text>
+<text x="535.0" y="105.0" text-anchor="middle" dominant-baseline="central" class="s">指紋・顔・静脈</text>
+<text x="320.0" y="160.0" text-anchor="middle" dominant-baseline="central" class="g">ちがう要素を2つ以上組み合わせる ＝ 多要素認証</text>
+<text x="320.0" y="182.0" text-anchor="middle" dominant-baseline="central" class="s">（パスワード＋秘密の質問は、どちらも知識なので多要素ではない）</text>
+</svg>

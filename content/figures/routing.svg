@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" style="max-width:640px">
+<rect x="20.0" y="90.0" width="130.0" height="50.0" rx="6" class="pl"/>
+<text x="85.0" y="115.0" text-anchor="middle" dominant-baseline="central" class="m" style="font-size:12px">192.168.1.0/24</text>
+<rect x="230.0" y="90.0" width="100.0" height="50.0" rx="6" class="ac"/>
+<text x="280.0" y="115.0" text-anchor="middle" dominant-baseline="central" class="b">ルータA</text>
+<rect x="430.0" y="20.0" width="100.0" height="44.0" rx="6" class="bx"/>
+<text x="480.0" y="42.0" text-anchor="middle" dominant-baseline="central">ルータB</text>
+<rect x="430.0" y="170.0" width="100.0" height="44.0" rx="6" class="bx"/>
+<text x="480.0" y="192.0" text-anchor="middle" dominant-baseline="central">ルータC</text>
+<rect x="560.0" y="20.0" width="70.0" height="44.0" rx="6" class="pl"/>
+<text x="595.0" y="42.0" text-anchor="middle" dominant-baseline="central" class="m" style="font-size:10px">10.0.0.0/8</text>
+<rect x="560.0" y="170.0" width="70.0" height="44.0" rx="6" class="pl"/>
+<text x="595.0" y="192.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">外部</text>
+<line x1="150.0" y1="115.0" x2="230.0" y2="115.0" class="ln"/>
+<line x1="330.0" y1="105.0" x2="430.0" y2="42.0" class="ln"/>
+<line x1="330.0" y1="125.0" x2="430.0" y2="192.0" class="ln"/>
+<line x1="530.0" y1="42.0" x2="560.0" y2="42.0" class="ln"/>
+<line x1="530.0" y1="192.0" x2="560.0" y2="192.0" class="ln"/>
+<rect x="20.0" y="160.0" width="120.0" height="20.0" rx="0" class="ac"/>
+<text x="80.0" y="170.0" text-anchor="middle" dominant-baseline="central" class="b">宛先</text>
+<rect x="140.0" y="160.0" width="80.0" height="20.0" rx="0" class="ac"/>
+<text x="180.0" y="170.0" text-anchor="middle" dominant-baseline="central" class="b">次に渡す先</text>
+<rect x="20.0" y="180.0" width="120.0" height="20.0" rx="0" class="pl"/>
+<text x="80.0" y="190.0" text-anchor="middle" dominant-baseline="central" class="m">192.168.1.0/24</text>
+<rect x="140.0" y="180.0" width="80.0" height="20.0" rx="0" class="pl"/>
+<text x="180.0" y="190.0" text-anchor="middle" dominant-baseline="central" class="m">直接</text>
+<rect x="20.0" y="200.0" width="120.0" height="20.0" rx="0" class="pl"/>
+<text x="80.0" y="210.0" text-anchor="middle" dominant-baseline="central" class="m">10.0.0.0/8</text>
+<rect x="140.0" y="200.0" width="80.0" height="20.0" rx="0" class="pl"/>
+<text x="180.0" y="210.0" text-anchor="middle" dominant-baseline="central" class="m">ルータB</text>
+<rect x="20.0" y="220.0" width="120.0" height="20.0" rx="0" class="pl"/>
+<text x="80.0" y="230.0" text-anchor="middle" dominant-baseline="central" class="m">それ以外</text>
+<rect x="140.0" y="220.0" width="80.0" height="20.0" rx="0" class="pl"/>
+<text x="180.0" y="230.0" text-anchor="middle" dominant-baseline="central" class="m">ルータC</text>
+<text x="20.0" y="152.0" text-anchor="start" dominant-baseline="central" class="s">ルータAのルーティングテーブル</text>
+</svg>

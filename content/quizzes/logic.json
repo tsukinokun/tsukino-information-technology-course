@@ -1,0 +1,7 @@
+{"questions":[
+{"q":"2つの入力が両方とも1のときだけ結果が1になる論理演算はどれ？","choices":["AND","OR","XOR","NOR"],"answer":0,"explanation":"AND（論理積）は両方が1のときだけ1です。"},
+{"q":"2つの入力が異なるときに結果が1になる論理演算はどれ？","choices":["XOR","AND","OR","NAND"],"answer":0,"explanation":"XOR（排他的論理和）は、入力が違うときに1になります。"},
+{"q":"ド・モルガンの法則として正しいものはどれ？","choices":["NOT（A AND B）＝（NOT A）OR（NOT B）","NOT（A AND B）＝（NOT A）AND（NOT B）","NOT（A OR B）＝（NOT A）OR（NOT B）","NOT（A OR B）＝ A AND B"],"answer":0,"explanation":"全体を否定すると、ANDとORが入れ替わり、それぞれが否定されます。"},
+{"q":"ビット列 `10110110` と `00001111` の AND をとった結果はどれ？","choices":["00000110","10111111","10110000","10111001"],"answer":0,"explanation":"ANDは両方1の桁だけ1になります。下位4ビット 0110 だけが残り、00000110 です。"},
+{"q":"ビット列の特定の桁だけを反転させたいとき、反転したい桁を1にしたマスクと組み合わせる演算はどれ？","choices":["XOR","AND","OR","NOT"],"answer":0,"explanation":"XORは1と組み合わせると反転、0と組み合わせるとそのままです。"}
+]}

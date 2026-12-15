@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 210" style="max-width:640px">
+<rect x="20.0" y="70.0" width="110.0" height="70.0" rx="6" class="bx"/>
+<text x="75.0" y="105.0" text-anchor="middle" dominant-baseline="central" class="b">CPU</text>
+<rect x="250.0" y="70.0" width="130.0" height="70.0" rx="6" class="ac"/>
+<text x="315.0" y="97.0" text-anchor="middle" dominant-baseline="central">キャッシュ</text>
+<text x="315.0" y="116.0" text-anchor="middle" dominant-baseline="central" class="s">小さく速い</text>
+<rect x="500.0" y="70.0" width="120.0" height="70.0" rx="6" class="bx"/>
+<text x="560.0" y="97.0" text-anchor="middle" dominant-baseline="central">主記憶</text>
+<text x="560.0" y="116.0" text-anchor="middle" dominant-baseline="central" class="s">大きく遅い</text>
+<line x1="130.0" y1="95.0" x2="250.0" y2="95.0" class="ln"/>
+<polygon points="250.0,95.0 241.8,98.8 241.8,91.2" class="hd"/>
+<text x="190.0" y="83.0" text-anchor="middle" dominant-baseline="central" class="s">読みたい</text>
+<line x1="250.0" y1="118.0" x2="130.0" y2="118.0" class="ln gr"/>
+<polygon points="130.0,118.0 138.2,114.2 138.2,121.8" class="hd gr"/>
+<text x="190.0" y="132.0" text-anchor="middle" dominant-baseline="central" class="g">ヒット：すぐ返す</text>
+<line x1="380.0" y1="95.0" x2="500.0" y2="95.0" class="ln am"/>
+<polygon points="500.0,95.0 491.8,98.8 491.8,91.2" class="hd am"/>
+<text x="440.0" y="83.0" text-anchor="middle" dominant-baseline="central" class="s">ミス：取りに行く</text>
+<line x1="500.0" y1="118.0" x2="380.0" y2="118.0" class="ln am"/>
+<polygon points="380.0,118.0 388.2,114.2 388.2,121.8" class="hd am"/>
+<text x="440.0" y="132.0" text-anchor="middle" dominant-baseline="central" class="s">コピーして残す</text>
+<text x="320.0" y="185.0" text-anchor="middle" dominant-baseline="central" class="s">実効アクセス時間 ＝ ヒット率 × キャッシュ ＋（1 － ヒット率）× 主記憶</text>
+</svg>

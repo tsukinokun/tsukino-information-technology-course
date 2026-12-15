@@ -2412,3 +2412,116 @@ code {
   color: var(--ok);
   border-color: var(--ok);
 }
+
+/* 図版（<Fig>）：SVG はクラスで色を決め、ライト・ダークの両方に追従する */
+.fig-svg {
+  overflow-x: auto; /* スマートフォンでは横にスクロールして読む */
+}
+.fig-svg svg {
+  min-width: 520px;
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0 auto;
+  font-family: var(--font-body);
+}
+.fig-img {
+  display: block;
+  max-width: 100%;
+  margin: 0 auto;
+  border-radius: 3px;
+}
+.fig-credit {
+  font-size: 12px;
+}
+.fig-svg text {
+  fill: var(--text);
+  font-size: 14px;
+}
+.fig-svg text.s {
+  fill: var(--muted);
+  font-size: 12px;
+}
+.fig-svg text.b {
+  font-weight: 700;
+}
+.fig-svg text.m {
+  font-family: var(--font-mono);
+}
+.fig-svg text.g {
+  fill: var(--ok);
+  font-weight: 700;
+}
+.fig-svg text.r {
+  fill: var(--ng);
+  font-weight: 700;
+}
+.fig-svg .bx {
+  fill: var(--surface-2);
+  stroke: var(--muted);
+  stroke-width: 1.5;
+}
+.fig-svg .ac {
+  fill: var(--gold-soft);
+  stroke: var(--gold);
+  stroke-width: 2;
+}
+.fig-svg .wn {
+  fill: color-mix(in srgb, var(--amber) 18%, var(--surface));
+  stroke: var(--amber);
+  stroke-width: 2;
+}
+.fig-svg .ng {
+  fill: color-mix(in srgb, var(--ng) 14%, var(--surface));
+  stroke: var(--ng);
+  stroke-width: 2;
+}
+.fig-svg .pl {
+  fill: var(--surface);
+  stroke: var(--muted);
+  stroke-width: 1.5;
+}
+.fig-svg .nf {
+  fill: none;
+  stroke: var(--muted);
+  stroke-width: 1.5;
+}
+.fig-svg .ln {
+  fill: none;
+  stroke: var(--text);
+  stroke-width: 1.6;
+}
+.fig-svg .ln.d {
+  stroke-dasharray: 5 4;
+}
+.fig-svg .ln.gr {
+  stroke: var(--ok);
+  stroke-width: 2.4;
+}
+.fig-svg .ln.am {
+  stroke: var(--amber);
+  stroke-width: 2.4;
+}
+.fig-svg .ln.rd {
+  stroke: var(--ng);
+  stroke-width: 2.4;
+}
+.fig-svg .ln.mu {
+  stroke: var(--muted);
+  stroke-width: 1;
+}
+.fig-svg .hd {
+  fill: var(--text);
+}
+.fig-svg .hd.gr {
+  fill: var(--ok);
+}
+.fig-svg .hd.am {
+  fill: var(--amber);
+}
+.fig-svg .hd.rd {
+  fill: var(--ng);
+}
+.fig-svg .dot {
+  fill: var(--text);
+}

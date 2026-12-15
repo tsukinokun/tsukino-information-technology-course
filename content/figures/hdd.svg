@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" style="max-width:640px">
+<circle cx="150.0" cy="140.0" r="120" class="bx"/>
+<circle cx="150.0" cy="140.0" r="100" class="nf"/>
+<circle cx="150.0" cy="140.0" r="80" class="nf"/>
+<circle cx="150.0" cy="140.0" r="60" class="nf"/>
+<circle cx="150.0" cy="140.0" r="40" class="nf"/>
+<path d="M226.6,75.7 A100,100 0 0 1 249.6,131.3 L229.7,133.0 A80,80 0 0 0 211.3,88.6 Z" class="ac"/>
+<circle cx="150.0" cy="140.0" r="14" class="pl"/>
+<line x1="330.0" y1="40.0" x2="233.4" y2="106.3" class="ln am"/>
+<circle cx="330.0" cy="40.0" r="8" class="wn"/>
+<circle cx="233.4" cy="106.3" r="4" class="wn"/>
+<path d="M40.0,230.0 Q20.0,140.0 50.0,60.0" class="ln"/>
+<polygon points="50.0,60.0 50.7,69.0 43.6,66.3" class="hd"/>
+<text x="14.0" y="150.0" text-anchor="middle" dominant-baseline="central" class="s">回転</text>
+<text x="400.0" y="30.0" text-anchor="start" dominant-baseline="central" class="s">ヘッド（アーム）</text>
+<line x1="395.0" y1="30.0" x2="340.0" y2="38.0" class="ln"/>
+<polygon points="340.0,38.0 347.5,33.1 348.6,40.6" class="hd"/>
+<text x="400.0" y="75.0" text-anchor="start" dominant-baseline="central" class="s">セクタ：読み書きの最小単位</text>
+<line x1="395.0" y1="75.0" x2="236.0" y2="96.0" class="ln"/>
+<polygon points="236.0,96.0 243.6,91.2 244.6,98.7" class="hd"/>
+<text x="400.0" y="120.0" text-anchor="start" dominant-baseline="central" class="s">トラック：同心円の記録の道</text>
+<line x1="395.0" y1="120.0" x2="248.0" y2="152.0" class="ln"/>
+<polygon points="248.0,152.0 255.2,146.5 256.8,154.0" class="hd"/>
+<rect x="380.0" y="160.0" width="240.0" height="100.0" rx="6" class="pl"/>
+<text x="500.0" y="180.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:13px">平均アクセス時間</text>
+<text x="500.0" y="205.0" text-anchor="middle" dominant-baseline="central" class="s">シーク時間（ヘッドを動かす）</text>
+<text x="500.0" y="225.0" text-anchor="middle" dominant-baseline="central" class="s">＋ 平均回転待ち時間（半回転）</text>
+<text x="500.0" y="245.0" text-anchor="middle" dominant-baseline="central" class="s">＋ データ転送時間</text>
+</svg>

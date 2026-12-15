@@ -1,6 +1,7 @@
 import { isValidElement, type ReactNode } from "react";
 import { TeacherFace } from "./Teacher";
 import { Parties, Timeline, Flow, Compare } from "./Diagram";
+import { Fig } from "./Fig";
 
 // レッスン本文 (MDX) で使える部品。
 
@@ -249,4 +250,5 @@ export const mdxComponents = {
   Timeline,
   Flow,
   Compare,
+  Fig,
 };

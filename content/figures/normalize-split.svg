@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" style="max-width:640px">
+<text x="20.0" y="18.0" text-anchor="start" dominant-baseline="central" class="b" style="font-size:13px">正規化する前（1つの表）</text>
+<rect x="20.0" y="30.0" width="70.0" height="26.0" rx="0" class="ac"/>
+<text x="55.0" y="43.0" text-anchor="middle" dominant-baseline="central" class="b">注文番号</text>
+<rect x="90.0" y="30.0" width="60.0" height="26.0" rx="0" class="ac"/>
+<text x="120.0" y="43.0" text-anchor="middle" dominant-baseline="central" class="b">顧客名</text>
+<rect x="150.0" y="30.0" width="75.0" height="26.0" rx="0" class="ac"/>
+<text x="187.5" y="43.0" text-anchor="middle" dominant-baseline="central" class="b">顧客住所</text>
+<rect x="225.0" y="30.0" width="70.0" height="26.0" rx="0" class="ac"/>
+<text x="260.0" y="43.0" text-anchor="middle" dominant-baseline="central" class="b">商品名</text>
+<rect x="295.0" y="30.0" width="50.0" height="26.0" rx="0" class="ac"/>
+<text x="320.0" y="43.0" text-anchor="middle" dominant-baseline="central" class="b">単価</text>
+<rect x="345.0" y="30.0" width="45.0" height="26.0" rx="0" class="ac"/>
+<text x="367.5" y="43.0" text-anchor="middle" dominant-baseline="central" class="b">数量</text>
+<rect x="20.0" y="56.0" width="70.0" height="26.0" rx="0" class="pl"/>
+<text x="55.0" y="69.0" text-anchor="middle" dominant-baseline="central">1</text>
+<rect x="90.0" y="56.0" width="60.0" height="26.0" rx="0" class="wn"/>
+<text x="120.0" y="69.0" text-anchor="middle" dominant-baseline="central">月野</text>
+<rect x="150.0" y="56.0" width="75.0" height="26.0" rx="0" class="wn"/>
+<text x="187.5" y="69.0" text-anchor="middle" dominant-baseline="central">東京</text>
+<rect x="225.0" y="56.0" width="70.0" height="26.0" rx="0" class="pl"/>
+<text x="260.0" y="69.0" text-anchor="middle" dominant-baseline="central">ペン</text>
+<rect x="295.0" y="56.0" width="50.0" height="26.0" rx="0" class="pl"/>
+<text x="320.0" y="69.0" text-anchor="middle" dominant-baseline="central">100</text>
+<rect x="345.0" y="56.0" width="45.0" height="26.0" rx="0" class="pl"/>
+<text x="367.5" y="69.0" text-anchor="middle" dominant-baseline="central">3</text>
+<rect x="20.0" y="82.0" width="70.0" height="26.0" rx="0" class="pl"/>
+<text x="55.0" y="95.0" text-anchor="middle" dominant-baseline="central">2</text>
+<rect x="90.0" y="82.0" width="60.0" height="26.0" rx="0" class="wn"/>
+<text x="120.0" y="95.0" text-anchor="middle" dominant-baseline="central">月野</text>
+<rect x="150.0" y="82.0" width="75.0" height="26.0" rx="0" class="wn"/>
+<text x="187.5" y="95.0" text-anchor="middle" dominant-baseline="central">東京</text>
+<rect x="225.0" y="82.0" width="70.0" height="26.0" rx="0" class="pl"/>
+<text x="260.0" y="95.0" text-anchor="middle" dominant-baseline="central">ノート</text>
+<rect x="295.0" y="82.0" width="50.0" height="26.0" rx="0" class="pl"/>
+<text x="320.0" y="95.0" text-anchor="middle" dominant-baseline="central">200</text>
+<rect x="345.0" y="82.0" width="45.0" height="26.0" rx="0" class="pl"/>
+<text x="367.5" y="95.0" text-anchor="middle" dominant-baseline="central">1</text>
+<text x="400.0" y="82.0" text-anchor="start" dominant-baseline="central" class="s">← 顧客の住所がくり返し入る</text>
+<line x1="200.0" y1="115.0" x2="200.0" y2="145.0" class="ln"/>
+<polygon points="200.0,145.0 196.2,136.8 203.8,136.8" class="hd"/>
+<text x="230.0" y="130.0" text-anchor="middle" dominant-baseline="central" class="s">分ける</text>
+<text x="20.0" y="160.0" text-anchor="start" dominant-baseline="central" class="b" style="font-size:13px">正規化したあと</text>
+<rect x="20.0" y="172.0" width="70.0" height="26.0" rx="0" class="ac"/>
+<text x="55.0" y="185.0" text-anchor="middle" dominant-baseline="central" class="b">注文番号</text>
+<rect x="90.0" y="172.0" width="70.0" height="26.0" rx="0" class="ac"/>
+<text x="125.0" y="185.0" text-anchor="middle" dominant-baseline="central" class="b">顧客番号</text>
+<rect x="160.0" y="172.0" width="70.0" height="26.0" rx="0" class="ac"/>
+<text x="195.0" y="185.0" text-anchor="middle" dominant-baseline="central" class="b">商品番号</text>
+<rect x="230.0" y="172.0" width="45.0" height="26.0" rx="0" class="ac"/>
+<text x="252.5" y="185.0" text-anchor="middle" dominant-baseline="central" class="b">数量</text>
+<rect x="20.0" y="198.0" width="70.0" height="26.0" rx="0" class="pl"/>
+<text x="55.0" y="211.0" text-anchor="middle" dominant-baseline="central">1</text>
+<rect x="90.0" y="198.0" width="70.0" height="26.0" rx="0" class="pl"/>
+<text x="125.0" y="211.0" text-anchor="middle" dominant-baseline="central">C1</text>
+<rect x="160.0" y="198.0" width="70.0" height="26.0" rx="0" class="pl"/>
+<text x="195.0" y="211.0" text-anchor="middle" dominant-baseline="central">P1</text>
+<rect x="230.0" y="198.0" width="45.0" height="26.0" rx="0" class="pl"/>
+<text x="252.5" y="211.0" text-anchor="middle" dominant-baseline="central">3</text>
+<rect x="20.0" y="224.0" width="70.0" height="26.0" rx="0" class="pl"/>
+<text x="55.0" y="237.0" text-anchor="middle" dominant-baseline="central">2</text>
+<rect x="90.0" y="224.0" width="70.0" height="26.0" rx="0" class="pl"/>
+<text x="125.0" y="237.0" text-anchor="middle" dominant-baseline="central">C1</text>
+<rect x="160.0" y="224.0" width="70.0" height="26.0" rx="0" class="pl"/>
+<text x="195.0" y="237.0" text-anchor="middle" dominant-baseline="central">P2</text>
+<rect x="230.0" y="224.0" width="45.0" height="26.0" rx="0" class="pl"/>
+<text x="252.5" y="237.0" text-anchor="middle" dominant-baseline="central">1</text>
+<rect x="300.0" y="172.0" width="70.0" height="26.0" rx="0" class="ac"/>
+<text x="335.0" y="185.0" text-anchor="middle" dominant-baseline="central" class="b">顧客番号</text>
+<rect x="370.0" y="172.0" width="55.0" height="26.0" rx="0" class="ac"/>
+<text x="397.5" y="185.0" text-anchor="middle" dominant-baseline="central" class="b">顧客名</text>
+<rect x="425.0" y="172.0" width="55.0" height="26.0" rx="0" class="ac"/>
+<text x="452.5" y="185.0" text-anchor="middle" dominant-baseline="central" class="b">住所</text>
+<rect x="300.0" y="198.0" width="70.0" height="26.0" rx="0" class="pl"/>
+<text x="335.0" y="211.0" text-anchor="middle" dominant-baseline="central">C1</text>
+<rect x="370.0" y="198.0" width="55.0" height="26.0" rx="0" class="pl"/>
+<text x="397.5" y="211.0" text-anchor="middle" dominant-baseline="central">月野</text>
+<rect x="425.0" y="198.0" width="55.0" height="26.0" rx="0" class="pl"/>
+<text x="452.5" y="211.0" text-anchor="middle" dominant-baseline="central">東京</text>
+<rect x="500.0" y="172.0" width="55.0" height="26.0" rx="0" class="ac"/>
+<text x="527.5" y="185.0" text-anchor="middle" dominant-baseline="central" class="b">商品番号</text>
+<rect x="555.0" y="172.0" width="50.0" height="26.0" rx="0" class="ac"/>
+<text x="580.0" y="185.0" text-anchor="middle" dominant-baseline="central" class="b">商品名</text>
+<rect x="605.0" y="172.0" width="35.0" height="26.0" rx="0" class="ac"/>
+<text x="622.5" y="185.0" text-anchor="middle" dominant-baseline="central" class="b">単価</text>
+<rect x="500.0" y="198.0" width="55.0" height="26.0" rx="0" class="pl"/>
+<text x="527.5" y="211.0" text-anchor="middle" dominant-baseline="central">P1</text>
+<rect x="555.0" y="198.0" width="50.0" height="26.0" rx="0" class="pl"/>
+<text x="580.0" y="211.0" text-anchor="middle" dominant-baseline="central">ペン</text>
+<rect x="605.0" y="198.0" width="35.0" height="26.0" rx="0" class="pl"/>
+<text x="622.5" y="211.0" text-anchor="middle" dominant-baseline="central">100</text>
+<rect x="500.0" y="224.0" width="55.0" height="26.0" rx="0" class="pl"/>
+<text x="527.5" y="237.0" text-anchor="middle" dominant-baseline="central">P2</text>
+<rect x="555.0" y="224.0" width="50.0" height="26.0" rx="0" class="pl"/>
+<text x="580.0" y="237.0" text-anchor="middle" dominant-baseline="central">ノート</text>
+<rect x="605.0" y="224.0" width="35.0" height="26.0" rx="0" class="pl"/>
+<text x="622.5" y="237.0" text-anchor="middle" dominant-baseline="central">200</text>
+<text x="150.0" y="265.0" text-anchor="middle" dominant-baseline="central" class="s">注文</text>
+<text x="390.0" y="240.0" text-anchor="middle" dominant-baseline="central" class="s">顧客</text>
+<text x="570.0" y="265.0" text-anchor="middle" dominant-baseline="central" class="s">商品</text>
+</svg>

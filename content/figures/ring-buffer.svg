@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" style="max-width:640px">
+<rect x="144.0" y="30.0" width="52.0" height="40.0" rx="4" class="ac"/>
+<text x="170.0" y="50.0" text-anchor="middle" dominant-baseline="central" class="m">A</text>
+<text x="170.0" y="8.0" text-anchor="middle" dominant-baseline="central" class="s m">1</text>
+<rect x="220.1" y="85.3" width="52.0" height="40.0" rx="4" class="ac"/>
+<text x="246.1" y="105.3" text-anchor="middle" dominant-baseline="central" class="m">B</text>
+<text x="286.0" y="92.3" text-anchor="middle" dominant-baseline="central" class="s m">2</text>
+<rect x="191.0" y="174.7" width="52.0" height="40.0" rx="4" class="ac"/>
+<text x="217.0" y="194.7" text-anchor="middle" dominant-baseline="central" class="m">C</text>
+<text x="241.7" y="228.7" text-anchor="middle" dominant-baseline="central" class="s m">3</text>
+<rect x="97.0" y="174.7" width="52.0" height="40.0" rx="4" class="pl"/>
+<text x="98.3" y="228.7" text-anchor="middle" dominant-baseline="central" class="s m">4</text>
+<rect x="67.9" y="85.3" width="52.0" height="40.0" rx="4" class="pl"/>
+<text x="54.0" y="92.3" text-anchor="middle" dominant-baseline="central" class="s m">5</text>
+<path d="M200.0,55.8 Q227.6,50.7 231.3,78.6" class="ln gr"/>
+<polygon points="231.3,78.6 226.4,71.0 234.0,70.0" class="hd gr"/>
+<path d="M249.8,135.6 Q263.2,160.3 237.8,172.4" class="ln gr"/>
+<polygon points="237.8,172.4 243.6,165.4 246.8,172.3" class="hd gr"/>
+<path d="M189.4,207.6 Q170.0,228.0 150.6,207.6" class="ln gr"/>
+<polygon points="150.6,207.6 159.0,210.9 153.5,216.2" class="hd gr"/>
+<path d="M102.2,172.4 Q76.8,160.3 90.2,135.6" class="ln gr"/>
+<polygon points="90.2,135.6 89.6,144.6 83.0,140.9" class="hd gr"/>
+<path d="M108.7,78.6 Q112.4,50.7 140.0,55.8" class="ln gr"/>
+<polygon points="140.0,55.8 131.3,58.1 132.7,50.6" class="hd gr"/>
+<text x="170.0" y="122.2" text-anchor="middle" dominant-baseline="central" class="s">5 の次は</text>
+<text x="170.0" y="137.8" text-anchor="middle" dominant-baseline="central" class="s">1 に戻る</text>
+<text x="330.0" y="60.0" text-anchor="start" dominant-baseline="central" class="b" style="font-size:13px">配列の最後と先頭をつないで、輪のように使う</text>
+<text x="330.0" y="100.0" text-anchor="start" dominant-baseline="central" class="m">tail ← (tail mod n) ＋ 1</text>
+<text x="330.0" y="130.0" text-anchor="start" dominant-baseline="central" class="s m">tail ＝ 5 → (5 mod 5) ＋ 1 ＝ 1</text>
+<text x="330.0" y="162.2" text-anchor="start" dominant-baseline="central" class="s">取り出して空いた前の場所を</text>
+<text x="330.0" y="177.8" text-anchor="start" dominant-baseline="central" class="s">むだなく使い回せる</text>
+</svg>

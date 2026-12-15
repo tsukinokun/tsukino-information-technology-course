@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" style="max-width:640px">
+<rect x="120.0" y="30.0" width="200.0" height="180.0" rx="0" class="ac"/>
+<text x="220.0" y="105.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:18px">資産</text>
+<text x="220.0" y="127.2" text-anchor="middle" dominant-baseline="central" class="s">現金・売掛金・商品</text>
+<text x="220.0" y="142.8" text-anchor="middle" dominant-baseline="central" class="s">建物・機械</text>
+<rect x="320.0" y="30.0" width="200.0" height="100.0" rx="0" class="wn"/>
+<text x="420.0" y="70.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:17px">負債</text>
+<text x="420.0" y="98.0" text-anchor="middle" dominant-baseline="central" class="s">借入金・買掛金（返す）</text>
+<rect x="320.0" y="130.0" width="200.0" height="80.0" rx="0" class="bx"/>
+<text x="420.0" y="160.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:17px">純資産</text>
+<text x="420.0" y="186.0" text-anchor="middle" dominant-baseline="central" class="s">資本金など（返さない）</text>
+<text x="220.0" y="18.0" text-anchor="middle" dominant-baseline="central" class="s">資金の使いみち</text>
+<text x="420.0" y="18.0" text-anchor="middle" dominant-baseline="central" class="s">資金の集め方</text>
+<text x="320.0" y="228.0" text-anchor="middle" dominant-baseline="central" class="s">資産 ＝ 負債 ＋ 純資産（左右の合計は一致する）</text>
+</svg>

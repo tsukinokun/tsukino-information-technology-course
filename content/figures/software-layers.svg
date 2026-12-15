@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 230" style="max-width:640px">
+<rect x="120.0" y="15.0" width="300.0" height="36.0" rx="6" class="pl"/>
+<text x="270.0" y="33.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">利用者</text>
+<rect x="120.0" y="57.0" width="300.0" height="36.0" rx="6" class="ac"/>
+<text x="270.0" y="75.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:13px">応用ソフトウェア（アプリ）</text>
+<text x="435.0" y="75.0" text-anchor="start" dominant-baseline="central" class="s">表計算・ブラウザ・ゲーム</text>
+<rect x="120.0" y="99.0" width="300.0" height="36.0" rx="6" class="bx"/>
+<text x="270.0" y="117.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">ミドルウェア</text>
+<text x="435.0" y="117.0" text-anchor="start" dominant-baseline="central" class="s">DBMS・Webサーバ</text>
+<rect x="120.0" y="141.0" width="300.0" height="36.0" rx="6" class="wn"/>
+<text x="270.0" y="159.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:13px">OS（基本ソフトウェア）</text>
+<text x="435.0" y="159.0" text-anchor="start" dominant-baseline="central" class="s">Windows・Linux・Android</text>
+<rect x="120.0" y="183.0" width="300.0" height="36.0" rx="6" class="bx"/>
+<text x="270.0" y="201.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">ハードウェア</text>
+<text x="435.0" y="201.0" text-anchor="start" dominant-baseline="central" class="s">CPU・メモリ・ディスク</text>
+<text x="100.0" y="104.4" text-anchor="end" dominant-baseline="central" class="s">上の層は</text>
+<text x="100.0" y="120.0" text-anchor="end" dominant-baseline="central" class="s">下の層の</text>
+<text x="100.0" y="135.6" text-anchor="end" dominant-baseline="central" class="s">機能を使う</text>
+<line x1="105.0" y1="165.0" x2="105.0" y2="85.0" class="ln"/>
+<polygon points="105.0,85.0 108.8,93.2 101.2,93.2" class="hd"/>
+</svg>

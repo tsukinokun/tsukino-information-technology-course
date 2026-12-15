@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" style="max-width:640px">
+<text x="20.0" y="18.0" text-anchor="start" dominant-baseline="central" class="b m" style="font-size:13px">① q.next ← p.next</text>
+<rect x="40.0" y="40.0" width="50.0" height="36.0" rx="0" class="pl"/>
+<text x="65.0" y="58.0" text-anchor="middle" dominant-baseline="central" class="m b">p</text>
+<rect x="90.0" y="40.0" width="34.0" height="36.0" rx="0" class="bx"/>
+<text x="107.0" y="90.0" text-anchor="middle" dominant-baseline="central" class="s m" style="font-size:10px">next</text>
+<rect x="420.0" y="40.0" width="50.0" height="36.0" rx="0" class="pl"/>
+<text x="445.0" y="58.0" text-anchor="middle" dominant-baseline="central" class="m b">r</text>
+<rect x="470.0" y="40.0" width="34.0" height="36.0" rx="0" class="bx"/>
+<text x="487.0" y="90.0" text-anchor="middle" dominant-baseline="central" class="s m" style="font-size:10px">next</text>
+<rect x="230.0" y="85.0" width="50.0" height="36.0" rx="0" class="ac"/>
+<text x="255.0" y="103.0" text-anchor="middle" dominant-baseline="central" class="m b">q</text>
+<rect x="280.0" y="85.0" width="34.0" height="36.0" rx="0" class="bx"/>
+<text x="297.0" y="135.0" text-anchor="middle" dominant-baseline="central" class="s m" style="font-size:10px">next</text>
+<line x1="108.0" y1="58.0" x2="420.0" y2="58.0" class="ln"/>
+<polygon points="420.0,58.0 411.8,61.8 411.8,54.2" class="hd"/>
+<polyline points="298.0,103.0 360.0,103.0 420.0,64.0" class="ln gr"/>
+<polygon points="420.0,64.0 415.2,71.6 411.1,65.3" class="hd gr"/>
+<text x="20.0" y="133.0" text-anchor="start" dominant-baseline="central" class="b m" style="font-size:13px">② p.next ← q</text>
+<rect x="40.0" y="155.0" width="50.0" height="36.0" rx="0" class="pl"/>
+<text x="65.0" y="173.0" text-anchor="middle" dominant-baseline="central" class="m b">p</text>
+<rect x="90.0" y="155.0" width="34.0" height="36.0" rx="0" class="bx"/>
+<text x="107.0" y="205.0" text-anchor="middle" dominant-baseline="central" class="s m" style="font-size:10px">next</text>
+<rect x="420.0" y="155.0" width="50.0" height="36.0" rx="0" class="pl"/>
+<text x="445.0" y="173.0" text-anchor="middle" dominant-baseline="central" class="m b">r</text>
+<rect x="470.0" y="155.0" width="34.0" height="36.0" rx="0" class="bx"/>
+<text x="487.0" y="205.0" text-anchor="middle" dominant-baseline="central" class="s m" style="font-size:10px">next</text>
+<rect x="230.0" y="200.0" width="50.0" height="36.0" rx="0" class="ac"/>
+<text x="255.0" y="218.0" text-anchor="middle" dominant-baseline="central" class="m b">q</text>
+<rect x="280.0" y="200.0" width="34.0" height="36.0" rx="0" class="bx"/>
+<text x="297.0" y="250.0" text-anchor="middle" dominant-baseline="central" class="s m" style="font-size:10px">next</text>
+<line x1="108.0" y1="173.0" x2="420.0" y2="173.0" class="ln d"/>
+<polygon points="420.0,173.0 411.8,176.8 411.8,169.2" class="hd"/>
+<text x="265.0" y="163.0" text-anchor="middle" dominant-baseline="central" class="r">×</text>
+<polyline points="108.0,179.0 160.0,218.0 230.0,218.0" class="ln gr"/>
+<polygon points="230.0,218.0 221.8,221.8 221.8,214.2" class="hd gr"/>
+<polyline points="298.0,218.0 360.0,218.0 420.0,179.0" class="ln"/>
+<polygon points="420.0,179.0 415.2,186.6 411.1,180.3" class="hd"/>
+<text x="560.0" y="104.4" text-anchor="middle" dominant-baseline="central" class="s">先に新しい q を</text>
+<text x="560.0" y="120.0" text-anchor="middle" dominant-baseline="central" class="s">つないでから</text>
+<text x="560.0" y="135.6" text-anchor="middle" dominant-baseline="central" class="s">p をつなぎ替える</text>
+</svg>

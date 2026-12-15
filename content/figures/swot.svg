@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" style="max-width:640px">
+<rect x="140.0" y="40.0" width="210.0" height="90.0" rx="4" class="ac"/>
+<text x="245.0" y="75.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:17px">S 強み</text>
+<text x="245.0" y="102.0" text-anchor="middle" dominant-baseline="central" class="s">Strength</text>
+<rect x="360.0" y="40.0" width="210.0" height="90.0" rx="4" class="wn"/>
+<text x="465.0" y="75.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:17px">W 弱み</text>
+<text x="465.0" y="102.0" text-anchor="middle" dominant-baseline="central" class="s">Weakness</text>
+<rect x="140.0" y="140.0" width="210.0" height="90.0" rx="4" class="ac"/>
+<text x="245.0" y="175.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:17px">O 機会</text>
+<text x="245.0" y="202.0" text-anchor="middle" dominant-baseline="central" class="s">Opportunity</text>
+<rect x="360.0" y="140.0" width="210.0" height="90.0" rx="4" class="wn"/>
+<text x="465.0" y="175.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:17px">T 脅威</text>
+<text x="465.0" y="202.0" text-anchor="middle" dominant-baseline="central" class="s">Threat</text>
+<text x="245.0" y="22.0" text-anchor="middle" dominant-baseline="central" class="s">プラスの要因</text>
+<text x="465.0" y="22.0" text-anchor="middle" dominant-baseline="central" class="s">マイナスの要因</text>
+<text x="125.0" y="77.2" text-anchor="end" dominant-baseline="central" class="s">内部環境</text>
+<text x="125.0" y="92.8" text-anchor="end" dominant-baseline="central" class="s">（自社）</text>
+<text x="125.0" y="177.2" text-anchor="end" dominant-baseline="central" class="s">外部環境</text>
+<text x="125.0" y="192.8" text-anchor="end" dominant-baseline="central" class="s">（市場・社会）</text>
+<text x="355.0" y="250.0" text-anchor="middle" dominant-baseline="central" class="s">自社でコントロールできるのが内部、できないのが外部</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" style="max-width:640px">
+<rect x="20.0" y="110.0" width="56.0" height="34.0" rx="6" class="pl"/>
+<text x="48.0" y="127.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">PC</text>
+<rect x="140.0" y="105.0" width="130.0" height="44.0" rx="6" class="ac"/>
+<text x="205.0" y="119.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">DNSキャッシュ</text>
+<text x="205.0" y="138.0" text-anchor="middle" dominant-baseline="central" class="s">サーバ</text>
+<rect x="430.0" y="30.0" width="190.0" height="44.0" rx="6" class="bx"/>
+<text x="525.0" y="52.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">ルート</text>
+<rect x="430.0" y="105.0" width="190.0" height="44.0" rx="6" class="bx"/>
+<text x="525.0" y="127.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">jp の DNS</text>
+<rect x="430.0" y="180.0" width="190.0" height="44.0" rx="6" class="bx"/>
+<text x="525.0" y="202.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">example.jp の DNS</text>
+<line x1="76.0" y1="120.0" x2="140.0" y2="120.0" class="ln"/>
+<polygon points="140.0,120.0 131.8,123.8 131.8,116.2" class="hd"/>
+<text x="108.0" y="108.0" text-anchor="middle" dominant-baseline="central" class="s">① 聞く</text>
+<line x1="140.0" y1="140.0" x2="76.0" y2="140.0" class="ln"/>
+<polygon points="76.0,140.0 84.2,136.2 84.2,143.8" class="hd"/>
+<text x="108.0" y="154.0" text-anchor="middle" dominant-baseline="central" class="s">⑧ IPアドレス</text>
+<line x1="270.0" y1="112.0" x2="430.0" y2="45.0" class="ln"/>
+<polygon points="430.0,45.0 423.9,51.7 421.0,44.6" class="hd"/>
+<text x="358.0" y="66.2" text-anchor="middle" dominant-baseline="central" class="s">②</text>
+<line x1="430.0" y1="60.0" x2="270.0" y2="122.0" class="ln"/>
+<polygon points="270.0,122.0 276.2,115.5 279.0,122.6" class="hd"/>
+<line x1="270.0" y1="118.0" x2="430.0" y2="120.0" class="ln"/>
+<polygon points="430.0,120.0 421.8,123.7 421.9,116.1" class="hd"/>
+<text x="358.0" y="110.1" text-anchor="middle" dominant-baseline="central" class="s">④</text>
+<line x1="430.0" y1="135.0" x2="270.0" y2="128.0" class="ln"/>
+<polygon points="270.0,128.0 278.3,124.6 278.0,132.2" class="hd"/>
+<line x1="270.0" y1="124.0" x2="430.0" y2="195.0" class="ln"/>
+<polygon points="430.0,195.0 421.0,195.2 424.1,188.2" class="hd"/>
+<text x="358.0" y="154.1" text-anchor="middle" dominant-baseline="central" class="s">⑥</text>
+<line x1="430.0" y1="210.0" x2="270.0" y2="134.0" class="ln"/>
+<polygon points="270.0,134.0 279.0,134.1 275.7,140.9" class="hd"/>
+<text x="525.0" y="85.0" text-anchor="middle" dominant-baseline="central" class="s">③ jp に聞いて</text>
+<text x="525.0" y="160.0" text-anchor="middle" dominant-baseline="central" class="s">⑤ example.jp に聞いて</text>
+<text x="525.0" y="240.0" text-anchor="middle" dominant-baseline="central" class="s">⑦ IPアドレスは ○○</text>
+<text x="205.0" y="192.2" text-anchor="middle" dominant-baseline="central" class="s">上から順にたどる</text>
+<text x="205.0" y="207.8" text-anchor="middle" dominant-baseline="central" class="s">答えは覚えておく</text>
+</svg>

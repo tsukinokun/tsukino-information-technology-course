@@ -1,0 +1,98 @@
+---
+syllabus: Ver.9.1
+---
+
+<Talk who="you">
+スタックとキューは、第1部で習いました。後入れ先出しと、先入れ先出しですよね。
+</Talk>
+
+<Talk who="tsukino">
+よく覚えていますね。今日は、それを**配列を使って実際に作ってみる**回です。科目Bでは、スタックやキューを操作するプログラムの空欄がよく出ます。
+</Talk>
+
+## ■ 配列でスタックを作る
+
+<Talk who="tsukino">
+配列と、**いちばん上の位置を表す変数**（top）を使います。
+</Talk>
+
+<Pseudo title="スタック（配列 stack と大域変数 top を使う）">
+
+```
+大域: 整数型の配列: stack ← {未定義の値, …}   /* 要素数は 10 */
+大域: 整数型: top ← 0
+
+○push(整数型: x)
+  top ← top ＋ 1
+  stack[top] ← x
+
+○整数型: pop()
+  整数型: x ← stack[top]
+  top ← top － 1
+  return x
+```
+
+</Pseudo>
+
+<Trace title="push(1) → push(2) → pop() → push(3)" vars="操作,top,スタックの中身（下から）" rows="push(1),1,1/push(2),2,1 2/pop() → 2,1,1/push(3),2,1 3" />
+
+<Point>
+
+push は「**top を増やしてから入れる**」、pop は「**取り出してから top を減らす**」。この順番を逆にすると、ずれてしまいます。空欄で問われやすいところです。
+
+</Point>
+
+<Fig name="stack-array" title="配列と top でスタックを作る" />
+
+## ■ 配列でキューを作る
+
+<Talk who="tsukino">
+キューは、**先頭の位置**（head）と、**末尾の位置**（tail）の2つの変数を使います。
+</Talk>
+
+<Pseudo title="キュー（配列 queue、大域変数 head と tail を使う）">
+
+```
+大域: 整数型: head ← 1
+大域: 整数型: tail ← 0
+
+○enqueue(整数型: x)
+  tail ← tail ＋ 1
+  queue[tail] ← x
+
+○整数型: dequeue()
+  整数型: x ← queue[head]
+  head ← head ＋ 1
+  return x
+```
+
+</Pseudo>
+
+## ■ リングバッファ
+
+<Caution>
+
+上のキューでは、出し入れするうちに head も tail も後ろへ進み、配列の前のほうが使われずにむだになります。そこで、配列の**最後まで来たら先頭に戻る**ようにした**リングバッファ**（循環配列）がよく使われます。位置の計算には **mod** を使います。
+
+</Caution>
+
+<Pseudo title="リングバッファでの位置の進め方（要素数 n）">
+
+```
+tail ← (tail mod n) ＋ 1    /* n の次は 1 に戻る */
+```
+
+</Pseudo>
+
+<Calc title="n ＝ 5 のとき" steps="tail ＝ 4 → (4 mod 5) ＋ 1 ＝ 5 / tail ＝ 5 → (5 mod 5) ＋ 1 ＝ 1（先頭に戻る）" />
+
+<Fig name="ring-buffer" title="リングバッファ（要素数 5）" />
+
+<Summary>
+
+- スタックは配列と **top** で作る。push は top を増やしてから入れ、pop は取り出してから top を減らす
+- キューは **head**（先頭）と **tail**（末尾）の2つの位置で作る
+- 配列の前がむだにならないよう、最後まで来たら先頭に戻る**リングバッファ**を使う
+- 位置は **(位置 mod n) ＋ 1** で進める
+
+</Summary>

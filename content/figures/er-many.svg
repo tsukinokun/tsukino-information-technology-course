@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" style="max-width:640px">
+<text x="20.0" y="20.0" text-anchor="start" dominant-baseline="central" class="b" style="font-size:13px">1対多：部署と社員</text>
+<rect x="30.0" y="35.0" width="110.0" height="46.0" rx="6" class="pl"/>
+<text x="85.0" y="58.0" text-anchor="middle" dominant-baseline="central" class="b">部署</text>
+<rect x="300.0" y="35.0" width="110.0" height="46.0" rx="6" class="pl"/>
+<text x="355.0" y="58.0" text-anchor="middle" dominant-baseline="central" class="b">社員</text>
+<line x1="140.0" y1="58.0" x2="300.0" y2="58.0" class="ln"/>
+<polygon points="300.0,58.0 291.8,61.8 291.8,54.2" class="hd"/>
+<text x="155.0" y="45.0" text-anchor="middle" dominant-baseline="central" class="s m">1</text>
+<text x="285.0" y="45.0" text-anchor="middle" dominant-baseline="central" class="s">多</text>
+<text x="470.0" y="58.0" text-anchor="start" dominant-baseline="central" class="s">矢印の先が「多」の側</text>
+<text x="20.0" y="120.0" text-anchor="start" dominant-baseline="central" class="b" style="font-size:13px">多対多は、間に連関エンティティを入れて分ける</text>
+<rect x="30.0" y="140.0" width="110.0" height="46.0" rx="6" class="pl"/>
+<text x="85.0" y="163.0" text-anchor="middle" dominant-baseline="central" class="b">学生</text>
+<rect x="265.0" y="140.0" width="110.0" height="46.0" rx="6" class="ac"/>
+<text x="320.0" y="163.0" text-anchor="middle" dominant-baseline="central" class="b">履修</text>
+<rect x="500.0" y="140.0" width="110.0" height="46.0" rx="6" class="pl"/>
+<text x="555.0" y="163.0" text-anchor="middle" dominant-baseline="central" class="b">科目</text>
+<line x1="140.0" y1="163.0" x2="265.0" y2="163.0" class="ln"/>
+<polygon points="265.0,163.0 256.8,166.8 256.8,159.2" class="hd"/>
+<line x1="500.0" y1="163.0" x2="375.0" y2="163.0" class="ln"/>
+<polygon points="375.0,163.0 383.2,159.2 383.2,166.8" class="hd"/>
+<text x="320.0" y="205.0" text-anchor="middle" dominant-baseline="central" class="s m">履修（学籍番号, 科目番号）</text>
+</svg>

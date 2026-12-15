@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" style="max-width:640px">
+<rect x="20.0" y="80.0" width="130.0" height="60.0" rx="6" class="bx"/>
+<text x="85.0" y="102.0" text-anchor="middle" dominant-baseline="central">プロダクト</text>
+<text x="85.0" y="121.0" text-anchor="middle" dominant-baseline="central" class="s">バックログ</text>
+<line x1="150.0" y1="110.0" x2="200.0" y2="110.0" class="ln"/>
+<polygon points="200.0,110.0 191.8,113.8 191.8,106.2" class="hd"/>
+<rect x="200.0" y="80.0" width="120.0" height="60.0" rx="6" class="wn"/>
+<text x="260.0" y="102.0" text-anchor="middle" dominant-baseline="central">スプリント</text>
+<text x="260.0" y="121.0" text-anchor="middle" dominant-baseline="central" class="s">バックログ</text>
+<line x1="320.0" y1="110.0" x2="370.0" y2="110.0" class="ln"/>
+<polygon points="370.0,110.0 361.8,113.8 361.8,106.2" class="hd"/>
+<circle cx="450.0" cy="110.0" r="70" class="ac"/>
+<text x="450.0" y="100.0" text-anchor="middle" dominant-baseline="central" class="b">スプリント</text>
+<text x="450.0" y="122.0" text-anchor="middle" dominant-baseline="central" class="s">1〜4週間</text>
+<path d="M490.0,35.0 Q560.0,50.0 530.0,105.0" class="ln"/>
+<polygon points="530.0,105.0 530.6,96.0 537.2,99.7" class="hd"/>
+<text x="575.0" y="35.0" text-anchor="middle" dominant-baseline="central" class="s">毎日：デイリースクラム</text>
+<line x1="520.0" y1="110.0" x2="560.0" y2="110.0" class="ln"/>
+<polygon points="560.0,110.0 551.8,113.8 551.8,106.2" class="hd"/>
+<rect x="560.0" y="85.0" width="70.0" height="50.0" rx="6" class="pl"/>
+<text x="595.0" y="102.0" text-anchor="middle" dominant-baseline="central">動く</text>
+<text x="595.0" y="121.0" text-anchor="middle" dominant-baseline="central" class="s">成果物</text>
+<text x="450.0" y="205.0" text-anchor="middle" dominant-baseline="central" class="s">レビュー・ふりかえりをして、次のスプリントへ</text>
+</svg>

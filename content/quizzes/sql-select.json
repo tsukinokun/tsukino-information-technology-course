@@ -1,0 +1,7 @@
+{"questions":[
+{"q":"社員表から部署が「営業」の社員の氏名を取り出すSQLはどれ？","choices":["SELECT 氏名 FROM 社員 WHERE 部署 = '営業'","SELECT 社員 FROM 氏名 WHERE 部署 = '営業'","SELECT * FROM 営業 WHERE 社員 = 氏名","SELECT 部署 FROM 社員 WHERE 氏名 = '営業'"],"answer":0,"explanation":"SELECT 取り出す列 FROM 表 WHERE 条件 の形です。"},
+{"q":"LIKE '佐%' という条件に一致するものはどれ？","choices":["「佐」で始まる文字列","「佐」で終わる文字列","「佐」を含まない文字列","ちょうど2文字の文字列"],"answer":0,"explanation":"% は0文字以上の任意の文字列を表すので、「佐」で始まる文字列に一致します。"},
+{"q":"グループごとに集計した結果に対して条件を指定する句はどれ？","choices":["HAVING","WHERE","ORDER BY","DISTINCT"],"answer":0,"explanation":"グループへの条件は HAVING に書きます。WHERE は行に対する条件です。"},
+{"q":"社員表（給与：営業30・営業28・開発35・開発40）に「SELECT 部署, AVG(給与) FROM 社員 GROUP BY 部署 HAVING AVG(給与) > 32」を実行した結果はどれ？","choices":["開発 37.5","営業 29","営業 29 と 開発 37.5","結果なし"],"answer":0,"explanation":"営業の平均は29、開発は37.5。32を超えるのは開発だけです。"},
+{"q":"検索結果を給与の大きい順に並べる指定はどれ？","choices":["ORDER BY 給与 DESC","ORDER BY 給与 ASC","GROUP BY 給与","SORT 給与 UP"],"answer":0,"explanation":"DESC は降順（大きい順）、ASC は昇順です。"}
+]}

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 250" style="max-width:620px">
+<rect x="20.0" y="20.0" width="240.0" height="120.0" rx="6" class="bx"/>
+<text x="140.0" y="45.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:17px">科目A</text>
+<text x="140.0" y="78.0" text-anchor="middle" dominant-baseline="central">90分・60問</text>
+<text x="140.0" y="104.0" text-anchor="middle" dominant-baseline="central" class="s">四肢択一</text>
+<text x="140.0" y="122.0" text-anchor="middle" dominant-baseline="central" class="s" style="font-size:11px">テクノロジ・マネジメント・ストラテジ</text>
+<rect x="20.0" y="160.0" width="240.0" height="70.0" rx="6" class="bx"/>
+<text x="140.0" y="183.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:17px">科目B</text>
+<text x="140.0" y="211.0" text-anchor="middle" dominant-baseline="central" class="s" style="font-size:11px">100分・20問　アルゴリズム・セキュリティ</text>
+<rect x="300.0" y="50.0" width="130.0" height="50.0" rx="6" class="ac"/>
+<text x="365.0" y="75.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">評価点 600点以上</text>
+<rect x="300.0" y="170.0" width="130.0" height="50.0" rx="6" class="ac"/>
+<text x="365.0" y="195.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">評価点 600点以上</text>
+<line x1="260.0" y1="80.0" x2="300.0" y2="75.0" class="ln"/>
+<polygon points="300.0,75.0 292.4,79.8 291.4,72.2" class="hd"/>
+<line x1="260.0" y1="195.0" x2="300.0" y2="195.0" class="ln"/>
+<polygon points="300.0,195.0 291.8,198.8 291.8,191.2" class="hd"/>
+<rect x="490.0" y="100.0" width="110.0" height="60.0" rx="6" class="ac"/>
+<text x="545.0" y="130.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:18px">合格</text>
+<polyline points="430.0,75.0 460.0,75.0 460.0,120.0 490.0,120.0" class="ln"/>
+<polygon points="490.0,120.0 481.8,123.8 481.8,116.2" class="hd"/>
+<polyline points="430.0,195.0 460.0,195.0 460.0,140.0 490.0,140.0" class="ln"/>
+<polygon points="490.0,140.0 481.8,143.8 481.8,136.2" class="hd"/>
+<text x="462.0" y="130.0" text-anchor="end" dominant-baseline="central" class="s">かつ</text>
+</svg>

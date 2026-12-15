@@ -1,0 +1,7 @@
+{"questions":[
+{"q":"表から指定した列だけを取り出す関係演算はどれ？","choices":["射影","選択","結合","商"],"answer":0,"explanation":"列を取り出すのが射影、行を取り出すのが選択です。"},
+{"q":"表から条件に合う行だけを取り出す関係演算はどれ？","choices":["選択","射影","結合","和"],"answer":0,"explanation":"条件に合う行を取り出すのが選択です。"},
+{"q":"両方の表に対応する行があるものだけを結果にする結合はどれ？","choices":["内部結合（INNER JOIN）","左外部結合（LEFT OUTER JOIN）","右外部結合（RIGHT OUTER JOIN）","完全外部結合（FULL OUTER JOIN）"],"answer":0,"explanation":"対応する行があるものだけを残すのが内部結合です。"},
+{"q":"「SELECT 氏名 FROM 社員 WHERE 給与 > (SELECT AVG(給与) FROM 社員)」が取り出すものはどれ？","choices":["給与が全社員の平均より高い社員の氏名","給与が最も高い社員の氏名","全社員の平均給与","給与が平均以下の社員の氏名"],"answer":0,"explanation":"副問合せで平均給与を求め、それより高い社員を取り出しています。"},
+{"q":"2つの検索結果の両方に含まれる行だけを取り出す集合演算はどれ？","choices":["INTERSECT","UNION","EXCEPT","DISTINCT"],"answer":0,"explanation":"両方に含まれるもの（積）は INTERSECT です。UNIONは和、EXCEPTは差です。"}
+]}

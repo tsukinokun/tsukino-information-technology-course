@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" style="max-width:640px">
+<text x="80.0" y="20.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:13px">RAID0：分けて書く</text>
+<rect x="20.0" y="40.0" width="56.0" height="130.0" rx="8" class="nf"/>
+<rect x="26.0" y="48.0" width="44.0" height="26.0" rx="3" class="pl"/>
+<text x="48.0" y="61.0" text-anchor="middle" dominant-baseline="central" class="m" style="font-size:12px">A1</text>
+<rect x="26.0" y="78.0" width="44.0" height="26.0" rx="3" class="pl"/>
+<text x="48.0" y="91.0" text-anchor="middle" dominant-baseline="central" class="m" style="font-size:12px">A3</text>
+<rect x="26.0" y="108.0" width="44.0" height="26.0" rx="3" class="pl"/>
+<text x="48.0" y="121.0" text-anchor="middle" dominant-baseline="central" class="m" style="font-size:12px">A5</text>
+<rect x="26.0" y="138.0" width="44.0" height="26.0" rx="3" class="pl"/>
+<text x="48.0" y="151.0" text-anchor="middle" dominant-baseline="central" class="m" style="font-size:12px">A7</text>
+<text x="48.0" y="185.0" text-anchor="middle" dominant-baseline="central" class="s">ディスク1</text>
+<rect x="85.0" y="40.0" width="56.0" height="130.0" rx="8" class="nf"/>
+<rect x="91.0" y="48.0" width="44.0" height="26.0" rx="3" class="pl"/>
+<text x="113.0" y="61.0" text-anchor="middle" dominant-baseline="central" class="m" style="font-size:12px">A2</text>
+<rect x="91.0" y="78.0" width="44.0" height="26.0" rx="3" class="pl"/>
+<text x="113.0" y="91.0" text-anchor="middle" dominant-baseline="central" class="m" style="font-size:12px">A4</text>
+<rect x="91.0" y="108.0" width="44.0" height="26.0" rx="3" class="pl"/>
+<text x="113.0" y="121.0" text-anchor="middle" dominant-baseline="central" class="m" style="font-size:12px">A6</text>
+<rect x="91.0" y="138.0" width="44.0" height="26.0" rx="3" class="pl"/>
+<text x="113.0" y="151.0" text-anchor="middle" dominant-baseline="central" class="m" style="font-size:12px">A8</text>
+<text x="113.0" y="185.0" text-anchor="middle" dominant-baseline="central" class="s">ディスク2</text>
+<text x="80.0" y="215.0" text-anchor="middle" dominant-baseline="central" class="s" style="font-size:11px">速いが、1台壊れると読めない</text>
+<text x="275.0" y="20.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:13px">RAID1：同じものを2台に</text>
+<rect x="215.0" y="40.0" width="56.0" height="130.0" rx="8" class="nf"/>
+<rect x="221.0" y="48.0" width="44.0" height="26.0" rx="3" class="pl"/>
+<text x="243.0" y="61.0" text-anchor="middle" dominant-baseline="central" class="m" style="font-size:12px">A</text>
+<rect x="221.0" y="78.0" width="44.0" height="26.0" rx="3" class="pl"/>
+<text x="243.0" y="91.0" text-anchor="middle" dominant-baseline="central" class="m" style="font-size:12px">B</text>
+<rect x="221.0" y="108.0" width="44.0" height="26.0" rx="3" class="pl"/>
+<text x="243.0" y="121.0" text-anchor="middle" dominant-baseline="central" class="m" style="font-size:12px">C</text>
+<rect x="221.0" y="138.0" width="44.0" height="26.0" rx="3" class="pl"/>
+<text x="243.0" y="151.0" text-anchor="middle" dominant-baseline="central" class="m" style="font-size:12px">D</text>
+<text x="243.0" y="185.0" text-anchor="middle" dominant-baseline="central" class="s">ディスク1</text>
+<rect x="280.0" y="40.0" width="56.0" height="130.0" rx="8" class="nf"/>
+<rect x="286.0" y="48.0" width="44.0" height="26.0" rx="3" class="ac"/>
+<text x="308.0" y="61.0" text-anchor="middle" dominant-baseline="central" class="m" style="font-size:12px">A</text>
+<rect x="286.0" y="78.0" width="44.0" height="26.0" rx="3" class="ac"/>
+<text x="308.0" y="91.0" text-anchor="middle" dominant-baseline="central" class="m" style="font-size:12px">B</text>
+<rect x="286.0" y="108.0" width="44.0" height="26.0" rx="3" class="ac"/>
+<text x="308.0" y="121.0" text-anchor="middle" dominant-baseline="central" class="m" style="font-size:12px">C</text>
+<rect x="286.0" y="138.0" width="44.0" height="26.0" rx="3" class="ac"/>
+<text x="308.0" y="151.0" text-anchor="middle" dominant-baseline="central" class="m" style="font-size:12px">D</text>
+<text x="308.0" y="185.0" text-anchor="middle" dominant-baseline="central" class="s">ディスク2</text>
+<text x="275.0" y="215.0" text-anchor="middle" dominant-baseline="central" class="s" style="font-size:11px">1台壊れても大丈夫。容量は半分</text>
+<text x="510.0" y="20.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:13px">RAID5：パリティも分散</text>
+<rect x="415.0" y="40.0" width="56.0" height="130.0" rx="8" class="nf"/>
+<rect x="421.0" y="48.0" width="44.0" height="26.0" rx="3" class="pl"/>
+<text x="443.0" y="61.0" text-anchor="middle" dominant-baseline="central" class="m" style="font-size:12px">A1</text>
+<rect x="421.0" y="78.0" width="44.0" height="26.0" rx="3" class="pl"/>
+<text x="443.0" y="91.0" text-anchor="middle" dominant-baseline="central" class="m" style="font-size:12px">B1</text>
+<rect x="421.0" y="108.0" width="44.0" height="26.0" rx="3" class="pl"/>
+<text x="443.0" y="121.0" text-anchor="middle" dominant-baseline="central" class="m" style="font-size:12px">C1</text>
+<rect x="421.0" y="138.0" width="44.0" height="26.0" rx="3" class="wn"/>
+<text x="443.0" y="151.0" text-anchor="middle" dominant-baseline="central" class="m" style="font-size:12px">Pd</text>
+<text x="443.0" y="185.0" text-anchor="middle" dominant-baseline="central" class="s">1</text>
+<rect x="480.0" y="40.0" width="56.0" height="130.0" rx="8" class="nf"/>
+<rect x="486.0" y="48.0" width="44.0" height="26.0" rx="3" class="pl"/>
+<text x="508.0" y="61.0" text-anchor="middle" dominant-baseline="central" class="m" style="font-size:12px">A2</text>
+<rect x="486.0" y="78.0" width="44.0" height="26.0" rx="3" class="pl"/>
+<text x="508.0" y="91.0" text-anchor="middle" dominant-baseline="central" class="m" style="font-size:12px">B2</text>
+<rect x="486.0" y="108.0" width="44.0" height="26.0" rx="3" class="wn"/>
+<text x="508.0" y="121.0" text-anchor="middle" dominant-baseline="central" class="m" style="font-size:12px">Pc</text>
+<rect x="486.0" y="138.0" width="44.0" height="26.0" rx="3" class="pl"/>
+<text x="508.0" y="151.0" text-anchor="middle" dominant-baseline="central" class="m" style="font-size:12px">D1</text>
+<text x="508.0" y="185.0" text-anchor="middle" dominant-baseline="central" class="s">2</text>
+<rect x="545.0" y="40.0" width="56.0" height="130.0" rx="8" class="nf"/>
+<rect x="551.0" y="48.0" width="44.0" height="26.0" rx="3" class="pl"/>
+<text x="573.0" y="61.0" text-anchor="middle" dominant-baseline="central" class="m" style="font-size:12px">A3</text>
+<rect x="551.0" y="78.0" width="44.0" height="26.0" rx="3" class="wn"/>
+<text x="573.0" y="91.0" text-anchor="middle" dominant-baseline="central" class="m" style="font-size:12px">Pb</text>
+<rect x="551.0" y="108.0" width="44.0" height="26.0" rx="3" class="pl"/>
+<text x="573.0" y="121.0" text-anchor="middle" dominant-baseline="central" class="m" style="font-size:12px">C2</text>
+<rect x="551.0" y="138.0" width="44.0" height="26.0" rx="3" class="pl"/>
+<text x="573.0" y="151.0" text-anchor="middle" dominant-baseline="central" class="m" style="font-size:12px">D2</text>
+<text x="573.0" y="185.0" text-anchor="middle" dominant-baseline="central" class="s">3</text>
+<text x="510.0" y="215.0" text-anchor="middle" dominant-baseline="central" class="s" style="font-size:11px">P＝パリティ。1台壊れても復元できる</text>
+<text x="510.0" y="238.0" text-anchor="middle" dominant-baseline="central" class="s" style="font-size:11px">使える容量は n－1 台ぶん</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" style="max-width:640px">
+<rect x="120.0" y="20.0" width="46.0" height="36.0" rx="0" class="wn"/>
+<text x="143.0" y="38.0" text-anchor="middle" dominant-baseline="central" class="m">4</text>
+<rect x="166.0" y="20.0" width="46.0" height="36.0" rx="0" class="wn"/>
+<text x="189.0" y="38.0" text-anchor="middle" dominant-baseline="central" class="m">2</text>
+<rect x="212.0" y="20.0" width="46.0" height="36.0" rx="0" class="pl"/>
+<text x="235.0" y="38.0" text-anchor="middle" dominant-baseline="central" class="m">9</text>
+<rect x="258.0" y="20.0" width="46.0" height="36.0" rx="0" class="pl"/>
+<text x="281.0" y="38.0" text-anchor="middle" dominant-baseline="central" class="m">5</text>
+<text x="330.0" y="38.0" text-anchor="start" dominant-baseline="central" class="s">data[1] と data[2] を比べる → 逆なので交換</text>
+<line x1="212.0" y1="60.0" x2="212.0" y2="72.0" class="ln"/>
+<polygon points="212.0,72.0 208.2,63.8 215.8,63.8" class="hd"/>
+<rect x="120.0" y="76.0" width="46.0" height="36.0" rx="0" class="pl"/>
+<text x="143.0" y="94.0" text-anchor="middle" dominant-baseline="central" class="m">2</text>
+<rect x="166.0" y="76.0" width="46.0" height="36.0" rx="0" class="ac"/>
+<text x="189.0" y="94.0" text-anchor="middle" dominant-baseline="central" class="m">4</text>
+<rect x="212.0" y="76.0" width="46.0" height="36.0" rx="0" class="ac"/>
+<text x="235.0" y="94.0" text-anchor="middle" dominant-baseline="central" class="m">9</text>
+<rect x="258.0" y="76.0" width="46.0" height="36.0" rx="0" class="pl"/>
+<text x="281.0" y="94.0" text-anchor="middle" dominant-baseline="central" class="m">5</text>
+<text x="330.0" y="94.0" text-anchor="start" dominant-baseline="central" class="s">data[2] と data[3] を比べる → そのまま</text>
+<line x1="212.0" y1="116.0" x2="212.0" y2="128.0" class="ln"/>
+<polygon points="212.0,128.0 208.2,119.8 215.8,119.8" class="hd"/>
+<rect x="120.0" y="132.0" width="46.0" height="36.0" rx="0" class="pl"/>
+<text x="143.0" y="150.0" text-anchor="middle" dominant-baseline="central" class="m">2</text>
+<rect x="166.0" y="132.0" width="46.0" height="36.0" rx="0" class="pl"/>
+<text x="189.0" y="150.0" text-anchor="middle" dominant-baseline="central" class="m">4</text>
+<rect x="212.0" y="132.0" width="46.0" height="36.0" rx="0" class="wn"/>
+<text x="235.0" y="150.0" text-anchor="middle" dominant-baseline="central" class="m">9</text>
+<rect x="258.0" y="132.0" width="46.0" height="36.0" rx="0" class="wn"/>
+<text x="281.0" y="150.0" text-anchor="middle" dominant-baseline="central" class="m">5</text>
+<text x="330.0" y="150.0" text-anchor="start" dominant-baseline="central" class="s">data[3] と data[4] を比べる → 逆なので交換</text>
+<line x1="212.0" y1="172.0" x2="212.0" y2="184.0" class="ln"/>
+<polygon points="212.0,184.0 208.2,175.8 215.8,175.8" class="hd"/>
+<rect x="120.0" y="188.0" width="46.0" height="36.0" rx="0" class="pl"/>
+<text x="143.0" y="206.0" text-anchor="middle" dominant-baseline="central" class="m">2</text>
+<rect x="166.0" y="188.0" width="46.0" height="36.0" rx="0" class="pl"/>
+<text x="189.0" y="206.0" text-anchor="middle" dominant-baseline="central" class="m">4</text>
+<rect x="212.0" y="188.0" width="46.0" height="36.0" rx="0" class="pl"/>
+<text x="235.0" y="206.0" text-anchor="middle" dominant-baseline="central" class="m">5</text>
+<rect x="258.0" y="188.0" width="46.0" height="36.0" rx="0" class="ac"/>
+<text x="281.0" y="206.0" text-anchor="middle" dominant-baseline="central" class="m">9</text>
+<text x="330.0" y="206.0" text-anchor="start" dominant-baseline="central" class="g" style="font-size:12px">1周目が終わると、最大の 9 が右端に決まる</text>
+</svg>

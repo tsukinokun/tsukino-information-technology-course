@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 210" style="max-width:640px">
+<rect x="20.0" y="30.0" width="120.0" height="44.0" rx="6" class="pl"/>
+<text x="80.0" y="52.0" text-anchor="middle" dominant-baseline="central">データ本体</text>
+<line x1="140.0" y1="52.0" x2="290.0" y2="52.0" class="ln"/>
+<polygon points="290.0,52.0 281.8,55.8 281.8,48.2" class="hd"/>
+<text x="215.0" y="41.0" text-anchor="middle" dominant-baseline="central" class="s">共通鍵で暗号化</text>
+<rect x="290.0" y="30.0" width="150.0" height="44.0" rx="6" class="wn"/>
+<text x="365.0" y="52.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">暗号化したデータ</text>
+<rect x="20.0" y="120.0" width="120.0" height="44.0" rx="6" class="ac"/>
+<text x="80.0" y="142.0" text-anchor="middle" dominant-baseline="central">共通鍵</text>
+<line x1="140.0" y1="142.0" x2="290.0" y2="142.0" class="ln"/>
+<polygon points="290.0,142.0 281.8,145.8 281.8,138.2" class="hd"/>
+<text x="215.0" y="131.0" text-anchor="middle" dominant-baseline="central" class="s">相手の公開鍵で暗号化</text>
+<rect x="290.0" y="120.0" width="150.0" height="44.0" rx="6" class="wn"/>
+<text x="365.0" y="142.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">暗号化した共通鍵</text>
+<line x1="440.0" y1="52.0" x2="490.0" y2="85.0" class="ln"/>
+<polygon points="490.0,85.0 481.1,83.7 485.3,77.3" class="hd"/>
+<line x1="440.0" y1="142.0" x2="490.0" y2="112.0" class="ln"/>
+<polygon points="490.0,112.0 485.0,119.5 481.0,112.9" class="hd"/>
+<rect x="490.0" y="75.0" width="130.0" height="46.0" rx="6" class="bx"/>
+<text x="555.0" y="98.0" text-anchor="middle" dominant-baseline="central">相手に送る</text>
+<text x="555.0" y="132.2" text-anchor="middle" dominant-baseline="central" class="s">相手は秘密鍵で</text>
+<text x="555.0" y="147.8" text-anchor="middle" dominant-baseline="central" class="s">共通鍵を取り出す</text>
+<text x="320.0" y="195.0" text-anchor="middle" dominant-baseline="central" class="s">大きなデータは速い共通鍵暗号、鍵の受け渡しは公開鍵暗号</text>
+</svg>

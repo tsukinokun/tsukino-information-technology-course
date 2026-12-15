@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 230" style="max-width:620px">
+<line x1="185.7" y1="52.5" x2="134.3" y2="97.5" class="ln gr"/>
+<line x1="214.3" y1="52.5" x2="265.7" y2="97.5" class="ln"/>
+<line x1="109.7" y1="126.0" x2="85.3" y2="164.0" class="ln"/>
+<line x1="130.3" y1="126.0" x2="154.7" y2="164.0" class="ln gr"/>
+<line x1="269.7" y1="126.0" x2="245.3" y2="164.0" class="ln"/>
+<line x1="290.3" y1="126.0" x2="314.7" y2="164.0" class="ln"/>
+<circle cx="200.0" cy="40.0" r="19" class="ac"/>
+<text x="200.0" y="40.0" text-anchor="middle" dominant-baseline="central" class="m b">50</text>
+<circle cx="120.0" cy="110.0" r="19" class="ac"/>
+<text x="120.0" y="110.0" text-anchor="middle" dominant-baseline="central" class="m b">30</text>
+<circle cx="280.0" cy="110.0" r="19" class="pl"/>
+<text x="280.0" y="110.0" text-anchor="middle" dominant-baseline="central" class="m b">70</text>
+<circle cx="75.0" cy="180.0" r="19" class="pl"/>
+<text x="75.0" y="180.0" text-anchor="middle" dominant-baseline="central" class="m b">20</text>
+<circle cx="165.0" cy="180.0" r="19" class="ac"/>
+<text x="165.0" y="180.0" text-anchor="middle" dominant-baseline="central" class="m b">40</text>
+<circle cx="235.0" cy="180.0" r="19" class="pl"/>
+<text x="235.0" y="180.0" text-anchor="middle" dominant-baseline="central" class="m b">60</text>
+<circle cx="325.0" cy="180.0" r="19" class="pl"/>
+<text x="325.0" y="180.0" text-anchor="middle" dominant-baseline="central" class="m b">80</text>
+<text x="105.0" y="72.0" text-anchor="end" dominant-baseline="central" class="g">40 ＜ 50 → 左</text>
+<text x="165.0" y="212.0" text-anchor="middle" dominant-baseline="central" class="g">40 ＞ 30 → 右</text>
+<rect x="420.0" y="60.0" width="190.0" height="100.0" rx="6" class="pl"/>
+<text x="515.0" y="85.0" text-anchor="middle" dominant-baseline="central" class="s">比べるたびに</text>
+<text x="515.0" y="108.0" text-anchor="middle" dominant-baseline="central">探す範囲が半分になる</text>
+<text x="515.0" y="135.0" text-anchor="middle" dominant-baseline="central" class="s">7個なら最大3回で見つかる</text>
+</svg>

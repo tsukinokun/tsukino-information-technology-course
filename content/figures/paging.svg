@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" style="max-width:640px">
+<text x="80.0" y="18.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:13px">プログラム（仮想記憶）</text>
+<rect x="30.0" y="35.0" width="100.0" height="32.0" rx="0" class="ac"/>
+<text x="80.0" y="51.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">ページ0</text>
+<rect x="30.0" y="73.0" width="100.0" height="32.0" rx="0" class="pl"/>
+<text x="80.0" y="89.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">ページ1</text>
+<rect x="30.0" y="111.0" width="100.0" height="32.0" rx="0" class="ac"/>
+<text x="80.0" y="127.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">ページ2</text>
+<rect x="30.0" y="149.0" width="100.0" height="32.0" rx="0" class="pl"/>
+<text x="80.0" y="165.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">ページ3</text>
+<rect x="30.0" y="187.0" width="100.0" height="32.0" rx="0" class="pl"/>
+<text x="80.0" y="203.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">ページ4</text>
+<text x="320.0" y="18.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:13px">主記憶</text>
+<rect x="260.0" y="35.0" width="120.0" height="32.0" rx="0" class="ac"/>
+<text x="320.0" y="51.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">ページ2</text>
+<rect x="260.0" y="73.0" width="120.0" height="32.0" rx="0" class="bx"/>
+<text x="320.0" y="89.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">別のプログラム</text>
+<rect x="260.0" y="111.0" width="120.0" height="32.0" rx="0" class="ac"/>
+<text x="320.0" y="127.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">ページ0</text>
+<rect x="260.0" y="149.0" width="120.0" height="32.0" rx="0" class="pl"/>
+<text x="320.0" y="165.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">空き</text>
+<text x="550.0" y="18.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:13px">補助記憶</text>
+<rect x="490.0" y="35.0" width="120.0" height="180.0" rx="10" class="bx"/>
+<rect x="505.0" y="55.0" width="90.0" height="32.0" rx="0" class="pl"/>
+<text x="550.0" y="71.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">ページ1</text>
+<rect x="505.0" y="100.0" width="90.0" height="32.0" rx="0" class="pl"/>
+<text x="550.0" y="116.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">ページ3</text>
+<rect x="505.0" y="145.0" width="90.0" height="32.0" rx="0" class="pl"/>
+<text x="550.0" y="161.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">ページ4</text>
+<line x1="130.0" y1="51.0" x2="260.0" y2="127.0" class="ln"/>
+<polygon points="260.0,127.0 251.0,126.2 254.9,119.6" class="hd"/>
+<line x1="130.0" y1="127.0" x2="260.0" y2="51.0" class="ln"/>
+<polygon points="260.0,51.0 254.9,58.4 251.0,51.8" class="hd"/>
+<line x1="490.0" y1="160.0" x2="380.0" y2="150.0" class="ln"/>
+<polygon points="380.0,150.0 388.5,147.0 387.8,154.5" class="hd"/>
+<text x="435.0" y="169.0" text-anchor="middle" dominant-baseline="central" class="s">ページイン</text>
+<line x1="380.0" y1="110.0" x2="490.0" y2="100.0" class="ln"/>
+<polygon points="490.0,100.0 482.2,104.5 481.5,97.0" class="hd"/>
+<text x="435.0" y="93.0" text-anchor="middle" dominant-baseline="central" class="s">ページアウト</text>
+<text x="320.0" y="225.0" text-anchor="middle" dominant-baseline="central" class="s">主記憶にないページを使う → ページフォールト → ページイン</text>
+</svg>

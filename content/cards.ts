@@ -2,6 +2,16 @@
 // algo（アルゴリズム）は擬似言語の短い抜粋を、figure（構成図）は等幅の図を載せる。
 // 図や数値は、教科書的に確かな内容だけを書くこと。擬似言語は IPA の擬似言語の記法に合わせる。
 
+import { CARDS_INTRO } from "./cards-intro";
+import { CARDS_THEORY } from "./cards-theory";
+import { CARDS_HW } from "./cards-hw";
+import { CARDS_DBNET } from "./cards-dbnet";
+import { CARDS_SECDEV } from "./cards-secdev";
+import { CARDS_MGMT } from "./cards-mgmt";
+import { CARDS_STRATEGY } from "./cards-strategy";
+import { CARDS_KAMOKUB } from "./cards-kamokub";
+import { CARDS_FINAL } from "./cards-final";
+
 export type FigureCardData = {
   id: string;
   name: string; // カードの名前
@@ -13,45 +23,8 @@ export type FigureCardData = {
   rarity: 1 | 2 | 3; // ★の数（試験での重要度）
 };
 
-export const CARDS: FigureCardData[] = [
-  {
-    id: "five-units",
-    name: "コンピュータの五大装置",
-    category: "figure",
-    field: "テクノロジ系／コンピュータ構成要素",
-    figure: [
-      "        +--------------+",
-      "        |   制御装置   |",
-      "        +------+-------+",
-      "               | 指示",
-      " +------+  +---v----+  +------+",
-      " | 入力 |->| 記憶   |->| 出力 |",
-      " +------+  +---^----+  +------+",
-      "               |",
-      "        +------v-------+",
-      "        |   演算装置   |",
-      "        +--------------+",
-    ].join("\n"),
-    summary:
-      "コンピュータは入力・記憶・演算・制御・出力の5つの装置でできている。制御装置と演算装置をまとめたものがCPU。プログラムもデータも主記憶に置いて動かす（プログラム内蔵方式）。",
-    rarity: 3,
-  },
-  {
-    id: "binary-weights",
-    name: "2進数の桁の重み",
-    category: "figure",
-    field: "テクノロジ系／基礎理論",
-    figure: [
-      " 重み  128 64 32 16  8  4  2  1",
-      " 2進数   0  1  0  0  1  0  1  1",
-      "            |        |     |  |",
-      "           64   +    8  +  2 +1 = 75",
-    ].join("\n"),
-    summary:
-      "2進数は右の桁から 1, 2, 4, 8 … と、桁が一つ上がるごとに重みが2倍になる。1が立っている桁の重みを足せば10進数になる。nビットで表せるのは 2のn乗 通り。",
-    rarity: 3,
-  },
-];
+// 科目ごとのカードは cards-<科目>.ts に分けて置き、ここでまとめる
+export const CARDS: FigureCardData[] = [...CARDS_INTRO, ...CARDS_THEORY, ...CARDS_HW, ...CARDS_DBNET, ...CARDS_SECDEV, ...CARDS_MGMT, ...CARDS_STRATEGY, ...CARDS_KAMOKUB, ...CARDS_FINAL];
 
 export function findCard(id?: string): FigureCardData | undefined {
   return id ? CARDS.find((c) => c.id === id) : undefined;

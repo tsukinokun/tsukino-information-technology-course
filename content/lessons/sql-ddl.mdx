@@ -1,0 +1,90 @@
+---
+syllabus: Ver.9.1
+---
+
+<Talk who="you">
+SELECTで取り出すのはわかりました。表を作ったり、データを入れたりもSQLでやるんですか？
+</Talk>
+
+<Talk who="tsukino">
+はい。SQLには役割で3種類あります。今日は表を**定義**する文と、データを**更新**する文、そして**ビュー**と**権限**を学びます。
+</Talk>
+
+## ■ SQLの3つの種類
+
+| 種類 | 役割 | 主な文 |
+| --- | --- | --- |
+| **DDL**（データ定義言語） | 表などの構造を定義する | CREATE、ALTER、DROP |
+| **DML**（データ操作言語） | データを操作する | SELECT、INSERT、UPDATE、DELETE |
+| **DCL**（データ制御言語） | 権限などを制御する | GRANT、REVOKE |
+
+## ■ 表を作る
+
+<Pseudo title="社員表を作る">
+
+```
+CREATE TABLE 社員 (
+  社員番号   INTEGER PRIMARY KEY,
+  氏名       VARCHAR(20) NOT NULL,
+  部署コード CHAR(3) REFERENCES 部署(部署コード),
+  給与       INTEGER CHECK (給与 >= 0)
+)
+```
+
+</Pseudo>
+
+| 制約 | 意味 |
+| --- | --- |
+| **PRIMARY KEY** | 主キー（重複不可・NULL不可） |
+| **NOT NULL** | 空を許さない |
+| **UNIQUE** | 重複を許さない |
+| **REFERENCES / FOREIGN KEY** | 外部キー（参照先に存在する値だけ） |
+| **CHECK** | 値の条件 |
+
+## ■ データを更新する
+
+<Pseudo title="追加・更新・削除">
+
+```
+INSERT INTO 社員 VALUES (5, '伊藤', 'A01', 32)
+UPDATE 社員 SET 給与 = 給与 + 2 WHERE 部署コード = 'A01'
+DELETE FROM 社員 WHERE 社員番号 = 5
+```
+
+</Pseudo>
+
+<Caution>
+
+UPDATE や DELETE で **WHERE を書き忘れると、すべての行が対象になります**。現場ではいちばん怖いミスの一つです。
+
+</Caution>
+
+## ■ ビューと権限
+
+<Talk who="tsukino">
+**ビュー**は、SELECT の結果に名前をつけて、表のように扱えるようにした**仮想の表**です。
+</Talk>
+
+<Pseudo title="給与を見せないビュー">
+
+```
+CREATE VIEW 社員一覧 AS
+  SELECT 社員番号, 氏名 FROM 社員
+```
+
+</Pseudo>
+
+<Point>
+
+ビューを使うと、利用者に**必要な列だけを見せる**ことができ、セキュリティに役立ちます。さらに **GRANT** で「誰に、どの表やビューに、何をしてよいか」を与え、**REVOKE** で取り消します。
+
+</Point>
+
+<Summary>
+
+- SQL は **DDL**（定義）・**DML**（操作）・**DCL**（制御）に分かれる
+- **CREATE TABLE** で表を作り、PRIMARY KEY・NOT NULL・UNIQUE・外部キー・CHECK などの制約をつける
+- **INSERT・UPDATE・DELETE** でデータを更新する。WHERE の書き忘れに注意
+- **ビュー**は仮想の表で、見せる列を絞れる。権限は **GRANT** で与え **REVOKE** で取り消す
+
+</Summary>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" style="max-width:640px">
+<text x="150.0" y="20.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:13px">直列：全部が動いて初めて動く</text>
+<line x1="20.0" y1="80.0" x2="60.0" y2="80.0" class="ln"/>
+<rect x="60.0" y="55.0" width="70.0" height="50.0" rx="6" class="ac"/>
+<text x="95.0" y="80.0" text-anchor="middle" dominant-baseline="central" class="b">A</text>
+<line x1="130.0" y1="80.0" x2="170.0" y2="80.0" class="ln"/>
+<rect x="170.0" y="55.0" width="70.0" height="50.0" rx="6" class="ac"/>
+<text x="205.0" y="80.0" text-anchor="middle" dominant-baseline="central" class="b">B</text>
+<line x1="240.0" y1="80.0" x2="280.0" y2="80.0" class="ln"/>
+<text x="150.0" y="140.0" text-anchor="middle" dominant-baseline="central" class="m">稼働率 ＝ A × B</text>
+<text x="150.0" y="165.0" text-anchor="middle" dominant-baseline="central" class="s m">0.9 × 0.9 ＝ 0.81</text>
+<text x="480.0" y="20.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:13px">並列：どれか1つ動けば動く</text>
+<polyline points="340.0,100.0 380.0,100.0 380.0,60.0 420.0,60.0" class="ln"/>
+<polyline points="380.0,100.0 380.0,140.0 420.0,140.0" class="ln"/>
+<rect x="420.0" y="37.0" width="70.0" height="46.0" rx="6" class="ac"/>
+<text x="455.0" y="60.0" text-anchor="middle" dominant-baseline="central" class="b">A</text>
+<rect x="420.0" y="117.0" width="70.0" height="46.0" rx="6" class="ac"/>
+<text x="455.0" y="140.0" text-anchor="middle" dominant-baseline="central" class="b">B</text>
+<polyline points="490.0,60.0 530.0,60.0 530.0,140.0 490.0,140.0" class="ln"/>
+<line x1="530.0" y1="100.0" x2="570.0" y2="100.0" class="ln"/>
+<text x="480.0" y="185.0" text-anchor="middle" dominant-baseline="central" class="m">稼働率 ＝ 1 －（1 － A）（1 － B）</text>
+<text x="480.0" y="208.0" text-anchor="middle" dominant-baseline="central" class="s m">1 － 0.1 × 0.1 ＝ 0.99</text>
+</svg>

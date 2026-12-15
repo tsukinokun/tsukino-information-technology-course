@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 230" style="max-width:640px">
+<rect x="20.0" y="15.0" width="170.0" height="27.0" rx="0" class="pl"/>
+<text x="105.0" y="28.5" text-anchor="middle" dominant-baseline="central" style="font-size:12px">7 アプリケーション</text>
+<rect x="20.0" y="44.0" width="170.0" height="27.0" rx="0" class="pl"/>
+<text x="105.0" y="57.5" text-anchor="middle" dominant-baseline="central" style="font-size:12px">6 プレゼンテーション</text>
+<rect x="20.0" y="73.0" width="170.0" height="27.0" rx="0" class="pl"/>
+<text x="105.0" y="86.5" text-anchor="middle" dominant-baseline="central" style="font-size:12px">5 セッション</text>
+<rect x="20.0" y="102.0" width="170.0" height="27.0" rx="0" class="pl"/>
+<text x="105.0" y="115.5" text-anchor="middle" dominant-baseline="central" style="font-size:12px">4 トランスポート</text>
+<rect x="20.0" y="131.0" width="170.0" height="27.0" rx="0" class="pl"/>
+<text x="105.0" y="144.5" text-anchor="middle" dominant-baseline="central" style="font-size:12px">3 ネットワーク</text>
+<rect x="20.0" y="160.0" width="170.0" height="27.0" rx="0" class="pl"/>
+<text x="105.0" y="173.5" text-anchor="middle" dominant-baseline="central" style="font-size:12px">2 データリンク</text>
+<rect x="20.0" y="189.0" width="170.0" height="27.0" rx="0" class="pl"/>
+<text x="105.0" y="202.5" text-anchor="middle" dominant-baseline="central" style="font-size:12px">1 物理</text>
+<text x="105.0" y="222.0" text-anchor="middle" dominant-baseline="central" class="s">OSI</text>
+<rect x="220.0" y="15.0" width="210.0" height="85.0" rx="0" class="ac"/>
+<text x="325.0" y="57.5" text-anchor="middle" dominant-baseline="central" style="font-size:13px">アプリケーション層</text>
+<text x="445.0" y="57.5" text-anchor="start" dominant-baseline="central" class="m" style="font-size:13px">HTTP・SMTP・POP3・DNS</text>
+<rect x="220.0" y="102.0" width="210.0" height="27.0" rx="0" class="bx"/>
+<text x="325.0" y="115.5" text-anchor="middle" dominant-baseline="central" style="font-size:13px">トランスポート層</text>
+<text x="445.0" y="115.5" text-anchor="start" dominant-baseline="central" class="m" style="font-size:13px">TCP・UDP</text>
+<rect x="220.0" y="131.0" width="210.0" height="27.0" rx="0" class="wn"/>
+<text x="325.0" y="144.5" text-anchor="middle" dominant-baseline="central" style="font-size:13px">インターネット層</text>
+<text x="445.0" y="144.5" text-anchor="start" dominant-baseline="central" class="m" style="font-size:13px">IP・ICMP</text>
+<rect x="220.0" y="160.0" width="210.0" height="56.0" rx="0" class="bx"/>
+<text x="325.0" y="188.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">ネットワークインタフェース層</text>
+<text x="445.0" y="188.0" text-anchor="start" dominant-baseline="central" class="m" style="font-size:13px">イーサネット・ARP</text>
+<text x="325.0" y="222.0" text-anchor="middle" dominant-baseline="central" class="s">TCP/IP</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" style="max-width:640px">
+<rect x="20.0" y="95.0" width="120.0" height="54.0" rx="6" class="bx"/>
+<text x="80.0" y="122.0" text-anchor="middle" dominant-baseline="central">インターネット</text>
+<rect x="220.0" y="85.0" width="110.0" height="74.0" rx="6" class="wn"/>
+<text x="275.0" y="114.0" text-anchor="middle" dominant-baseline="central" class="b">ファイア</text>
+<text x="275.0" y="133.0" text-anchor="middle" dominant-baseline="central" class="s">ウォール</text>
+<rect x="410.0" y="20.0" width="210.0" height="90.0" rx="10" class="ac"/>
+<text x="515.0" y="38.0" text-anchor="middle" dominant-baseline="central" class="b">DMZ</text>
+<rect x="425.0" y="55.0" width="85.0" height="40.0" rx="6" class="pl"/>
+<text x="467.5" y="75.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">Web</text>
+<rect x="520.0" y="55.0" width="85.0" height="40.0" rx="6" class="pl"/>
+<text x="562.5" y="75.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">メール</text>
+<rect x="410.0" y="140.0" width="210.0" height="90.0" rx="10" class="bx"/>
+<text x="515.0" y="158.0" text-anchor="middle" dominant-baseline="central" class="b">内部LAN</text>
+<rect x="425.0" y="175.0" width="85.0" height="40.0" rx="6" class="pl"/>
+<text x="467.5" y="195.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">社員のPC</text>
+<rect x="520.0" y="175.0" width="85.0" height="40.0" rx="6" class="pl"/>
+<text x="562.5" y="195.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">業務サーバ</text>
+<line x1="140.0" y1="122.0" x2="220.0" y2="122.0" class="ln"/>
+<polygon points="220.0,122.0 211.8,125.8 211.8,118.2" class="hd"/>
+<polygon points="140.0,122.0 148.2,118.2 148.2,125.8" class="hd"/>
+<line x1="330.0" y1="105.0" x2="410.0" y2="70.0" class="ln gr"/>
+<polygon points="410.0,70.0 404.1,76.8 401.0,69.8" class="hd gr"/>
+<text x="300.0" y="50.0" text-anchor="middle" dominant-baseline="central" class="g" style="font-size:13px">公開サービスだけ通す</text>
+<line x1="330.0" y1="140.0" x2="410.0" y2="180.0" class="ln rd d"/>
+<polygon points="410.0,180.0 401.0,179.8 404.4,173.0" class="hd rd"/>
+<text x="300.0" y="205.0" text-anchor="middle" dominant-baseline="central" class="r" style="font-size:13px">外から内へは通さない</text>
+</svg>

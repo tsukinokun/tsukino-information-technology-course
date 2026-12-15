@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" style="max-width:640px">
+<text x="105.0" y="18.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:13px">職能別組織</text>
+<rect x="65.0" y="35.0" width="80.0" height="30.0" rx="6" class="ac"/>
+<text x="105.0" y="50.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">社長</text>
+<line x1="105.0" y1="65.0" x2="105.0" y2="80.0" class="ln"/>
+<line x1="40.0" y1="80.0" x2="170.0" y2="80.0" class="ln"/>
+<line x1="40.0" y1="80.0" x2="40.0" y2="92.0" class="ln"/>
+<rect x="10.0" y="92.0" width="60.0" height="30.0" rx="6" class="bx"/>
+<text x="40.0" y="107.0" text-anchor="middle" dominant-baseline="central" style="font-size:11px">営業</text>
+<line x1="105.0" y1="80.0" x2="105.0" y2="92.0" class="ln"/>
+<rect x="75.0" y="92.0" width="60.0" height="30.0" rx="6" class="bx"/>
+<text x="105.0" y="107.0" text-anchor="middle" dominant-baseline="central" style="font-size:11px">製造</text>
+<line x1="170.0" y1="80.0" x2="170.0" y2="92.0" class="ln"/>
+<rect x="140.0" y="92.0" width="60.0" height="30.0" rx="6" class="bx"/>
+<text x="170.0" y="107.0" text-anchor="middle" dominant-baseline="central" style="font-size:11px">経理</text>
+<text x="320.0" y="18.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:13px">事業部制組織</text>
+<rect x="280.0" y="35.0" width="80.0" height="30.0" rx="6" class="ac"/>
+<text x="320.0" y="50.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">社長</text>
+<line x1="320.0" y1="65.0" x2="320.0" y2="80.0" class="ln"/>
+<line x1="255.0" y1="80.0" x2="385.0" y2="80.0" class="ln"/>
+<line x1="255.0" y1="80.0" x2="255.0" y2="92.0" class="ln"/>
+<rect x="225.0" y="92.0" width="60.0" height="30.0" rx="6" class="wn"/>
+<text x="255.0" y="107.0" text-anchor="middle" dominant-baseline="central" style="font-size:11px">家電</text>
+<line x1="320.0" y1="80.0" x2="320.0" y2="92.0" class="ln"/>
+<rect x="290.0" y="92.0" width="60.0" height="30.0" rx="6" class="wn"/>
+<text x="320.0" y="107.0" text-anchor="middle" dominant-baseline="central" style="font-size:11px">車載</text>
+<line x1="385.0" y1="80.0" x2="385.0" y2="92.0" class="ln"/>
+<rect x="355.0" y="92.0" width="60.0" height="30.0" rx="6" class="wn"/>
+<text x="385.0" y="107.0" text-anchor="middle" dominant-baseline="central" style="font-size:11px">医療</text>
+<text x="510.0" y="18.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:13px">マトリックス組織</text>
+<rect x="460.0" y="35.0" width="50.0" height="28.0" rx="6" class="bx"/>
+<text x="485.0" y="49.0" text-anchor="middle" dominant-baseline="central" style="font-size:11px">営業</text>
+<rect x="515.0" y="35.0" width="50.0" height="28.0" rx="6" class="bx"/>
+<text x="540.0" y="49.0" text-anchor="middle" dominant-baseline="central" style="font-size:11px">製造</text>
+<rect x="570.0" y="35.0" width="50.0" height="28.0" rx="6" class="bx"/>
+<text x="595.0" y="49.0" text-anchor="middle" dominant-baseline="central" style="font-size:11px">経理</text>
+<rect x="410.0" y="75.0" width="45.0" height="30.0" rx="6" class="wn"/>
+<text x="432.5" y="90.0" text-anchor="middle" dominant-baseline="central" style="font-size:11px">家電</text>
+<rect x="410.0" y="120.0" width="45.0" height="30.0" rx="6" class="wn"/>
+<text x="432.5" y="135.0" text-anchor="middle" dominant-baseline="central" style="font-size:11px">車載</text>
+<line x1="485.0" y1="63.0" x2="485.0" y2="81.0" class="ln mu"/>
+<line x1="455.0" y1="90.0" x2="476.0" y2="90.0" class="ln mu"/>
+<circle cx="485.0" cy="90.0" r="9" class="pl"/>
+<line x1="485.0" y1="63.0" x2="485.0" y2="126.0" class="ln mu"/>
+<line x1="455.0" y1="135.0" x2="476.0" y2="135.0" class="ln mu"/>
+<circle cx="485.0" cy="135.0" r="9" class="pl"/>
+<line x1="540.0" y1="63.0" x2="540.0" y2="81.0" class="ln mu"/>
+<line x1="455.0" y1="90.0" x2="531.0" y2="90.0" class="ln mu"/>
+<circle cx="540.0" cy="90.0" r="9" class="pl"/>
+<line x1="540.0" y1="63.0" x2="540.0" y2="126.0" class="ln mu"/>
+<line x1="455.0" y1="135.0" x2="531.0" y2="135.0" class="ln mu"/>
+<circle cx="540.0" cy="135.0" r="9" class="pl"/>
+<line x1="595.0" y1="63.0" x2="595.0" y2="81.0" class="ln mu"/>
+<line x1="455.0" y1="90.0" x2="586.0" y2="90.0" class="ln mu"/>
+<circle cx="595.0" cy="90.0" r="9" class="pl"/>
+<line x1="595.0" y1="63.0" x2="595.0" y2="126.0" class="ln mu"/>
+<line x1="455.0" y1="135.0" x2="586.0" y2="135.0" class="ln mu"/>
+<circle cx="595.0" cy="135.0" r="9" class="pl"/>
+<text x="100.0" y="150.0" text-anchor="middle" dominant-baseline="central" class="s">仕事の種類で分ける</text>
+<text x="320.0" y="142.2" text-anchor="middle" dominant-baseline="central" class="s">製品・地域ごとに</text>
+<text x="320.0" y="157.8" text-anchor="middle" dominant-baseline="central" class="s">利益に責任をもつ</text>
+<text x="520.0" y="182.2" text-anchor="middle" dominant-baseline="central" class="s">1人に上司が2人</text>
+<text x="520.0" y="197.8" text-anchor="middle" dominant-baseline="central" class="s">（職能と事業）</text>
+</svg>

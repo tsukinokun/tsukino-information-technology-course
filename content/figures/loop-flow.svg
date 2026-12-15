@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" style="max-width:640px">
+<text x="140.0" y="18.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:14px">while（前判定）</text>
+<polygon points="140.0,50.0 215.0,80.0 140.0,110.0 65.0,80.0" class="wn"/>
+<text x="140.0" y="80.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">条件式</text>
+<line x1="140.0" y1="35.0" x2="140.0" y2="50.0" class="ln"/>
+<polygon points="140.0,50.0 136.2,41.8 143.8,41.8" class="hd"/>
+<line x1="140.0" y1="110.0" x2="140.0" y2="150.0" class="ln"/>
+<polygon points="140.0,150.0 136.2,141.8 143.8,141.8" class="hd"/>
+<text x="154.0" y="130.0" text-anchor="middle" dominant-baseline="central" class="g">真</text>
+<rect x="80.0" y="150.0" width="120.0" height="40.0" rx="6" class="ac"/>
+<text x="140.0" y="170.0" text-anchor="middle" dominant-baseline="central">処理</text>
+<polyline points="80.0,170.0 35.0,170.0 35.0,60.0 65.0,60.0" class="ln"/>
+<polygon points="65.0,60.0 56.8,63.8 56.8,56.2" class="hd"/>
+<polyline points="215.0,80.0 260.0,80.0 260.0,250.0" class="ln"/>
+<polygon points="260.0,250.0 256.2,241.8 263.8,241.8" class="hd"/>
+<text x="240.0" y="68.0" text-anchor="middle" dominant-baseline="central" class="r">偽</text>
+<text x="140.0" y="222.2" text-anchor="middle" dominant-baseline="central" class="s">最初に偽なら</text>
+<text x="140.0" y="237.8" text-anchor="middle" dominant-baseline="central" class="s">1回も実行しない</text>
+<text x="470.0" y="18.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:14px">do-while（後判定）</text>
+<line x1="470.0" y1="35.0" x2="470.0" y2="60.0" class="ln"/>
+<polygon points="470.0,60.0 466.2,51.8 473.8,51.8" class="hd"/>
+<rect x="410.0" y="60.0" width="120.0" height="40.0" rx="6" class="ac"/>
+<text x="470.0" y="80.0" text-anchor="middle" dominant-baseline="central">処理</text>
+<line x1="470.0" y1="100.0" x2="470.0" y2="140.0" class="ln"/>
+<polygon points="470.0,140.0 466.2,131.8 473.8,131.8" class="hd"/>
+<polygon points="470.0,140.0 545.0,170.0 470.0,200.0 395.0,170.0" class="wn"/>
+<text x="470.0" y="170.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">条件式</text>
+<polyline points="395.0,170.0 360.0,170.0 360.0,50.0 470.0,50.0" class="ln"/>
+<polygon points="470.0,50.0 461.8,53.8 461.8,46.2" class="hd"/>
+<text x="348.0" y="110.0" text-anchor="middle" dominant-baseline="central" class="g">真</text>
+<line x1="470.0" y1="200.0" x2="470.0" y2="255.0" class="ln"/>
+<polygon points="470.0,255.0 466.2,246.8 473.8,246.8" class="hd"/>
+<text x="484.0" y="227.5" text-anchor="middle" dominant-baseline="central" class="r">偽</text>
+<text x="590.0" y="232.2" text-anchor="middle" dominant-baseline="central" class="s">必ず1回は</text>
+<text x="590.0" y="247.8" text-anchor="middle" dominant-baseline="central" class="s">実行する</text>
+</svg>

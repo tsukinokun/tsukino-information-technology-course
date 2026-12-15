@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 230" style="max-width:640px">
+<rect x="20.0" y="40.0" width="130.0" height="60.0" rx="6" class="ac"/>
+<text x="85.0" y="62.0" text-anchor="middle" dominant-baseline="central">レジ（POS端末）</text>
+<text x="85.0" y="81.0" text-anchor="middle" dominant-baseline="central" class="s">何が・いつ・いくつ</text>
+<rect x="255.0" y="40.0" width="130.0" height="60.0" rx="6" class="bx"/>
+<text x="320.0" y="62.0" text-anchor="middle" dominant-baseline="central">本部のサーバ</text>
+<text x="320.0" y="81.0" text-anchor="middle" dominant-baseline="central" class="s">売上を集計</text>
+<rect x="490.0" y="20.0" width="130.0" height="50.0" rx="6" class="bx"/>
+<text x="555.0" y="37.0" text-anchor="middle" dominant-baseline="central">発注</text>
+<text x="555.0" y="56.0" text-anchor="middle" dominant-baseline="central" class="s">足りない商品を</text>
+<rect x="490.0" y="100.0" width="130.0" height="50.0" rx="6" class="bx"/>
+<text x="555.0" y="117.0" text-anchor="middle" dominant-baseline="central">分析</text>
+<text x="555.0" y="136.0" text-anchor="middle" dominant-baseline="central" class="s">売れ筋・時間帯</text>
+<rect x="255.0" y="150.0" width="130.0" height="50.0" rx="6" class="bx"/>
+<text x="320.0" y="175.0" text-anchor="middle" dominant-baseline="central">配送センター</text>
+<line x1="150.0" y1="70.0" x2="255.0" y2="70.0" class="ln"/>
+<polygon points="255.0,70.0 246.8,73.8 246.8,66.2" class="hd"/>
+<text x="202.5" y="59.0" text-anchor="middle" dominant-baseline="central" class="s">売上データ</text>
+<line x1="385.0" y1="60.0" x2="490.0" y2="45.0" class="ln"/>
+<polygon points="490.0,45.0 482.5,49.9 481.4,42.4" class="hd"/>
+<line x1="385.0" y1="80.0" x2="490.0" y2="125.0" class="ln"/>
+<polygon points="490.0,125.0 481.0,125.3 484.0,118.3" class="hd"/>
+<polyline points="555.0,70.0 555.0,88.0 440.0,88.0 440.0,175.0 385.0,175.0" class="ln"/>
+<polygon points="385.0,175.0 393.2,171.2 393.2,178.8" class="hd"/>
+<text x="470.0" y="190.0" text-anchor="middle" dominant-baseline="central" class="s">商品を届ける</text>
+<polyline points="255.0,175.0 85.0,175.0 85.0,100.0" class="ln"/>
+<polygon points="85.0,100.0 88.8,108.2 81.2,108.2" class="hd"/>
+<text x="170.0" y="190.0" text-anchor="middle" dominant-baseline="central" class="s">店へ配送</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 170" style="max-width:640px">
+<rect x="40.0" y="40.0" width="130.0" height="40.0" rx="0" class="ac"/>
+<text x="105.0" y="60.0" text-anchor="middle" dominant-baseline="central" class="m b">192</text>
+<text x="105.0" y="95.0" text-anchor="middle" dominant-baseline="central" class="s">8ビット</text>
+<text x="175.0" y="60.0" text-anchor="middle" dominant-baseline="central" class="b">.</text>
+<rect x="180.0" y="40.0" width="130.0" height="40.0" rx="0" class="ac"/>
+<text x="245.0" y="60.0" text-anchor="middle" dominant-baseline="central" class="m b">168</text>
+<text x="245.0" y="95.0" text-anchor="middle" dominant-baseline="central" class="s">8ビット</text>
+<text x="315.0" y="60.0" text-anchor="middle" dominant-baseline="central" class="b">.</text>
+<rect x="320.0" y="40.0" width="130.0" height="40.0" rx="0" class="ac"/>
+<text x="385.0" y="60.0" text-anchor="middle" dominant-baseline="central" class="m b">1</text>
+<text x="385.0" y="95.0" text-anchor="middle" dominant-baseline="central" class="s">8ビット</text>
+<text x="455.0" y="60.0" text-anchor="middle" dominant-baseline="central" class="b">.</text>
+<rect x="460.0" y="40.0" width="130.0" height="40.0" rx="0" class="wn"/>
+<text x="525.0" y="60.0" text-anchor="middle" dominant-baseline="central" class="m b">10</text>
+<text x="525.0" y="95.0" text-anchor="middle" dominant-baseline="central" class="s">8ビット</text>
+<line x1="40.0" y1="115.0" x2="450.0" y2="115.0" class="ln gr"/>
+<line x1="40.0" y1="110.0" x2="40.0" y2="120.0" class="ln gr"/>
+<line x1="450.0" y1="110.0" x2="450.0" y2="120.0" class="ln gr"/>
+<text x="245.0" y="132.0" text-anchor="middle" dominant-baseline="central" class="g" style="font-size:13px">ネットワーク部（24ビット）：どのネットワークか</text>
+<line x1="460.0" y1="115.0" x2="590.0" y2="115.0" class="ln am"/>
+<text x="525.0" y="132.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:13px">ホスト部（8ビット）</text>
+<text x="525.0" y="152.0" text-anchor="middle" dominant-baseline="central" class="s">どの機器か</text>
+<text x="320.0" y="20.0" text-anchor="middle" dominant-baseline="central" class="m b" style="font-size:16px">192.168.1.10/24</text>
+</svg>

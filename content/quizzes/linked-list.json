@@ -1,0 +1,59 @@
+{
+ "questions": [
+  {
+   "q": "連結リストで、ポインタ p を次の要素に進める処理はどれ？",
+   "choices": [
+    "p ← p.next",
+    "p ← p.val",
+    "p.next ← p",
+    "p ← p ＋ 1"
+   ],
+   "answer": 0,
+   "explanation": "次の要素への参照 next をたどります。"
+  },
+  {
+   "q": "要素 p のうしろに新しい要素 q を挿入する正しい手順はどれ？",
+   "choices": [
+    "q.next ← p.next のあと p.next ← q",
+    "p.next ← q のあと q.next ← p.next",
+    "q.next ← p のあと p.next ← q",
+    "p.next ← q.next のあと q.next ← p"
+   ],
+   "answer": 0,
+   "explanation": "先に q から元の次へつなぎ、そのあと p から q へつなぎます。"
+  },
+  {
+   "q": "要素 p の次の要素を削除する処理はどれ？",
+   "choices": [
+    "p.next ← p.next.next",
+    "p ← p.next",
+    "p.next ← p",
+    "p.next.next ← p"
+   ],
+   "answer": 0,
+   "explanation": "次の次につなぎ替えて飛ばします。"
+  },
+  {
+   "q": "連結リストが配列より苦手なことはどれ？",
+   "choices": [
+    "何番目かの要素にすばやくアクセスすること",
+    "途中への挿入",
+    "途中からの削除",
+    "要素の数を増やすこと"
+   ],
+   "answer": 0,
+   "explanation": "先頭から順にたどる必要があるので、n番目へのアクセスは遅くなります。"
+  },
+  {
+   "q": "連結リストの最後の要素の next に入っているものはどれ？",
+   "choices": [
+    "未定義（次の要素がない）",
+    "先頭の要素",
+    "自分自身",
+    "0番目の要素"
+   ],
+   "answer": 0,
+   "explanation": "次がないことを未定義で表します。"
+  }
+ ]
+}

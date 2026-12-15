@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200" style="max-width:640px">
+<rect x="10.0" y="40.0" width="150.0" height="110.0" rx="0" class="pl"/>
+<circle cx="65.0" cy="95.0" r="38" class="ac"/>
+<circle cx="105.0" cy="95.0" r="38" class="ac"/>
+<circle cx="65.0" cy="95.0" r="38" class="nf"/>
+<circle cx="105.0" cy="95.0" r="38" class="nf"/>
+<text x="51.0" y="95.0" text-anchor="middle" dominant-baseline="central" class="b">A</text>
+<text x="119.0" y="95.0" text-anchor="middle" dominant-baseline="central" class="b">B</text>
+<text x="85.0" y="22.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:13px">A ∪ B（和集合）</text>
+<text x="85.0" y="170.0" text-anchor="middle" dominant-baseline="central" class="s m">OR</text>
+<rect x="168.0" y="40.0" width="150.0" height="110.0" rx="0" class="pl"/>
+<clipPath id="set-venn-1"><circle cx="263" cy="95" r="38"/></clipPath>
+<circle cx="223" cy="95" r="38" class="ac" clip-path="url(#set-venn-1)"/>
+<circle cx="223.0" cy="95.0" r="38" class="nf"/>
+<circle cx="263.0" cy="95.0" r="38" class="nf"/>
+<text x="209.0" y="95.0" text-anchor="middle" dominant-baseline="central" class="b">A</text>
+<text x="277.0" y="95.0" text-anchor="middle" dominant-baseline="central" class="b">B</text>
+<text x="243.0" y="22.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:13px">A ∩ B（積集合）</text>
+<text x="243.0" y="170.0" text-anchor="middle" dominant-baseline="central" class="s m">AND</text>
+<rect x="326.0" y="40.0" width="150.0" height="110.0" rx="0" class="pl"/>
+<rect x="326.0" y="40.0" width="150.0" height="110.0" rx="0" class="ac"/>
+<circle cx="381.0" cy="95.0" r="38" class="pl"/>
+<circle cx="381.0" cy="95.0" r="38" class="nf"/>
+<circle cx="421.0" cy="95.0" r="38" class="nf"/>
+<text x="367.0" y="95.0" text-anchor="middle" dominant-baseline="central" class="b">A</text>
+<text x="435.0" y="95.0" text-anchor="middle" dominant-baseline="central" class="b">B</text>
+<text x="401.0" y="22.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:13px">Ā（補集合）</text>
+<text x="401.0" y="170.0" text-anchor="middle" dominant-baseline="central" class="s m">NOT</text>
+<rect x="484.0" y="40.0" width="150.0" height="110.0" rx="0" class="pl"/>
+<circle cx="539.0" cy="95.0" r="38" class="ac"/>
+<clipPath id="set-venn-3"><circle cx="539" cy="95" r="38"/></clipPath>
+<circle cx="579" cy="95" r="38" class="pl" clip-path="url(#set-venn-3)"/>
+<circle cx="539.0" cy="95.0" r="38" class="nf"/>
+<circle cx="579.0" cy="95.0" r="38" class="nf"/>
+<text x="525.0" y="95.0" text-anchor="middle" dominant-baseline="central" class="b">A</text>
+<text x="593.0" y="95.0" text-anchor="middle" dominant-baseline="central" class="b">B</text>
+<text x="559.0" y="22.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:13px">A － B（差集合）</text>
+<text x="559.0" y="170.0" text-anchor="middle" dominant-baseline="central" class="s m">A AND (NOT B)</text>
+</svg>

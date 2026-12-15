@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 270" style="max-width:640px">
+<rect x="20.0" y="15.0" width="80.0" height="30.0" rx="6" class="bx"/>
+<text x="60.0" y="30.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">/（ルート）</text>
+<rect x="20.0" y="70.0" width="80.0" height="30.0" rx="6" class="pl"/>
+<text x="60.0" y="85.0" text-anchor="middle" dominant-baseline="central" class="m">home</text>
+<rect x="20.0" y="125.0" width="80.0" height="30.0" rx="6" class="pl"/>
+<text x="60.0" y="140.0" text-anchor="middle" dominant-baseline="central" class="m">tsukino</text>
+<rect x="20.0" y="180.0" width="80.0" height="30.0" rx="6" class="pl"/>
+<text x="60.0" y="195.0" text-anchor="middle" dominant-baseline="central" class="m">docs</text>
+<rect x="160.0" y="180.0" width="80.0" height="30.0" rx="6" class="ac"/>
+<text x="200.0" y="195.0" text-anchor="middle" dominant-baseline="central" class="m">music</text>
+<rect x="10.0" y="230.0" width="110.0" height="30.0" rx="6" class="wn"/>
+<text x="65.0" y="245.0" text-anchor="middle" dominant-baseline="central" class="m">report.txt</text>
+<line x1="60.0" y1="45.0" x2="60.0" y2="70.0" class="ln"/>
+<line x1="60.0" y1="100.0" x2="60.0" y2="125.0" class="ln"/>
+<line x1="60.0" y1="155.0" x2="60.0" y2="180.0" class="ln"/>
+<line x1="60.0" y1="210.0" x2="60.0" y2="230.0" class="ln"/>
+<polyline points="60.0,167.0 200.0,167.0 200.0,180.0" class="ln"/>
+<text x="250.0" y="195.0" text-anchor="start" dominant-baseline="central" class="s">← カレントディレクトリ</text>
+<path d="M185.0,180.0 Q175.0,135.0 102.0,137.0" class="ln gr"/>
+<polygon points="102.0,137.0 110.0,133.0 110.3,140.6" class="hd gr"/>
+<text x="170.0" y="128.0" text-anchor="start" dominant-baseline="central" class="g" style="font-size:12px">..（親へ）</text>
+<path d="M102.0,148.0 Q140.0,175.0 102.0,192.0" class="ln gr"/>
+<polygon points="102.0,192.0 107.9,185.2 111.0,192.1" class="hd gr"/>
+<text x="132.0" y="210.0" text-anchor="start" dominant-baseline="central" class="g" style="font-size:12px">docs へ</text>
+<rect x="330.0" y="20.0" width="290.0" height="64.0" rx="6" class="pl"/>
+<text x="475.0" y="40.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:13px">絶対パス（ルートから）</text>
+<text x="475.0" y="66.0" text-anchor="middle" dominant-baseline="central" class="m" style="font-size:13px">/home/tsukino/docs/report.txt</text>
+<rect x="330.0" y="100.0" width="290.0" height="64.0" rx="6" class="ac"/>
+<text x="475.0" y="120.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:13px">相対パス（music から）</text>
+<text x="475.0" y="146.0" text-anchor="middle" dominant-baseline="central" class="m" style="font-size:13px">../docs/report.txt</text>
+</svg>

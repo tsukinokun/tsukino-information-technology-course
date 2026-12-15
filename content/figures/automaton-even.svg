@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 210" style="max-width:600px">
+<line x1="95.0" y1="115.0" x2="160.0" y2="115.0" class="ln"/>
+<polygon points="160.0,115.0 151.8,118.8 151.8,111.2" class="hd"/>
+<text x="127.5" y="103.0" text-anchor="middle" dominant-baseline="central" class="s">開始</text>
+<circle cx="200.0" cy="115.0" r="40" class="ac"/>
+<text x="200.0" y="115.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:18px">偶</text>
+<circle cx="200.0" cy="115.0" r="33" class="nf"/>
+<circle cx="400.0" cy="115.0" r="40" class="pl"/>
+<text x="400.0" y="115.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:18px">奇</text>
+<path d="M236.0,98.0 Q300.0,60.0 364.0,98.0" class="ln"/>
+<polygon points="364.0,98.0 355.0,97.1 358.9,90.6" class="hd"/>
+<text x="300.0" y="68.0" text-anchor="middle" dominant-baseline="central" class="s">1</text>
+<path d="M364.0,132.0 Q300.0,170.0 236.0,132.0" class="ln"/>
+<polygon points="236.0,132.0 245.0,132.9 241.1,139.4" class="hd"/>
+<text x="300.0" y="162.0" text-anchor="middle" dominant-baseline="central" class="s">1</text>
+<path d="M185.0,78.0 Q200.0,20.0 215.0,78.0" class="ln"/>
+<polygon points="215.0,78.0 209.3,71.1 216.6,69.2" class="hd"/>
+<text x="200.0" y="35.0" text-anchor="middle" dominant-baseline="central" class="s">0</text>
+<path d="M385.0,78.0 Q400.0,20.0 415.0,78.0" class="ln"/>
+<polygon points="415.0,78.0 409.3,71.1 416.6,69.2" class="hd"/>
+<text x="400.0" y="35.0" text-anchor="middle" dominant-baseline="central" class="s">0</text>
+<text x="200.0" y="180.0" text-anchor="middle" dominant-baseline="central" class="s">初期状態・受理状態（二重丸）</text>
+<text x="470.0" y="107.2" text-anchor="start" dominant-baseline="central" class="s">1を読むと入れ替わる</text>
+<text x="470.0" y="122.8" text-anchor="start" dominant-baseline="central" class="s">0では変わらない</text>
+</svg>

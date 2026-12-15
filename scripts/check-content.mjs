@@ -34,7 +34,9 @@ const usedCards = new Map();
 for (const file of fs.readdirSync(lessonDir).filter((f) => f.endsWith(".mdx"))) {
   const slug = file.replace(/\.mdx$/, "");
   if (!slugs.has(slug)) err(`${slug}: curriculum.ts に slug がない`);
-  const { data } = matter(fs.readFileSync(path.join(lessonDir, file), "utf8"));
+  const { data, content } = matter(fs.readFileSync(path.join(lessonDir, file), "utf8"));
+  for (const m of content.matchAll(/<Fig name="([^"]+)"/g))
+    if (!fs.existsSync(path.join(root, "content/figures", `${m[1]}.svg`))) err(`${slug}: 図 ${m[1]}.svg が content/figures にない`);
   if (!data.syllabus) err(`${slug}: frontmatter に syllabus（シラバスの版）がない`);
   if (data.card) {
     if (!cardIds.has(data.card)) err(`${slug}: 図解カード ${data.card} が cards.ts にない`);

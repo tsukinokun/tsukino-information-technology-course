@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 255" style="max-width:640px">
+<polygon points="320.0,20.0 130.0,215.0 510.0,215.0" class="ac"/>
+<text x="320.0" y="145.0" text-anchor="middle" dominant-baseline="central" class="b">情報セキュリティ</text>
+<circle cx="320.0" cy="40.0" r="0" class="bx"/>
+<text x="320.0" y="55.0" text-anchor="middle" dominant-baseline="central" class="b">機密性</text>
+<text x="320.0" y="75.0" text-anchor="middle" dominant-baseline="central" class="s">Confidentiality</text>
+<text x="195.0" y="195.0" text-anchor="middle" dominant-baseline="central" class="b">完全性</text>
+<text x="195.0" y="177.0" text-anchor="middle" dominant-baseline="central" class="s">Integrity</text>
+<text x="445.0" y="195.0" text-anchor="middle" dominant-baseline="central" class="b">可用性</text>
+<text x="445.0" y="177.0" text-anchor="middle" dominant-baseline="central" class="s">Availability</text>
+<text x="120.0" y="52.2" text-anchor="end" dominant-baseline="central" class="s">許可された人だけが</text>
+<text x="120.0" y="67.8" text-anchor="end" dominant-baseline="central" class="s">見られる</text>
+<text x="190.0" y="238.0" text-anchor="middle" dominant-baseline="central" class="s">正確で改ざんされていない</text>
+<text x="450.0" y="238.0" text-anchor="middle" dominant-baseline="central" class="s">使いたいときに使える</text>
+</svg>

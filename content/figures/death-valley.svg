@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200" style="max-width:640px">
+<rect x="20.0" y="30.0" width="110.0" height="46.0" rx="6" class="bx"/>
+<text x="75.0" y="53.0" text-anchor="middle" dominant-baseline="central" class="b">研究</text>
+<rect x="185.0" y="30.0" width="110.0" height="46.0" rx="6" class="bx"/>
+<text x="240.0" y="53.0" text-anchor="middle" dominant-baseline="central" class="b">開発</text>
+<rect x="350.0" y="30.0" width="110.0" height="46.0" rx="6" class="bx"/>
+<text x="405.0" y="53.0" text-anchor="middle" dominant-baseline="central" class="b">事業化</text>
+<rect x="515.0" y="30.0" width="110.0" height="46.0" rx="6" class="ac"/>
+<text x="570.0" y="53.0" text-anchor="middle" dominant-baseline="central" class="b">産業化</text>
+<path d="M132,90 Q157,150 182,90" class="ln am"/>
+<text x="157.0" y="145.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:12px">魔の川</text>
+<text x="157.0" y="175.0" text-anchor="middle" dominant-baseline="central" class="s" style="font-size:11px">研究を製品開発へ</text>
+<line x1="132.0" y1="53.0" x2="187.0" y2="53.0" class="ln"/>
+<polygon points="187.0,53.0 178.8,56.8 178.8,49.2" class="hd"/>
+<path d="M297,90 Q322,150 347,90" class="ln am"/>
+<text x="322.0" y="145.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:12px">死の谷</text>
+<text x="322.0" y="175.0" text-anchor="middle" dominant-baseline="central" class="s" style="font-size:11px">製品を事業に（資金不足など）</text>
+<line x1="297.0" y1="53.0" x2="352.0" y2="53.0" class="ln"/>
+<polygon points="352.0,53.0 343.8,56.8 343.8,49.2" class="hd"/>
+<path d="M462,90 Q487,150 512,90" class="ln am"/>
+<text x="487.0" y="145.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:12px">ダーウィンの海</text>
+<text x="487.0" y="175.0" text-anchor="middle" dominant-baseline="central" class="s" style="font-size:11px">市場の競争を生き残る</text>
+<line x1="462.0" y1="53.0" x2="517.0" y2="53.0" class="ln"/>
+<polygon points="517.0,53.0 508.8,56.8 508.8,49.2" class="hd"/>
+</svg>

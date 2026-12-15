@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" style="max-width:640px">
+<circle cx="60.0" cy="105.0" r="20" class="pl"/>
+<text x="60.0" y="105.0" text-anchor="middle" dominant-baseline="central" class="b m">1</text>
+<circle cx="210.0" cy="105.0" r="20" class="pl"/>
+<text x="210.0" y="105.0" text-anchor="middle" dominant-baseline="central" class="b m">2</text>
+<circle cx="430.0" cy="105.0" r="20" class="pl"/>
+<text x="430.0" y="105.0" text-anchor="middle" dominant-baseline="central" class="b m">3</text>
+<circle cx="580.0" cy="105.0" r="20" class="pl"/>
+<text x="580.0" y="105.0" text-anchor="middle" dominant-baseline="central" class="b m">4</text>
+<line x1="80.0" y1="105.0" x2="190.0" y2="105.0" class="ln gr"/>
+<polygon points="190.0,105.0 181.8,108.8 181.8,101.2" class="hd gr"/>
+<text x="135.0" y="94.0" text-anchor="middle" dominant-baseline="central" class="g">A（3日）</text>
+<path d="M225.0,90.0 Q320.0,15.0 413.0,90.0" class="ln gr"/>
+<polygon points="413.0,90.0 404.3,87.8 409.0,81.9" class="hd gr"/>
+<text x="320.0" y="40.0" text-anchor="middle" dominant-baseline="central" class="g">B（4日）</text>
+<path d="M225.0,120.0 Q320.0,195.0 413.0,120.0" class="ln"/>
+<polygon points="413.0,120.0 409.0,128.1 404.3,122.2" class="hd"/>
+<text x="320.0" y="170.0" text-anchor="middle" dominant-baseline="central" class="s">C（2日）</text>
+<line x1="450.0" y1="105.0" x2="560.0" y2="105.0" class="ln gr"/>
+<polygon points="560.0,105.0 551.8,108.8 551.8,101.2" class="hd gr"/>
+<text x="505.0" y="94.0" text-anchor="middle" dominant-baseline="central" class="g">D（3日）</text>
+<text x="320.0" y="225.0" text-anchor="middle" dominant-baseline="central" class="s">A→B→D ＝ 10日（クリティカルパス）　A→C→D ＝ 8日（C に余裕 2日）</text>
+</svg>

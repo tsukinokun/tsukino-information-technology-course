@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" style="max-width:640px">
+<rect x="248.0" y="15.0" width="36.0" height="30.0" rx="0" class="pl"/>
+<text x="266.0" y="30.0" text-anchor="middle" dominant-baseline="central" class="m">4</text>
+<rect x="284.0" y="15.0" width="36.0" height="30.0" rx="0" class="pl"/>
+<text x="302.0" y="30.0" text-anchor="middle" dominant-baseline="central" class="m">1</text>
+<rect x="320.0" y="15.0" width="36.0" height="30.0" rx="0" class="pl"/>
+<text x="338.0" y="30.0" text-anchor="middle" dominant-baseline="central" class="m">3</text>
+<rect x="356.0" y="15.0" width="36.0" height="30.0" rx="0" class="pl"/>
+<text x="374.0" y="30.0" text-anchor="middle" dominant-baseline="central" class="m">2</text>
+<rect x="150.0" y="70.0" width="36.0" height="30.0" rx="0" class="bx"/>
+<text x="168.0" y="85.0" text-anchor="middle" dominant-baseline="central" class="m">4</text>
+<rect x="186.0" y="70.0" width="36.0" height="30.0" rx="0" class="bx"/>
+<text x="204.0" y="85.0" text-anchor="middle" dominant-baseline="central" class="m">1</text>
+<rect x="418.0" y="70.0" width="36.0" height="30.0" rx="0" class="bx"/>
+<text x="436.0" y="85.0" text-anchor="middle" dominant-baseline="central" class="m">3</text>
+<rect x="454.0" y="70.0" width="36.0" height="30.0" rx="0" class="bx"/>
+<text x="472.0" y="85.0" text-anchor="middle" dominant-baseline="central" class="m">2</text>
+<rect x="110.0" y="125.0" width="36.0" height="30.0" rx="0" class="bx"/>
+<text x="128.0" y="140.0" text-anchor="middle" dominant-baseline="central" class="m">4</text>
+<rect x="200.0" y="125.0" width="36.0" height="30.0" rx="0" class="bx"/>
+<text x="218.0" y="140.0" text-anchor="middle" dominant-baseline="central" class="m">1</text>
+<rect x="380.0" y="125.0" width="36.0" height="30.0" rx="0" class="bx"/>
+<text x="398.0" y="140.0" text-anchor="middle" dominant-baseline="central" class="m">3</text>
+<rect x="470.0" y="125.0" width="36.0" height="30.0" rx="0" class="bx"/>
+<text x="488.0" y="140.0" text-anchor="middle" dominant-baseline="central" class="m">2</text>
+<rect x="150.0" y="180.0" width="36.0" height="30.0" rx="0" class="ac"/>
+<text x="168.0" y="195.0" text-anchor="middle" dominant-baseline="central" class="m">1</text>
+<rect x="186.0" y="180.0" width="36.0" height="30.0" rx="0" class="ac"/>
+<text x="204.0" y="195.0" text-anchor="middle" dominant-baseline="central" class="m">4</text>
+<rect x="418.0" y="180.0" width="36.0" height="30.0" rx="0" class="ac"/>
+<text x="436.0" y="195.0" text-anchor="middle" dominant-baseline="central" class="m">2</text>
+<rect x="454.0" y="180.0" width="36.0" height="30.0" rx="0" class="ac"/>
+<text x="472.0" y="195.0" text-anchor="middle" dominant-baseline="central" class="m">3</text>
+<rect x="248.0" y="225.0" width="36.0" height="30.0" rx="0" class="ac"/>
+<text x="266.0" y="240.0" text-anchor="middle" dominant-baseline="central" class="m">1</text>
+<rect x="284.0" y="225.0" width="36.0" height="30.0" rx="0" class="ac"/>
+<text x="302.0" y="240.0" text-anchor="middle" dominant-baseline="central" class="m">2</text>
+<rect x="320.0" y="225.0" width="36.0" height="30.0" rx="0" class="ac"/>
+<text x="338.0" y="240.0" text-anchor="middle" dominant-baseline="central" class="m">3</text>
+<rect x="356.0" y="225.0" width="36.0" height="30.0" rx="0" class="ac"/>
+<text x="374.0" y="240.0" text-anchor="middle" dominant-baseline="central" class="m">4</text>
+<line x1="290.0" y1="45.0" x2="186.0" y2="70.0" class="ln d"/>
+<polygon points="186.0,70.0 193.0,64.4 194.8,71.8" class="hd"/>
+<line x1="350.0" y1="45.0" x2="454.0" y2="70.0" class="ln d"/>
+<polygon points="454.0,70.0 445.2,71.8 447.0,64.4" class="hd"/>
+<line x1="168.0" y1="100.0" x2="128.0" y2="125.0" class="ln d"/>
+<polygon points="128.0,125.0 132.9,117.5 136.9,123.9" class="hd"/>
+<line x1="204.0" y1="100.0" x2="218.0" y2="125.0" class="ln d"/>
+<polygon points="218.0,125.0 210.7,119.7 217.3,116.0" class="hd"/>
+<line x1="436.0" y1="100.0" x2="398.0" y2="125.0" class="ln d"/>
+<polygon points="398.0,125.0 402.7,117.3 406.9,123.7" class="hd"/>
+<line x1="472.0" y1="100.0" x2="488.0" y2="125.0" class="ln d"/>
+<polygon points="488.0,125.0 480.4,120.2 486.8,116.1" class="hd"/>
+<line x1="128.0" y1="155.0" x2="168.0" y2="180.0" class="ln gr"/>
+<polygon points="168.0,180.0 159.1,178.9 163.1,172.5" class="hd gr"/>
+<line x1="218.0" y1="155.0" x2="204.0" y2="180.0" class="ln gr"/>
+<polygon points="204.0,180.0 204.7,171.0 211.3,174.7" class="hd gr"/>
+<line x1="398.0" y1="155.0" x2="436.0" y2="180.0" class="ln gr"/>
+<polygon points="436.0,180.0 427.1,178.7 431.3,172.3" class="hd gr"/>
+<line x1="488.0" y1="155.0" x2="472.0" y2="180.0" class="ln gr"/>
+<polygon points="472.0,180.0 473.2,171.1 479.6,175.2" class="hd gr"/>
+<line x1="186.0" y1="210.0" x2="270.0" y2="225.0" class="ln gr"/>
+<polygon points="270.0,225.0 261.3,227.3 262.6,219.8" class="hd gr"/>
+<line x1="454.0" y1="210.0" x2="370.0" y2="225.0" class="ln gr"/>
+<polygon points="370.0,225.0 377.4,219.8 378.7,227.3" class="hd gr"/>
+<text x="40.0" y="100.0" text-anchor="middle" dominant-baseline="central" class="s">分ける</text>
+<text x="40.0" y="192.2" text-anchor="middle" dominant-baseline="central" class="g" style="font-size:12px">まとめる</text>
+<text x="40.0" y="207.8" text-anchor="middle" dominant-baseline="central" class="g" style="font-size:12px">（マージ）</text>
+</svg>

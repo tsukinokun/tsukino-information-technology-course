@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 170" style="max-width:640px">
+<rect x="20.0" y="70.0" width="56.0" height="34.0" rx="6" class="pl"/>
+<text x="48.0" y="87.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">送信者</text>
+<rect x="160.0" y="60.0" width="120.0" height="54.0" rx="6" class="bx"/>
+<text x="220.0" y="79.0" text-anchor="middle" dominant-baseline="central">送信側の</text>
+<text x="220.0" y="98.0" text-anchor="middle" dominant-baseline="central" class="s">メールサーバ</text>
+<rect x="360.0" y="60.0" width="120.0" height="54.0" rx="6" class="bx"/>
+<text x="420.0" y="79.0" text-anchor="middle" dominant-baseline="central">受信側の</text>
+<text x="420.0" y="98.0" text-anchor="middle" dominant-baseline="central" class="s">メールサーバ</text>
+<rect x="564.0" y="70.0" width="56.0" height="34.0" rx="6" class="pl"/>
+<text x="592.0" y="87.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">受信者</text>
+<line x1="76.0" y1="87.0" x2="160.0" y2="87.0" class="ln"/>
+<polygon points="160.0,87.0 151.8,90.8 151.8,83.2" class="hd"/>
+<text x="118.0" y="76.0" text-anchor="middle" dominant-baseline="central" class="m b">SMTP</text>
+<line x1="280.0" y1="87.0" x2="360.0" y2="87.0" class="ln"/>
+<polygon points="360.0,87.0 351.8,90.8 351.8,83.2" class="hd"/>
+<text x="320.0" y="76.0" text-anchor="middle" dominant-baseline="central" class="m b">SMTP</text>
+<line x1="480.0" y1="87.0" x2="564.0" y2="87.0" class="ln"/>
+<polygon points="564.0,87.0 555.8,90.8 555.8,83.2" class="hd"/>
+<text x="522.0" y="75.0" text-anchor="middle" dominant-baseline="central" class="m b">POP3</text>
+<text x="522.0" y="112.0" text-anchor="middle" dominant-baseline="central" class="m b">IMAP</text>
+<text x="220.0" y="145.0" text-anchor="middle" dominant-baseline="central" class="s">送る・転送する：SMTP</text>
+<text x="470.0" y="145.0" text-anchor="middle" dominant-baseline="central" class="s" style="font-size:11px">受け取る：POP3（手元へ）／IMAP（サーバに置く）</text>
+</svg>

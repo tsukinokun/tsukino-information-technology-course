@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 190" style="max-width:620px">
+<text x="20.0" y="30.0" text-anchor="start" dominant-baseline="central" class="b">単精度（32ビット）</text>
+<rect x="20.0" y="45.0" width="30.0" height="40.0" rx="0" class="wn"/>
+<text x="35.0" y="65.0" text-anchor="middle" dominant-baseline="central" style="font-size:11px">符号</text>
+<rect x="50.0" y="45.0" width="150.0" height="40.0" rx="0" class="ac"/>
+<text x="125.0" y="65.0" text-anchor="middle" dominant-baseline="central">指数部 8</text>
+<rect x="200.0" y="45.0" width="400.0" height="40.0" rx="0" class="bx"/>
+<text x="400.0" y="65.0" text-anchor="middle" dominant-baseline="central">仮数部 23</text>
+<text x="20.0" y="115.0" text-anchor="start" dominant-baseline="central" class="b">倍精度（64ビット）</text>
+<rect x="20.0" y="130.0" width="30.0" height="40.0" rx="0" class="wn"/>
+<text x="35.0" y="150.0" text-anchor="middle" dominant-baseline="central" style="font-size:11px">符号</text>
+<rect x="50.0" y="130.0" width="170.0" height="40.0" rx="0" class="ac"/>
+<text x="135.0" y="150.0" text-anchor="middle" dominant-baseline="central">指数部 11</text>
+<rect x="220.0" y="130.0" width="380.0" height="40.0" rx="0" class="bx"/>
+<text x="410.0" y="150.0" text-anchor="middle" dominant-baseline="central">仮数部 52</text>
+</svg>

@@ -1,0 +1,7 @@
+{"questions":[
+{"q":"アプリケーションまで含めて事業者が提供し、利用者は使うだけのクラウドサービスはどれ？","choices":["SaaS","IaaS","PaaS","DaaS"],"answer":0,"explanation":"SaaS（Software as a Service）はアプリケーションまで提供されます。"},
+{"q":"サーバ・ストレージ・ネットワークなどの基盤だけを提供し、OSから上は利用者が用意するクラウドサービスはどれ？","choices":["IaaS","SaaS","PaaS","ASP"],"answer":0,"explanation":"IaaS（Infrastructure as a Service）は基盤を提供します。"},
+{"q":"アプリケーションを動かすためのOSやミドルウェアなどの実行環境まで提供されるクラウドサービスはどれ？","choices":["PaaS","IaaS","SaaS","オンプレミス"],"answer":0,"explanation":"PaaS（Platform as a Service）は実行環境まで提供し、利用者はアプリを用意します。"},
+{"q":"仮想マシンを動かし、管理するソフトウェアを何という？","choices":["ハイパーバイザ","デバイスドライバ","コンパイラ","ファイアウォール"],"answer":0,"explanation":"仮想マシンを実行・管理するソフトウェアがハイパーバイザです。"},
+{"q":"OSを共有し、アプリケーションと必要な部品だけを隔離して動かす、軽量な仮想化技術はどれ？","choices":["コンテナ","ライブマイグレーション","RAID","シンクライアント"],"answer":0,"explanation":"コンテナはOSを共有するので、仮想マシンより軽く速く起動できます。"}
+]}

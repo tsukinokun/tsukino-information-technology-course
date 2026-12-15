@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200" style="max-width:640px">
+<rect x="20.0" y="20.0" width="260.0" height="160.0" rx="12" class="nf"/>
+<text x="150.0" y="38.0" text-anchor="middle" dominant-baseline="central" class="s">社内（プライベートアドレス）</text>
+<rect x="40.0" y="60.0" width="56.0" height="34.0" rx="6" class="pl"/>
+<text x="68.0" y="77.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">PC1</text>
+<rect x="40.0" y="120.0" width="56.0" height="34.0" rx="6" class="pl"/>
+<text x="68.0" y="137.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">PC2</text>
+<text x="110.0" y="77.0" text-anchor="start" dominant-baseline="central" class="m" style="font-size:12px">192.168.1.11</text>
+<text x="110.0" y="137.0" text-anchor="start" dominant-baseline="central" class="m" style="font-size:12px">192.168.1.12</text>
+<rect x="310.0" y="70.0" width="110.0" height="60.0" rx="6" class="ac"/>
+<text x="365.0" y="92.0" text-anchor="middle" dominant-baseline="central" class="b">ルータ</text>
+<text x="365.0" y="111.0" text-anchor="middle" dominant-baseline="central" class="s">NAT・NAPT</text>
+<line x1="215.0" y1="77.0" x2="310.0" y2="95.0" class="ln mu"/>
+<line x1="215.0" y1="137.0" x2="310.0" y2="105.0" class="ln mu"/>
+<text x="365.0" y="150.0" text-anchor="middle" dominant-baseline="central" class="s">グローバルアドレス</text>
+<text x="365.0" y="168.0" text-anchor="middle" dominant-baseline="central" class="m" style="font-size:12px">203.0.113.5</text>
+<rect x="500.0" y="70.0" width="120.0" height="60.0" rx="6" class="bx"/>
+<text x="560.0" y="100.0" text-anchor="middle" dominant-baseline="central">インターネット</text>
+<line x1="420.0" y1="100.0" x2="500.0" y2="100.0" class="ln"/>
+<polygon points="500.0,100.0 491.8,103.8 491.8,96.2" class="hd"/>
+<polygon points="420.0,100.0 428.2,96.2 428.2,103.8" class="hd"/>
+<text x="320.0" y="195.0" text-anchor="middle" dominant-baseline="central" class="s">社内のアドレスを、インターネットで使うグローバルアドレスに変換する</text>
+</svg>

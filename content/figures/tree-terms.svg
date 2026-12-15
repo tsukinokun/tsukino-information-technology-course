@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 230" style="max-width:620px">
+<line x1="185.7" y1="52.5" x2="134.3" y2="97.5" class="ln"/>
+<line x1="214.3" y1="52.5" x2="265.7" y2="97.5" class="ln"/>
+<line x1="109.7" y1="126.0" x2="85.3" y2="164.0" class="ln"/>
+<line x1="130.3" y1="126.0" x2="154.7" y2="164.0" class="ln"/>
+<line x1="269.7" y1="126.0" x2="245.3" y2="164.0" class="ln"/>
+<line x1="290.3" y1="126.0" x2="314.7" y2="164.0" class="ln"/>
+<circle cx="200.0" cy="40.0" r="19" class="ac"/>
+<text x="200.0" y="40.0" text-anchor="middle" dominant-baseline="central" class="m b">50</text>
+<circle cx="120.0" cy="110.0" r="19" class="pl"/>
+<text x="120.0" y="110.0" text-anchor="middle" dominant-baseline="central" class="m b">30</text>
+<circle cx="280.0" cy="110.0" r="19" class="pl"/>
+<text x="280.0" y="110.0" text-anchor="middle" dominant-baseline="central" class="m b">70</text>
+<circle cx="75.0" cy="180.0" r="19" class="wn"/>
+<text x="75.0" y="180.0" text-anchor="middle" dominant-baseline="central" class="m b">20</text>
+<circle cx="165.0" cy="180.0" r="19" class="wn"/>
+<text x="165.0" y="180.0" text-anchor="middle" dominant-baseline="central" class="m b">40</text>
+<circle cx="235.0" cy="180.0" r="19" class="wn"/>
+<text x="235.0" y="180.0" text-anchor="middle" dominant-baseline="central" class="m b">60</text>
+<circle cx="325.0" cy="180.0" r="19" class="wn"/>
+<text x="325.0" y="180.0" text-anchor="middle" dominant-baseline="central" class="m b">80</text>
+<line x1="270.0" y1="30.0" x2="222.0" y2="36.0" class="ln"/>
+<polygon points="222.0,36.0 229.6,31.2 230.6,38.8" class="hd"/>
+<text x="276.0" y="30.0" text-anchor="start" dominant-baseline="central" class="s">根（ルート）</text>
+<text x="200.0" y="215.0" text-anchor="middle" dominant-baseline="central" class="s">葉（リーフ）：子がない</text>
+<text x="140.0" y="75.0" text-anchor="middle" dominant-baseline="central" class="s">枝</text>
+<line x1="380.0" y1="40.0" x2="395.0" y2="40.0" class="ln mu"/>
+<text x="402.0" y="40.0" text-anchor="start" dominant-baseline="central" class="s">深さ 0</text>
+<line x1="380.0" y1="110.0" x2="395.0" y2="110.0" class="ln mu"/>
+<text x="402.0" y="110.0" text-anchor="start" dominant-baseline="central" class="s">深さ 1</text>
+<line x1="380.0" y1="180.0" x2="395.0" y2="180.0" class="ln mu"/>
+<text x="402.0" y="180.0" text-anchor="start" dominant-baseline="central" class="s">深さ 2</text>
+<rect x="470.0" y="85.0" width="140.0" height="50.0" rx="6" class="pl"/>
+<text x="540.0" y="102.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">30 は 20 と 40 の親</text>
+<text x="540.0" y="121.0" text-anchor="middle" dominant-baseline="central" class="s">20 と 40 は 30 の子</text>
+</svg>

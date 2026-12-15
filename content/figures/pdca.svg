@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" style="max-width:640px">
+<circle cx="139.9" cy="59.9" r="40" class="ac"/>
+<text x="139.9" y="51.9" text-anchor="middle" dominant-baseline="central" class="b">Plan</text>
+<text x="139.9" y="71.9" text-anchor="middle" dominant-baseline="central" class="s">計画</text>
+<circle cx="260.1" cy="59.9" r="40" class="bx"/>
+<text x="260.1" y="51.9" text-anchor="middle" dominant-baseline="central" class="b">Do</text>
+<text x="260.1" y="71.9" text-anchor="middle" dominant-baseline="central" class="s">実行</text>
+<circle cx="260.1" cy="180.1" r="40" class="bx"/>
+<text x="260.1" y="172.1" text-anchor="middle" dominant-baseline="central" class="b">Check</text>
+<text x="260.1" y="192.1" text-anchor="middle" dominant-baseline="central" class="s">評価</text>
+<circle cx="139.9" cy="180.1" r="40" class="bx"/>
+<text x="139.9" y="172.1" text-anchor="middle" dominant-baseline="central" class="b">Act</text>
+<text x="139.9" y="192.1" text-anchor="middle" dominant-baseline="central" class="s">改善</text>
+<path d="M180.9,37.2 Q200.0,10.0 219.1,37.2" class="ln gr"/>
+<polygon points="219.1,37.2 211.3,32.7 217.5,28.3" class="hd gr"/>
+<path d="M282.8,100.9 Q310.0,120.0 282.8,139.1" class="ln gr"/>
+<polygon points="282.8,139.1 287.3,131.3 291.7,137.5" class="hd gr"/>
+<path d="M219.1,202.8 Q200.0,230.0 180.9,202.8" class="ln gr"/>
+<polygon points="180.9,202.8 188.7,207.3 182.5,211.7" class="hd gr"/>
+<path d="M117.2,139.1 Q90.0,120.0 117.2,100.9" class="ln gr"/>
+<polygon points="117.2,100.9 112.7,108.7 108.3,102.5" class="hd gr"/>
+<text x="420.0" y="60.0" text-anchor="start" dominant-baseline="central" class="s">方針を決め、リスクを評価する</text>
+<text x="420.0" y="95.0" text-anchor="start" dominant-baseline="central" class="s">対策を導入して運用</text>
+<text x="420.0" y="130.0" text-anchor="start" dominant-baseline="central" class="s">監視・測定し、内部監査する</text>
+<text x="420.0" y="165.0" text-anchor="start" dominant-baseline="central" class="s">問題を直し、改善する</text>
+<text x="405.0" y="60.0" text-anchor="end" dominant-baseline="central" class="b m">P</text>
+<text x="405.0" y="95.0" text-anchor="end" dominant-baseline="central" class="b m">D</text>
+<text x="405.0" y="130.0" text-anchor="end" dominant-baseline="central" class="b m">C</text>
+<text x="405.0" y="165.0" text-anchor="end" dominant-baseline="central" class="b m">A</text>
+</svg>

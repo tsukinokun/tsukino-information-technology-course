@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 210" style="max-width:640px">
+<rect x="200.0" y="20.0" width="48.0" height="34.0" rx="0" class="wn"/>
+<text x="224.0" y="37.0" text-anchor="middle" dominant-baseline="central" class="m">5</text>
+<rect x="248.0" y="20.0" width="48.0" height="34.0" rx="0" class="pl"/>
+<text x="272.0" y="37.0" text-anchor="middle" dominant-baseline="central" class="m">3</text>
+<rect x="296.0" y="20.0" width="48.0" height="34.0" rx="0" class="pl"/>
+<text x="320.0" y="37.0" text-anchor="middle" dominant-baseline="central" class="m">8</text>
+<rect x="344.0" y="20.0" width="48.0" height="34.0" rx="0" class="pl"/>
+<text x="368.0" y="37.0" text-anchor="middle" dominant-baseline="central" class="m">1</text>
+<rect x="392.0" y="20.0" width="48.0" height="34.0" rx="0" class="pl"/>
+<text x="416.0" y="37.0" text-anchor="middle" dominant-baseline="central" class="m">7</text>
+<text x="185.0" y="37.0" text-anchor="end" dominant-baseline="central" class="s">基準 5</text>
+<rect x="60.0" y="100.0" width="48.0" height="34.0" rx="0" class="pl"/>
+<text x="84.0" y="117.0" text-anchor="middle" dominant-baseline="central" class="m">3</text>
+<rect x="108.0" y="100.0" width="48.0" height="34.0" rx="0" class="pl"/>
+<text x="132.0" y="117.0" text-anchor="middle" dominant-baseline="central" class="m">1</text>
+<rect x="280.0" y="100.0" width="48.0" height="34.0" rx="0" class="wn"/>
+<text x="304.0" y="117.0" text-anchor="middle" dominant-baseline="central" class="m">5</text>
+<rect x="440.0" y="100.0" width="48.0" height="34.0" rx="0" class="pl"/>
+<text x="464.0" y="117.0" text-anchor="middle" dominant-baseline="central" class="m">8</text>
+<rect x="488.0" y="100.0" width="48.0" height="34.0" rx="0" class="pl"/>
+<text x="512.0" y="117.0" text-anchor="middle" dominant-baseline="central" class="m">7</text>
+<text x="80.0" y="88.0" text-anchor="middle" dominant-baseline="central" class="s">5 より小さい</text>
+<text x="520.0" y="88.0" text-anchor="middle" dominant-baseline="central" class="s">5 より大きい</text>
+<line x1="260.0" y1="54.0" x2="120.0" y2="100.0" class="ln"/>
+<polygon points="120.0,100.0 126.6,93.8 128.9,101.1" class="hd"/>
+<line x1="320.0" y1="54.0" x2="304.0" y2="100.0" class="ln"/>
+<polygon points="304.0,100.0 303.1,91.0 310.3,93.5" class="hd"/>
+<line x1="380.0" y1="54.0" x2="480.0" y2="100.0" class="ln"/>
+<polygon points="480.0,100.0 471.0,100.0 474.2,93.1" class="hd"/>
+<rect x="200.0" y="170.0" width="48.0" height="34.0" rx="0" class="ac"/>
+<text x="224.0" y="187.0" text-anchor="middle" dominant-baseline="central" class="m">1</text>
+<rect x="248.0" y="170.0" width="48.0" height="34.0" rx="0" class="ac"/>
+<text x="272.0" y="187.0" text-anchor="middle" dominant-baseline="central" class="m">3</text>
+<rect x="296.0" y="170.0" width="48.0" height="34.0" rx="0" class="ac"/>
+<text x="320.0" y="187.0" text-anchor="middle" dominant-baseline="central" class="m">5</text>
+<rect x="344.0" y="170.0" width="48.0" height="34.0" rx="0" class="ac"/>
+<text x="368.0" y="187.0" text-anchor="middle" dominant-baseline="central" class="m">7</text>
+<rect x="392.0" y="170.0" width="48.0" height="34.0" rx="0" class="ac"/>
+<text x="416.0" y="187.0" text-anchor="middle" dominant-baseline="central" class="m">8</text>
+<polyline points="108.0,134.0 108.0,187.0 200.0,187.0" class="ln d"/>
+<polygon points="200.0,187.0 191.8,190.8 191.8,183.2" class="hd"/>
+<polyline points="488.0,134.0 488.0,187.0 440.0,187.0" class="ln d"/>
+<polygon points="440.0,187.0 448.2,183.2 448.2,190.8" class="hd"/>
+<text x="320.0" y="160.0" text-anchor="middle" dominant-baseline="central" class="s">それぞれをまた分ける</text>
+</svg>
