@@ -40,10 +40,10 @@ npm run build
 
 ログインすると、合格記録と図解カードを Supabase に保存し、別の端末でも続きから学べる。環境変数がなければログインは表示されず、記録はブラウザ（localStorage）にだけ保存される。
 
-1. [Supabase](https://supabase.com) で、法律講座とは別のプロジェクトを作る
-2. SQL Editor で `supabase/schema.sql` を実行する（`progress` テーブルと、自分の行だけ読み書きできる設定）
+1. [Supabase](https://supabase.com) は法律講座と同じプロジェクト（TsukinoLegalCourse）を共用する。ログインのアカウントは共通で、記録は情報講座専用の `info_progress` 表に保存する
+2. SQL Editor で `supabase/schema.sql` を実行する（`info_progress` テーブルと、自分の行だけ読み書きできる設定）
 3. Authentication → URL Configuration
-   - Site URL：`https://tsukino-info-course.vercel.app`（仮。決まったら `lib/site.ts` も合わせる）
+   - Site URL：法律講座のまま（`https://tsukino-legal-course.vercel.app`）。変えない
    - Redirect URLs：`https://tsukino-info-course.vercel.app/**` と `http://localhost:3001/**`
 4. Authentication → Sign In / Providers
    - Email：有効（パスワード・メールのリンクの両方で使う）

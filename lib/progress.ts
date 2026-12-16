@@ -71,10 +71,13 @@ function setSyncState(s: SyncState) {
   window.dispatchEvent(new Event(SYNC_EVENT));
 }
 
+// 法律講座と同じ Supabase プロジェクトを共用するので、記録は情報講座専用の表に保存する（ログインのアカウントは共通）
+const PROGRESS_TABLE = "info_progress";
+
 async function fetchRemote(userId: string): Promise<Progress | null> {
   const sb = getSupabase();
   if (!sb) return null;
-  const { data, error } = await sb.from("progress").select("data").eq("user_id", userId).maybeSingle();
+  const { data, error } = await sb.from(PROGRESS_TABLE).select("data").eq("user_id", userId).maybeSingle();
   if (error) throw error;
   return data ? normalize(data.data) : null;
 }
@@ -83,7 +86,7 @@ async function writeRemote(userId: string, p: Progress) {
   const sb = getSupabase();
   if (!sb) return;
   const { error } = await sb
-    .from("progress")
+    .from(PROGRESS_TABLE)
     .upsert({ user_id: userId, data: p, updated_at: new Date().toISOString() }, { onConflict: "user_id" });
   if (error) throw error;
 }
