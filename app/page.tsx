@@ -63,7 +63,7 @@ export default function Home() {
         <div className="hero-figure court-stage" aria-label="サーバーラックの前に立つつきの。先生">
           <TeacherFigure height={300} />
           <div className="court-desk" aria-hidden="true">
-            <span className="court-nameplate">インフラエンジニア　つきの。</span>
+            <span className="court-nameplate">エンジニア　つきの。</span>
           </div>
         </div>
       </section>

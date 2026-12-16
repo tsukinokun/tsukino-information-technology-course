@@ -44,10 +44,10 @@ export function TeacherFigure({ height = 260 }: { height?: number }) {
   );
 }
 
-// 元画像（607×1409）で、頭全体（クマ耳〜襟元）が入る正方形の切り抜き範囲
-const IMG_W = 607;
-const IMG_H = 1409;
-const CROP = { x: 35, y: 0, size: 540 };
+// 元画像（640×1624）で、頭全体（クマ耳〜襟元）が入る正方形の切り抜き範囲
+const IMG_W = 640;
+const IMG_H = 1624;
+const CROP = { x: 30, y: 0, size: 570 };
 
 /** 会話のアイコン（頭全体を切り抜く）。facing は吹き出しのある側。元の絵はやや左向きなので、右に吹き出しがあるときは左右反転して吹き出しの方を向かせる。 */
 export function TeacherFace({ size = 64, facing = "right" }: { size?: number; facing?: "left" | "right" }) {
