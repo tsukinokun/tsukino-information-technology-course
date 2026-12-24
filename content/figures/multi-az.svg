@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" style="max-width:640px">
+<rect x="15.0" y="30.0" width="400.0" height="195.0" rx="12" class="nf"/>
+<text x="215.0" y="46.0" text-anchor="middle" dominant-baseline="central" class="b">東京リージョン</text>
+<rect x="35.0" y="62.0" width="165.0" height="150.0" rx="10" class="bx"/>
+<text x="117.0" y="78.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:13px">AZ-a</text>
+<rect x="55.0" y="95.0" width="125.0" height="34.0" rx="6" class="ac"/>
+<text x="117.5" y="112.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">Webサーバ</text>
+<rect x="55.0" y="155.0" width="125.0" height="40.0" rx="6" class="ac"/>
+<text x="117.5" y="167.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">データベース</text>
+<text x="117.5" y="186.0" text-anchor="middle" dominant-baseline="central" class="s">主</text>
+<rect x="230.0" y="62.0" width="165.0" height="150.0" rx="10" class="bx"/>
+<text x="312.0" y="78.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:13px">AZ-b</text>
+<rect x="250.0" y="95.0" width="125.0" height="34.0" rx="6" class="ac"/>
+<text x="312.5" y="112.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">Webサーバ</text>
+<rect x="250.0" y="155.0" width="125.0" height="40.0" rx="6" class="pl"/>
+<text x="312.5" y="167.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">データベース</text>
+<text x="312.5" y="186.0" text-anchor="middle" dominant-baseline="central" class="s">待機</text>
+<line x1="182.0" y1="175.0" x2="248.0" y2="175.0" class="ln gr"/>
+<polygon points="248.0,175.0 239.8,178.8 239.8,171.2" class="hd gr"/>
+<text x="215.0" y="164.0" text-anchor="middle" dominant-baseline="central" class="s">複製</text>
+<rect x="470.0" y="30.0" width="155.0" height="195.0" rx="12" class="nf"/>
+<text x="547.0" y="46.0" text-anchor="middle" dominant-baseline="central" class="b">大阪リージョン</text>
+<rect x="490.0" y="155.0" width="115.0" height="40.0" rx="6" class="pl"/>
+<text x="547.5" y="175.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">バックアップ</text>
+<line x1="378.0" y1="185.0" x2="487.0" y2="185.0" class="ln d"/>
+<polygon points="487.0,185.0 478.8,188.8 478.8,181.2" class="hd"/>
+<text x="442.0" y="142.2" text-anchor="middle" dominant-baseline="central" class="s">遠隔地へ</text>
+<text x="442.0" y="157.8" text-anchor="middle" dominant-baseline="central" class="s">コピー</text>
+</svg>

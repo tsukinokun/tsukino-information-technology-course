@@ -3,6 +3,7 @@ import Link from "next/link";
 import { DotGothic16, Noto_Sans_JP } from "next/font/google";
 import { ThemeToggle, themeInitScript } from "@/components/ThemeToggle";
 import { AccountButton } from "@/components/AccountButton";
+import { SearchBox } from "@/components/SearchBox";
 import { Ticker } from "@/components/Ticker";
 import { RackEmblem } from "@/components/Emblem";
 import { OG_IMAGE, SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/lib/site";
@@ -17,7 +18,7 @@ export const metadata: Metadata = {
   title: { default: `${SITE_NAME}｜ゼロから基本情報技術者試験合格まで`, template: `%s｜${SITE_NAME}` },
   description: SITE_DESCRIPTION,
   applicationName: SITE_NAME,
-  keywords: ["基本情報技術者試験", "基本情報", "FE", "IPA", "情報処理技術者試験", "独学", "初心者", "アルゴリズム", "擬似言語", "情報セキュリティ", "科目A", "科目B", "無料講座"],
+  keywords: ["基本情報技術者試験", "基本情報", "FE", "IPA", "情報処理技術者試験", "独学", "初心者", "アルゴリズム", "擬似言語", "情報セキュリティ", "科目A", "科目B", "応用情報", "高度情報技術試験", "無料講座"],
   authors: [{ name: "つきの。" }],
   alternates: { canonical: "/" },
   openGraph: {
@@ -64,6 +65,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               </span>
             </Link>
             <nav className="site-nav">
+              <SearchBox />
               <Link href="/">講座一覧</Link>
               <Link href="/collection">構成図ラック</Link>
               <AccountButton />
@@ -76,7 +78,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <footer className="site-footer">
           <div className="container">
             <p>
-              この講座は基本情報技術者試験の学習を目的とした個人の講座で、IPA（独立行政法人情報処理推進機構）とは関係ありません。
+              この講座は基本情報技術者試験と高度情報技術試験の学習を目的とした個人の講座で、IPA（独立行政法人情報処理推進機構）とは関係ありません。
               出題範囲・用語は各回に記したシラバスの版に基づいています。試験制度・シラバスの最新情報は IPA の発表で確認してください。
             </p>
             <p className="footer-close">

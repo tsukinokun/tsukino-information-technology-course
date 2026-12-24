@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 190" style="max-width:640px">
+<rect x="20.0" y="40.0" width="62.0" height="34.0" rx="0" class="pl"/>
+<text x="51.0" y="57.0" text-anchor="middle" dominant-baseline="central">昔々</text>
+<rect x="82.0" y="40.0" width="62.0" height="34.0" rx="0" class="pl"/>
+<text x="113.0" y="57.0" text-anchor="middle" dominant-baseline="central">ある</text>
+<rect x="144.0" y="40.0" width="62.0" height="34.0" rx="0" class="pl"/>
+<text x="175.0" y="57.0" text-anchor="middle" dominant-baseline="central">ところ</text>
+<rect x="206.0" y="40.0" width="62.0" height="34.0" rx="0" class="pl"/>
+<text x="237.0" y="57.0" text-anchor="middle" dominant-baseline="central">に</text>
+<rect x="268.0" y="40.0" width="34.0" height="34.0" rx="6" class="wn"/>
+<text x="285.0" y="57.0" text-anchor="middle" dominant-baseline="central" class="b">？</text>
+<text x="144.0" y="24.0" text-anchor="middle" dominant-baseline="central" class="s">ここまでの文章（トークンの並び）</text>
+<line x1="306.0" y1="57.0" x2="346.0" y2="57.0" class="ln"/>
+<polygon points="346.0,57.0 337.8,60.8 337.8,53.2" class="hd"/>
+<text x="480.0" y="14.0" text-anchor="middle" dominant-baseline="central" class="s">次に来る確率</text>
+<text x="440.0" y="40.0" text-anchor="end" dominant-baseline="central" style="font-size:13px">おじいさん</text>
+<rect x="450.0" y="28.0" width="124.0" height="24.0" rx="3" class="ac"/>
+<text x="582.0" y="40.0" text-anchor="start" dominant-baseline="central" class="s">62%</text>
+<text x="440.0" y="74.0" text-anchor="end" dominant-baseline="central" style="font-size:13px">、</text>
+<rect x="450.0" y="62.0" width="42.0" height="24.0" rx="3" class="bx"/>
+<text x="500.0" y="74.0" text-anchor="start" dominant-baseline="central" class="s">21%</text>
+<text x="440.0" y="108.0" text-anchor="end" dominant-baseline="central" style="font-size:13px">王様</text>
+<rect x="450.0" y="96.0" width="18.0" height="24.0" rx="3" class="bx"/>
+<text x="476.0" y="108.0" text-anchor="start" dominant-baseline="central" class="s">9%</text>
+<text x="440.0" y="142.0" text-anchor="end" dominant-baseline="central" style="font-size:13px">サーバ</text>
+<rect x="450.0" y="130.0" width="3.0" height="24.0" rx="3" class="bx"/>
+<text x="460.0" y="142.0" text-anchor="start" dominant-baseline="central" class="s">1%</text>
+<text x="320.0" y="176.0" text-anchor="middle" dominant-baseline="central" class="s">1つ選んだら文章の後ろに足し、また次のトークンを予測する（数値は例）</text>
+</svg>

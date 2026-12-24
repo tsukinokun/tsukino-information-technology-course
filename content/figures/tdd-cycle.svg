@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 210" style="max-width:640px">
+<rect x="240.0" y="15.0" width="160.0" height="48.0" rx="6" class="ng"/>
+<text x="320.0" y="31.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">失敗するテストを書く</text>
+<text x="320.0" y="50.0" text-anchor="middle" dominant-baseline="central" class="s">Red</text>
+<rect x="430.0" y="135.0" width="170.0" height="48.0" rx="6" class="ac"/>
+<text x="515.0" y="151.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">通る最小のコード</text>
+<text x="515.0" y="170.0" text-anchor="middle" dominant-baseline="central" class="s">Green</text>
+<rect x="40.0" y="135.0" width="170.0" height="48.0" rx="6" class="wn"/>
+<text x="125.0" y="151.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">作りを整える</text>
+<text x="125.0" y="170.0" text-anchor="middle" dominant-baseline="central" class="s">Refactor</text>
+<path d="M403.0,40.0 Q500.0,45.0 515.0,131.0" class="ln"/>
+<polygon points="515.0,131.0 509.9,123.6 517.3,122.3" class="hd"/>
+<line x1="427.0" y1="160.0" x2="214.0" y2="160.0" class="ln"/>
+<polygon points="214.0,160.0 222.2,156.2 222.2,163.8" class="hd"/>
+<path d="M125.0,132.0 Q140.0,45.0 236.0,40.0" class="ln"/>
+<polygon points="236.0,40.0 228.1,44.2 227.7,36.6" class="hd"/>
+<text x="320.0" y="108.0" text-anchor="middle" dominant-baseline="central" class="s">小さく、短い時間でくり返す</text>
+</svg>

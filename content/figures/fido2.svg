@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 230" style="max-width:640px">
+<rect x="20.0" y="20.0" width="220.0" height="190.0" rx="10" class="nf"/>
+<text x="130.0" y="38.0" text-anchor="middle" dominant-baseline="central" class="b">利用者の端末</text>
+<rect x="45.0" y="60.0" width="170.0" height="40.0" rx="6" class="wn"/>
+<text x="130.0" y="80.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">指紋・顔・PIN で確認</text>
+<rect x="45.0" y="135.0" width="170.0" height="48.0" rx="6" class="ac"/>
+<text x="130.0" y="151.0" text-anchor="middle" dominant-baseline="central" class="b">秘密鍵</text>
+<text x="130.0" y="170.0" text-anchor="middle" dominant-baseline="central" class="s">端末の外に出ない</text>
+<line x1="130.0" y1="102.0" x2="130.0" y2="132.0" class="ln"/>
+<polygon points="130.0,132.0 126.2,123.8 133.8,123.8" class="hd"/>
+<text x="156.0" y="117.0" text-anchor="middle" dominant-baseline="central" class="s">使える</text>
+<rect x="450.0" y="20.0" width="170.0" height="190.0" rx="10" class="nf"/>
+<text x="535.0" y="38.0" text-anchor="middle" dominant-baseline="central" class="b">サーバ</text>
+<rect x="470.0" y="100.0" width="130.0" height="48.0" rx="6" class="bx"/>
+<text x="535.0" y="116.0" text-anchor="middle" dominant-baseline="central" class="b">公開鍵</text>
+<text x="535.0" y="135.0" text-anchor="middle" dominant-baseline="central" class="s">署名を検証する</text>
+<line x1="447.0" y1="75.0" x2="243.0" y2="75.0" class="ln"/>
+<polygon points="243.0,75.0 251.2,71.2 251.2,78.8" class="hd"/>
+<text x="345.0" y="64.0" text-anchor="middle" dominant-baseline="central" class="s">① チャレンジ（毎回違う値）</text>
+<line x1="243.0" y1="160.0" x2="447.0" y2="160.0" class="ln gr"/>
+<polygon points="447.0,160.0 438.8,163.8 438.8,156.2" class="hd gr"/>
+<text x="345.0" y="149.0" text-anchor="middle" dominant-baseline="central" class="s">② 秘密鍵で作った署名</text>
+</svg>

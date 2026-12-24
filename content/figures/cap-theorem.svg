@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" style="max-width:640px">
+<rect x="60.0" y="50.0" width="150.0" height="56.0" rx="6" class="ac"/>
+<text x="135.0" y="70.0" text-anchor="middle" dominant-baseline="central" class="b">サーバ1</text>
+<text x="135.0" y="89.0" text-anchor="middle" dominant-baseline="central" class="s">残高 400（最新）</text>
+<rect x="430.0" y="50.0" width="150.0" height="56.0" rx="6" class="bx"/>
+<text x="505.0" y="70.0" text-anchor="middle" dominant-baseline="central" class="b">サーバ2</text>
+<text x="505.0" y="89.0" text-anchor="middle" dominant-baseline="central" class="s">残高 1,000（古い）</text>
+<line x1="212.0" y1="78.0" x2="428.0" y2="78.0" class="ln rd d"/>
+<text x="320.0" y="62.0" text-anchor="middle" dominant-baseline="central" class="r">✕ 通信の分断</text>
+<rect x="405.0" y="5.0" width="200.0" height="28.0" rx="6" class="pl"/>
+<text x="505.0" y="19.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">利用者「残高を教えて」</text>
+<line x1="505.0" y1="34.0" x2="505.0" y2="47.0" class="ln"/>
+<polygon points="505.0,47.0 501.2,38.8 508.8,38.8" class="hd"/>
+<rect x="40.0" y="140.0" width="265.0" height="60.0" rx="6" class="wn"/>
+<text x="172.5" y="162.0" text-anchor="middle" dominant-baseline="central" class="b">一貫性を優先（CP）</text>
+<text x="172.5" y="181.0" text-anchor="middle" dominant-baseline="central" class="s">古いかもしれないので、返事をしない</text>
+<rect x="335.0" y="140.0" width="265.0" height="60.0" rx="6" class="ac"/>
+<text x="467.5" y="162.0" text-anchor="middle" dominant-baseline="central" class="b">可用性を優先（AP）</text>
+<text x="467.5" y="181.0" text-anchor="middle" dominant-baseline="central" class="s">古いかもしれない値を、返事する</text>
+</svg>

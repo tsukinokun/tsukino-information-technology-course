@@ -32,7 +32,7 @@ d.text((80, 140), "つきの。情報講座", font=font("YuGothB.ttc", 74), fill
 d.text((84, 238), "TSUKINO IT SCHOOL", font=font("consola.ttf", 26), fill=AMBER)
 d.text((80, 300), "ゼロから、", font=font("YuGothB.ttc", 44), fill=TEXT)
 d.text((80, 356), "基本情報技術者試験 合格まで。", font=font("YuGothB.ttc", 44), fill=AMBER)
-d.text((80, 446), "エンジニアのつきの。先生と学ぶ全150回", font=font("YuGothM.ttc", 26), fill=MUTED)
+d.text((80, 446), "エンジニアのつきの。先生と学ぶ 基本150回＋高度80回", font=font("YuGothM.ttc", 26), fill=MUTED)
 d.text((80, 490), "アルゴリズム・擬似言語・図解・図解カード", font=font("YuGothM.ttc", 26), fill=MUTED)
 
 # 先生

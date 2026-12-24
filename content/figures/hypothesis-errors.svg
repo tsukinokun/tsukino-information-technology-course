@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200" style="max-width:640px">
+<rect x="40.0" y="20.0" width="140.0" height="44.0" rx="0" class="nf"/>
+<rect x="180.0" y="20.0" width="190.0" height="44.0" rx="0" class="ac"/>
+<text x="275.0" y="42.0" text-anchor="middle" dominant-baseline="central" class="b">「差がある」と判断</text>
+<rect x="370.0" y="20.0" width="230.0" height="44.0" rx="0" class="ac"/>
+<text x="485.0" y="42.0" text-anchor="middle" dominant-baseline="central" class="b">「差があるとは言えない」と判断</text>
+<rect x="40.0" y="64.0" width="140.0" height="44.0" rx="0" class="pl"/>
+<text x="110.0" y="86.0" text-anchor="middle" dominant-baseline="central">本当は差がない</text>
+<rect x="180.0" y="64.0" width="190.0" height="44.0" rx="0" class="ng"/>
+<text x="275.0" y="86.0" text-anchor="middle" dominant-baseline="central">第1種の誤り</text>
+<rect x="370.0" y="64.0" width="230.0" height="44.0" rx="0" class="pl"/>
+<text x="485.0" y="86.0" text-anchor="middle" dominant-baseline="central">正しい</text>
+<rect x="40.0" y="108.0" width="140.0" height="44.0" rx="0" class="pl"/>
+<text x="110.0" y="130.0" text-anchor="middle" dominant-baseline="central">本当は差がある</text>
+<rect x="180.0" y="108.0" width="190.0" height="44.0" rx="0" class="pl"/>
+<text x="275.0" y="130.0" text-anchor="middle" dominant-baseline="central">正しい（検出力）</text>
+<rect x="370.0" y="108.0" width="230.0" height="44.0" rx="0" class="ng"/>
+<text x="485.0" y="130.0" text-anchor="middle" dominant-baseline="central">第2種の誤り</text>
+<text x="320.0" y="176.0" text-anchor="middle" dominant-baseline="central" class="s">第1種：ないのに「ある」（あわて者）　　第2種：あるのに見逃す（ぼんやり者）</text>
+</svg>

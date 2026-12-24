@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 215" style="max-width:640px">
+<rect x="245.0" y="80.0" width="150.0" height="54.0" rx="6" class="ac"/>
+<text x="320.0" y="99.0" text-anchor="middle" dominant-baseline="central" class="b">AIの利用</text>
+<text x="320.0" y="118.0" text-anchor="middle" dominant-baseline="central" class="s">最終的に責任を持つのは人</text>
+<rect x="20.0" y="15.0" width="190.0" height="50.0" rx="6" class="bx"/>
+<text x="115.0" y="32.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:13px">公平性</text>
+<text x="115.0" y="51.0" text-anchor="middle" dominant-baseline="central" class="s">不利になる人はいないか</text>
+<line x1="210.0" y1="40.0" x2="262.0" y2="80.0" class="ln mu"/>
+<rect x="430.0" y="15.0" width="190.0" height="50.0" rx="6" class="bx"/>
+<text x="525.0" y="32.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:13px">透明性</text>
+<text x="525.0" y="51.0" text-anchor="middle" dominant-baseline="central" class="s">理由を説明できるか</text>
+<line x1="430.0" y1="40.0" x2="378.0" y2="80.0" class="ln mu"/>
+<rect x="20.0" y="150.0" width="190.0" height="50.0" rx="6" class="bx"/>
+<text x="115.0" y="167.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:13px">安全性</text>
+<text x="115.0" y="186.0" text-anchor="middle" dominant-baseline="central" class="s">人に害を与えないか</text>
+<line x1="210.0" y1="175.0" x2="262.0" y2="134.0" class="ln mu"/>
+<rect x="430.0" y="150.0" width="190.0" height="50.0" rx="6" class="bx"/>
+<text x="525.0" y="167.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:13px">アカウンタビリティ</text>
+<text x="525.0" y="186.0" text-anchor="middle" dominant-baseline="central" class="s">だれが責任を持つか</text>
+<line x1="430.0" y1="175.0" x2="378.0" y2="134.0" class="ln mu"/>
+</svg>

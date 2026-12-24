@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 230" style="max-width:640px">
+<rect x="15.0" y="10.0" width="195.0" height="205.0" rx="8" class="nf"/>
+<text x="112.0" y="28.0" text-anchor="middle" dominant-baseline="central" class="b">学習不足</text>
+<text x="112.0" y="198.0" text-anchor="middle" dominant-baseline="central" class="s">単純すぎて傾向をとらえない</text>
+<line x1="27.0" y1="178.0" x2="198.0" y2="178.0" class="ln mu"/>
+<line x1="27.0" y1="178.0" x2="27.0" y2="45.0" class="ln mu"/>
+<line x1="30.0" y1="118.0" x2="195.0" y2="118.0" class="ln am"/>
+<circle cx="35.0" cy="136.0" r="4" class="ac"/>
+<circle cx="60.0" cy="110.0" r="4" class="ac"/>
+<circle cx="85.0" cy="116.0" r="4" class="ac"/>
+<circle cx="110.0" cy="80.0" r="4" class="ac"/>
+<circle cx="135.0" cy="92.0" r="4" class="ac"/>
+<circle cx="160.0" cy="66.0" r="4" class="ac"/>
+<circle cx="185.0" cy="78.0" r="4" class="ac"/>
+<rect x="225.0" y="10.0" width="195.0" height="205.0" rx="8" class="nf"/>
+<text x="322.0" y="28.0" text-anchor="middle" dominant-baseline="central" class="g">ちょうどよい</text>
+<text x="322.0" y="198.0" text-anchor="middle" dominant-baseline="central" class="s">未知のデータにも強い</text>
+<line x1="237.0" y1="178.0" x2="408.0" y2="178.0" class="ln mu"/>
+<line x1="237.0" y1="178.0" x2="237.0" y2="45.0" class="ln mu"/>
+<path d="M240,138 Q305,75 407,70" class="ln gr"/>
+<circle cx="245.0" cy="136.0" r="4" class="ac"/>
+<circle cx="270.0" cy="110.0" r="4" class="ac"/>
+<circle cx="295.0" cy="116.0" r="4" class="ac"/>
+<circle cx="320.0" cy="80.0" r="4" class="ac"/>
+<circle cx="345.0" cy="92.0" r="4" class="ac"/>
+<circle cx="370.0" cy="66.0" r="4" class="ac"/>
+<circle cx="395.0" cy="78.0" r="4" class="ac"/>
+<rect x="435.0" y="10.0" width="195.0" height="205.0" rx="8" class="nf"/>
+<text x="532.0" y="28.0" text-anchor="middle" dominant-baseline="central" class="b">過学習</text>
+<text x="532.0" y="198.0" text-anchor="middle" dominant-baseline="central" class="s">訓練データに合わせすぎ</text>
+<line x1="447.0" y1="178.0" x2="618.0" y2="178.0" class="ln mu"/>
+<line x1="447.0" y1="178.0" x2="447.0" y2="45.0" class="ln mu"/>
+<polyline points="455.0,136.0 480.0,110.0 505.0,116.0 530.0,80.0 555.0,92.0 580.0,66.0 605.0,78.0" class="ln rd"/>
+<circle cx="455.0" cy="136.0" r="4" class="ac"/>
+<circle cx="480.0" cy="110.0" r="4" class="ac"/>
+<circle cx="505.0" cy="116.0" r="4" class="ac"/>
+<circle cx="530.0" cy="80.0" r="4" class="ac"/>
+<circle cx="555.0" cy="92.0" r="4" class="ac"/>
+<circle cx="580.0" cy="66.0" r="4" class="ac"/>
+<circle cx="605.0" cy="78.0" r="4" class="ac"/>
+</svg>

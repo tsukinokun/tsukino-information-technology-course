@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 230" style="max-width:640px">
+<rect x="120.0" y="14.0" width="250.0" height="42.0" rx="6" class="wn"/>
+<text x="245.0" y="35.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:13px">ビジネスアーキテクチャ</text>
+<text x="385.0" y="35.0" text-anchor="start" dominant-baseline="central" class="s">業務の流れ・組織</text>
+<rect x="120.0" y="64.0" width="250.0" height="42.0" rx="6" class="ac"/>
+<text x="245.0" y="85.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:13px">データアーキテクチャ</text>
+<text x="385.0" y="85.0" text-anchor="start" dominant-baseline="central" class="s">扱う情報とその関係</text>
+<rect x="120.0" y="114.0" width="250.0" height="42.0" rx="6" class="ac"/>
+<text x="245.0" y="135.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:13px">アプリケーションアーキテクチャ</text>
+<text x="385.0" y="135.0" text-anchor="start" dominant-baseline="central" class="s">業務を支えるシステム</text>
+<rect x="120.0" y="164.0" width="250.0" height="42.0" rx="6" class="bx"/>
+<text x="245.0" y="185.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:13px">テクノロジアーキテクチャ</text>
+<text x="385.0" y="185.0" text-anchor="start" dominant-baseline="central" class="s">機器・ネットワーク・基盤</text>
+<line x1="70.0" y1="20.0" x2="70.0" y2="200.0" class="ln"/>
+<polygon points="70.0,200.0 66.2,191.8 73.8,191.8" class="hd"/>
+<text x="70.0" y="215.0" text-anchor="middle" dominant-baseline="central" class="s">技術</text>
+<text x="40.0" y="26.0" text-anchor="middle" dominant-baseline="central" class="s">業務</text>
+<rect x="545.0" y="20.0" width="80.0" height="40.0" rx="6" class="pl"/>
+<text x="585.0" y="32.0" text-anchor="middle" dominant-baseline="central">As-Is</text>
+<text x="585.0" y="51.0" text-anchor="middle" dominant-baseline="central" class="s">今の姿</text>
+<rect x="545.0" y="150.0" width="80.0" height="40.0" rx="6" class="ac"/>
+<text x="585.0" y="162.0" text-anchor="middle" dominant-baseline="central">To-Be</text>
+<text x="585.0" y="181.0" text-anchor="middle" dominant-baseline="central" class="s">あるべき姿</text>
+<line x1="585.0" y1="63.0" x2="585.0" y2="147.0" class="ln"/>
+<polygon points="585.0,147.0 581.2,138.8 588.8,138.8" class="hd"/>
+</svg>

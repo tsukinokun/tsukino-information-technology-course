@@ -5,7 +5,7 @@ import { MDXRemote } from "next-mdx-remote/rsc";
 import remarkGfm from "remark-gfm";
 import remarkCjkFriendly from "remark-cjk-friendly";
 import remarkFurigana from "@/lib/remark-furigana";
-import { findLesson } from "@/content/curriculum";
+import { COURSES, findLesson } from "@/content/curriculum";
 import { findCard } from "@/content/cards";
 import { publishedLessons, readLesson, readQuiz } from "@/lib/content";
 import { mdxComponents } from "@/components/mdx";
@@ -25,7 +25,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const l = findLesson(slug);
   if (!l) return {};
   const title = `${l.title}（${l.subject.title} 第${l.chapterNo}章 ${l.chapter.title}）`;
-  const description = `第${l.number}回「${l.title}${l.subtitle ? `：${l.subtitle}` : ""}」。${l.subject.title}を、エンジニアのつきの。先生との会話でやさしく学びます。図解と動作テストつきの基本情報技術者試験対策。`;
+  const description = `第${l.number}回「${l.title}${l.subtitle ? `：${l.subtitle}` : ""}」。${l.subject.title}を、エンジニアのつきの。先生との会話でやさしく学びます。図解と動作テストつきの${COURSES.find((c) => c.id === l.part.course)!.exam}対策。`;
   const url = `/lessons/${slug}`;
   return {
     title,
@@ -70,7 +70,12 @@ export default async function LessonPage({ params }: Props) {
       {lesson.subtitle && <p className="lesson-lead">{lesson.subtitle}</p>}
       <div className="lesson-toolbar">
         {questions.length > 0 && <a href="#quiz">動作テストへ移動 ↓</a>}
-        {meta.syllabus && <span className="as-of">シラバス {meta.syllabus} 準拠</span>}
+        {meta.syllabus && (
+          <span className="as-of">
+            {/* 正式版がまだ出ていない版は、frontmatter に「案 Ver.x.x.x」と書く */}
+            {meta.syllabus.startsWith("案") ? `シラバス${meta.syllabus} をもとに作成` : `シラバス ${meta.syllabus} 準拠`}
+          </span>
+        )}
       </div>
 
       <div className="prose">

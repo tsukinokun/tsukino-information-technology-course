@@ -11,6 +11,7 @@ import { CARDS_MGMT } from "./cards-mgmt";
 import { CARDS_STRATEGY } from "./cards-strategy";
 import { CARDS_KAMOKUB } from "./cards-kamokub";
 import { CARDS_FINAL } from "./cards-final";
+import { CARDS_ADV } from "./cards-adv";
 
 export type FigureCardData = {
   id: string;
@@ -24,7 +25,7 @@ export type FigureCardData = {
 };
 
 // 科目ごとのカードは cards-<科目>.ts に分けて置き、ここでまとめる
-export const CARDS: FigureCardData[] = [...CARDS_INTRO, ...CARDS_THEORY, ...CARDS_HW, ...CARDS_DBNET, ...CARDS_SECDEV, ...CARDS_MGMT, ...CARDS_STRATEGY, ...CARDS_KAMOKUB, ...CARDS_FINAL];
+export const CARDS: FigureCardData[] = [...CARDS_INTRO, ...CARDS_THEORY, ...CARDS_HW, ...CARDS_DBNET, ...CARDS_SECDEV, ...CARDS_MGMT, ...CARDS_STRATEGY, ...CARDS_KAMOKUB, ...CARDS_FINAL, ...CARDS_ADV];
 
 export function findCard(id?: string): FigureCardData | undefined {
   return id ? CARDS.find((c) => c.id === id) : undefined;

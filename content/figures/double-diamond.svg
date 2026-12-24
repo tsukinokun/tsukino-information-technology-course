@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 210" style="max-width:640px">
+<polygon points="40.0,95.0 175.0,25.0 310.0,95.0 175.0,165.0" class="bx"/>
+<line x1="175.0" y1="25.0" x2="175.0" y2="165.0" class="ln d"/>
+<text x="175.0" y="190.0" text-anchor="middle" dominant-baseline="central" class="b">正しい問題を見つける</text>
+<polygon points="330.0,95.0 465.0,25.0 600.0,95.0 465.0,165.0" class="ac"/>
+<line x1="465.0" y1="25.0" x2="465.0" y2="165.0" class="ln d"/>
+<text x="465.0" y="190.0" text-anchor="middle" dominant-baseline="central" class="b">正しい答えを見つける</text>
+<text x="115.0" y="87.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:13px">探す</text>
+<text x="115.0" y="107.0" text-anchor="middle" dominant-baseline="central" class="s">広げる</text>
+<text x="235.0" y="87.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:13px">定義する</text>
+<text x="235.0" y="107.0" text-anchor="middle" dominant-baseline="central" class="s">しぼる</text>
+<text x="405.0" y="87.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:13px">考え出す</text>
+<text x="405.0" y="107.0" text-anchor="middle" dominant-baseline="central" class="s">広げる</text>
+<text x="525.0" y="87.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:13px">届ける</text>
+<text x="525.0" y="107.0" text-anchor="middle" dominant-baseline="central" class="s">しぼる</text>
+</svg>

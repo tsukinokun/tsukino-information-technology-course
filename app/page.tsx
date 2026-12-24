@@ -1,17 +1,22 @@
 import Link from "next/link";
-import { PARTS, ALL_LESSONS } from "@/content/curriculum";
+import { ALL_LESSONS, COURSES, PARTS, findLesson, type CourseId } from "@/content/curriculum";
 import { isPublished, publishedLessons, cardToLesson } from "@/lib/content";
-import { CourseIndex, type IndexPart } from "@/components/CourseIndex";
+import { CourseIndex, type IndexCourse, type IndexPart } from "@/components/CourseIndex";
 import { TeacherFigure } from "@/components/Teacher";
 
-export default function Home() {
-  const published = publishedLessons();
-  const first = published[0];
-  const totalCards = Object.keys(cardToLesson()).length;
+const LEAD: Record<CourseId, string> = {
+  fe: "ITを一度も学んだことがない人のための、基本情報技術者試験の全範囲です。",
+  adv: "2027年秋以降に始まる予定の「高度情報技術試験」（マネジメント／データ・AI／システム）の対策です。応用情報技術者試験と高度試験を引き継ぐ試験で、第6部の共通知識のあと、受ける試験の部へ進みます。IPAのシラバス案をもとに作っています。",
+};
 
-  const index: IndexPart[] = PARTS.map((p) => ({
+export default function Home() {
+  const first = publishedLessons()[0];
+  const cards = Object.entries(cardToLesson());
+
+  const parts = (course: CourseId): IndexPart[] => PARTS.filter((p) => p.course === course).map((p) => ({
     id: p.id,
     no: p.no,
+    exam: p.exam,
     title: p.title,
     description: p.description,
     subjects: p.subjects.map((s) => ({
@@ -34,6 +39,13 @@ export default function Home() {
       })),
     })),
   }));
+  const courses: IndexCourse[] = COURSES.map((c) => ({
+    id: c.id,
+    name: c.name,
+    lead: LEAD[c.id],
+    parts: parts(c.id),
+    cardIds: cards.filter(([, l]) => findLesson(l.slug)?.part.course === c.id).map(([id]) => id),
+  }));
 
   return (
     <>
@@ -51,7 +63,7 @@ export default function Home() {
           </h1>
           <p>
             ITを一度も学んだことがない人のための、基本情報技術者試験の講座です。エンジニアのつきの。先生といっしょに、
-            0と1のしくみから始めて、テクノロジ・マネジメント・ストラテジ、そして科目Bのアルゴリズムまで、一歩ずつ進みます。
+            0と1のしくみから始めて、テクノロジ・マネジメント・ストラテジ、そして科目Bのアルゴリズムまで、一歩ずつ進みます。合格したら、その先の「高度情報技術試験」まで続けて学べます。
           </p>
           <p>各回の最後の動作テストに合格すると、その回のアルゴリズムや構成図をまとめた「図解カード」が手に入ります。</p>
           {first && (
@@ -68,7 +80,7 @@ export default function Home() {
         </div>
       </section>
 
-      <CourseIndex parts={index} totalLessons={ALL_LESSONS.length} publishedCount={published.length} totalCards={totalCards} />
+      <CourseIndex courses={courses} />
     </>
   );
 }

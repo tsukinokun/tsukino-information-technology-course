@@ -13,7 +13,7 @@ const cards = fs
   .filter((f) => /^cards.*\.ts$/.test(f))
   .map((f) => fs.readFileSync(path.join(root, "content", f), "utf8"))
   .join("\n");
-const cardIds = new Set([...cards.matchAll(/id: "([^"]+)"/g)].map((m) => m[1]));
+const cardIds = new Set([...cards.matchAll(/(?:id: |\bcard\()"([^"]+)"/g)].map((m) => m[1]));
 
 let errors = 0;
 const err = (m) => {
@@ -28,6 +28,8 @@ const usedCards = new Map();
   for (const l of ALL_LESSONS) {
     if (seen.has(l.slug)) err(`slug ${l.slug} が重複している`);
     seen.add(l.slug);
+    // slug を書き忘れると、位置から作った名前（科目-章-回）になる
+    if (l.slug === `${l.subject.id}-${l.chapterNo}-${l.lessonNo}`) err(`${l.title}: slug が書かれていない`);
   }
 }
 
@@ -37,6 +39,8 @@ for (const file of fs.readdirSync(lessonDir).filter((f) => f.endsWith(".mdx"))) 
   const { data, content } = matter(fs.readFileSync(path.join(lessonDir, file), "utf8"));
   for (const m of content.matchAll(/<Fig name="([^"]+)"/g))
     if (!fs.existsSync(path.join(root, "content/figures", `${m[1]}.svg`))) err(`${slug}: 図 ${m[1]}.svg が content/figures にない`);
+  for (const m of content.matchAll(/\]\(\/lessons\/([^)#]+)/g))
+    if (!slugs.has(m[1])) err(`${slug}: リンク先の回 ${m[1]} が curriculum.ts にない`);
   if (!data.syllabus) err(`${slug}: frontmatter に syllabus（シラバスの版）がない`);
   if (data.card) {
     if (!cardIds.has(data.card)) err(`${slug}: 図解カード ${data.card} が cards.ts にない`);
