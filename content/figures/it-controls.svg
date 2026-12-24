@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" style="max-width:640px">
+<rect x="60.0" y="30.0" width="164.0" height="66.0" rx="6" class="ac"/>
+<text x="142.0" y="55.0" text-anchor="middle" dominant-baseline="central" class="b">販売</text>
+<text x="142.0" y="74.0" text-anchor="middle" dominant-baseline="central" class="s">二重登録の防止</text>
+<rect x="238.0" y="30.0" width="164.0" height="66.0" rx="6" class="ac"/>
+<text x="320.0" y="55.0" text-anchor="middle" dominant-baseline="central" class="b">購買</text>
+<text x="320.0" y="74.0" text-anchor="middle" dominant-baseline="central" class="s">金額の照合</text>
+<rect x="416.0" y="30.0" width="164.0" height="66.0" rx="6" class="ac"/>
+<text x="498.0" y="55.0" text-anchor="middle" dominant-baseline="central" class="b">会計</text>
+<text x="498.0" y="74.0" text-anchor="middle" dominant-baseline="central" class="s">合計の確認</text>
+<rect x="60.0" y="112.0" width="520.0" height="66.0" rx="6" class="wn"/>
+<text x="320.0" y="145.0" text-anchor="middle" dominant-baseline="central" class="b">変更管理・アクセス管理・運用・外部委託の管理</text>
+<text x="320.0" y="14.0" text-anchor="middle" dominant-baseline="central" class="s">IT業務処理統制（業務ごと）</text>
+<text x="320.0" y="200.0" text-anchor="middle" dominant-baseline="central" class="s">IT全般統制（土台）　土台がくずれると、上の統制も信頼できない</text>
+</svg>

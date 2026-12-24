@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" style="max-width:640px">
+<rect x="230.0" y="10.0" width="180.0" height="46.0" rx="6" class="wn"/>
+<text x="320.0" y="25.0" text-anchor="middle" dominant-baseline="central" class="b">CDO</text>
+<text x="320.0" y="44.0" text-anchor="middle" dominant-baseline="central" class="s">データ戦略の責任者</text>
+<rect x="470.0" y="10.0" width="155.0" height="46.0" rx="6" class="pl"/>
+<text x="547.5" y="25.0" text-anchor="middle" dominant-baseline="central" class="b">DMO</text>
+<text x="547.5" y="44.0" text-anchor="middle" dominant-baseline="central" class="s">部門をまたぐ支え</text>
+<line x1="467.0" y1="33.0" x2="414.0" y2="33.0" class="ln"/>
+<polygon points="414.0,33.0 422.2,29.2 422.2,36.8" class="hd"/>
+<rect x="20.0" y="110.0" width="180.0" height="54.0" rx="6" class="ac"/>
+<text x="110.0" y="129.0" text-anchor="middle" dominant-baseline="central" class="b">データオーナー</text>
+<text x="110.0" y="148.0" text-anchor="middle" dominant-baseline="central" class="s">責任と権限（業務側）</text>
+<rect x="230.0" y="110.0" width="180.0" height="54.0" rx="6" class="ac"/>
+<text x="320.0" y="129.0" text-anchor="middle" dominant-baseline="central" class="b">データスチュワード</text>
+<text x="320.0" y="148.0" text-anchor="middle" dominant-baseline="central" class="s">定義と品質を整える</text>
+<rect x="440.0" y="110.0" width="180.0" height="54.0" rx="6" class="bx"/>
+<text x="530.0" y="129.0" text-anchor="middle" dominant-baseline="central" class="b">データカスタディアン</text>
+<text x="530.0" y="148.0" text-anchor="middle" dominant-baseline="central" class="s">技術面で預かる</text>
+<line x1="320.0" y1="59.0" x2="110.0" y2="106.0" class="ln"/>
+<polygon points="110.0,106.0 117.1,100.5 118.8,107.9" class="hd"/>
+<line x1="320.0" y1="59.0" x2="320.0" y2="106.0" class="ln"/>
+<polygon points="320.0,106.0 316.2,97.8 323.8,97.8" class="hd"/>
+<line x1="320.0" y1="59.0" x2="530.0" y2="106.0" class="ln"/>
+<polygon points="530.0,106.0 521.2,107.9 522.9,100.5" class="hd"/>
+<rect x="20.0" y="196.0" width="600.0" height="36.0" rx="6" class="pl"/>
+<text x="320.0" y="214.0" text-anchor="middle" dominant-baseline="central">データ（顧客・商品・売上 …）</text>
+<line x1="110.0" y1="167.0" x2="110.0" y2="192.0" class="ln"/>
+<polygon points="110.0,192.0 106.2,183.8 113.8,183.8" class="hd"/>
+<line x1="320.0" y1="167.0" x2="320.0" y2="192.0" class="ln"/>
+<polygon points="320.0,192.0 316.2,183.8 323.8,183.8" class="hd"/>
+<line x1="530.0" y1="167.0" x2="530.0" y2="192.0" class="ln"/>
+<polygon points="530.0,192.0 526.2,183.8 533.8,183.8" class="hd"/>
+</svg>

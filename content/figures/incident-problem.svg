@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 230" style="max-width:640px">
+<rect x="10.0" y="10.0" width="300.0" height="170.0" rx="10" class="nf"/>
+<text x="160.0" y="28.0" text-anchor="middle" dominant-baseline="central" class="b">インシデント管理</text>
+<rect x="330.0" y="10.0" width="300.0" height="170.0" rx="10" class="nf"/>
+<text x="480.0" y="28.0" text-anchor="middle" dominant-baseline="central" class="b">問題管理</text>
+<rect x="26.0" y="55.0" width="76.0" height="40.0" rx="6" class="ng"/>
+<text x="64.0" y="75.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">障害</text>
+<line x1="104.0" y1="75.0" x2="119.0" y2="75.0" class="ln"/>
+<polygon points="119.0,75.0 110.8,78.8 110.8,71.2" class="hd"/>
+<rect x="122.0" y="55.0" width="76.0" height="40.0" rx="6" class="bx"/>
+<text x="160.0" y="75.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">回避策</text>
+<line x1="200.0" y1="75.0" x2="215.0" y2="75.0" class="ln"/>
+<polygon points="215.0,75.0 206.8,78.8 206.8,71.2" class="hd"/>
+<rect x="218.0" y="55.0" width="76.0" height="40.0" rx="6" class="ac"/>
+<text x="256.0" y="75.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">復旧</text>
+<text x="160.0" y="125.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:13px">合言葉は「1分でも早く戻す」</text>
+<text x="160.0" y="150.0" text-anchor="middle" dominant-baseline="central" class="s">原因はわからないままでもよい</text>
+<rect x="346.0" y="55.0" width="76.0" height="40.0" rx="6" class="bx"/>
+<text x="384.0" y="75.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">原因調査</text>
+<line x1="424.0" y1="75.0" x2="439.0" y2="75.0" class="ln"/>
+<polygon points="439.0,75.0 430.8,78.8 430.8,71.2" class="hd"/>
+<rect x="442.0" y="55.0" width="76.0" height="40.0" rx="6" class="bx"/>
+<text x="480.0" y="75.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">恒久対策</text>
+<line x1="520.0" y1="75.0" x2="535.0" y2="75.0" class="ln"/>
+<polygon points="535.0,75.0 526.8,78.8 526.8,71.2" class="hd"/>
+<rect x="538.0" y="55.0" width="76.0" height="40.0" rx="6" class="ac"/>
+<text x="576.0" y="75.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">再発防止</text>
+<text x="480.0" y="125.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:13px">合言葉は「二度と起こさない」</text>
+<text x="480.0" y="150.0" text-anchor="middle" dominant-baseline="central" class="s">くり返す障害の根本原因を断つ</text>
+<polyline points="160.0,183.0 160.0,208.0 480.0,208.0 480.0,183.0" class="ln am"/>
+<polygon points="480.0,183.0 483.8,191.2 476.2,191.2" class="hd am"/>
+<text x="320.0" y="196.0" text-anchor="middle" dominant-baseline="central" class="s">くり返し起きるものを渡す</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 245" style="max-width:640px">
+<rect x="10.0" y="8.0" width="300.0" height="230.0" rx="10" class="nf"/>
+<text x="160.0" y="26.0" text-anchor="middle" dominant-baseline="central" class="b">仮想マシン</text>
+<rect x="330.0" y="8.0" width="300.0" height="230.0" rx="10" class="nf"/>
+<text x="480.0" y="26.0" text-anchor="middle" dominant-baseline="central" class="b">コンテナ</text>
+<rect x="25.0" y="40.0" width="84.0" height="30.0" rx="6" class="ac"/>
+<text x="67.0" y="55.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">アプリA</text>
+<rect x="25.0" y="74.0" width="84.0" height="26.0" rx="6" class="pl"/>
+<text x="67.0" y="87.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">ライブラリ</text>
+<rect x="25.0" y="104.0" width="84.0" height="34.0" rx="6" class="wn"/>
+<text x="67.0" y="121.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">ゲストOS</text>
+<rect x="345.0" y="74.0" width="84.0" height="30.0" rx="6" class="ac"/>
+<text x="387.0" y="89.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">アプリA</text>
+<rect x="345.0" y="108.0" width="84.0" height="30.0" rx="6" class="pl"/>
+<text x="387.0" y="123.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">ライブラリ</text>
+<rect x="117.0" y="40.0" width="84.0" height="30.0" rx="6" class="ac"/>
+<text x="159.0" y="55.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">アプリB</text>
+<rect x="117.0" y="74.0" width="84.0" height="26.0" rx="6" class="pl"/>
+<text x="159.0" y="87.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">ライブラリ</text>
+<rect x="117.0" y="104.0" width="84.0" height="34.0" rx="6" class="wn"/>
+<text x="159.0" y="121.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">ゲストOS</text>
+<rect x="437.0" y="74.0" width="84.0" height="30.0" rx="6" class="ac"/>
+<text x="479.0" y="89.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">アプリB</text>
+<rect x="437.0" y="108.0" width="84.0" height="30.0" rx="6" class="pl"/>
+<text x="479.0" y="123.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">ライブラリ</text>
+<rect x="209.0" y="40.0" width="84.0" height="30.0" rx="6" class="ac"/>
+<text x="251.0" y="55.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">アプリC</text>
+<rect x="209.0" y="74.0" width="84.0" height="26.0" rx="6" class="pl"/>
+<text x="251.0" y="87.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">ライブラリ</text>
+<rect x="209.0" y="104.0" width="84.0" height="34.0" rx="6" class="wn"/>
+<text x="251.0" y="121.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">ゲストOS</text>
+<rect x="529.0" y="74.0" width="84.0" height="30.0" rx="6" class="ac"/>
+<text x="571.0" y="89.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">アプリC</text>
+<rect x="529.0" y="108.0" width="84.0" height="30.0" rx="6" class="pl"/>
+<text x="571.0" y="123.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">ライブラリ</text>
+<rect x="25.0" y="146.0" width="268.0" height="34.0" rx="6" class="bx"/>
+<text x="159.0" y="163.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">ハイパーバイザー</text>
+<rect x="25.0" y="186.0" width="268.0" height="38.0" rx="6" class="bx"/>
+<text x="159.0" y="205.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">サーバ</text>
+<rect x="345.0" y="146.0" width="268.0" height="34.0" rx="6" class="bx"/>
+<text x="479.0" y="163.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">コンテナのしくみ</text>
+<rect x="345.0" y="186.0" width="268.0" height="38.0" rx="6" class="wn"/>
+<text x="479.0" y="205.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">OS（カーネルを共有）・サーバ</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" style="max-width:640px">
+<line x1="60.0" y1="110.0" x2="600.0" y2="110.0" class="ln"/>
+<text x="100.0" y="128.0" text-anchor="middle" dominant-baseline="central" class="s">今</text>
+<text x="320.0" y="128.0" text-anchor="middle" dominant-baseline="central" class="s">1年後</text>
+<text x="540.0" y="128.0" text-anchor="middle" dominant-baseline="central" class="s">2年後</text>
+<rect x="60.0" y="20.0" width="80.0" height="50.0" rx="6" class="ng"/>
+<text x="100.0" y="37.0" text-anchor="middle" dominant-baseline="central" class="b">－200</text>
+<text x="100.0" y="56.0" text-anchor="middle" dominant-baseline="central" class="s">投資</text>
+<rect x="280.0" y="20.0" width="80.0" height="50.0" rx="6" class="ac"/>
+<text x="320.0" y="37.0" text-anchor="middle" dominant-baseline="central" class="b">＋110</text>
+<text x="320.0" y="56.0" text-anchor="middle" dominant-baseline="central" class="s">収入</text>
+<rect x="500.0" y="20.0" width="80.0" height="50.0" rx="6" class="ac"/>
+<text x="540.0" y="37.0" text-anchor="middle" dominant-baseline="central" class="b">＋121</text>
+<text x="540.0" y="56.0" text-anchor="middle" dominant-baseline="central" class="s">収入</text>
+<line x1="100.0" y1="73.0" x2="100.0" y2="106.0" class="ln"/>
+<polygon points="100.0,106.0 96.2,97.8 103.8,97.8" class="hd"/>
+<line x1="320.0" y1="73.0" x2="320.0" y2="106.0" class="ln"/>
+<polygon points="320.0,106.0 316.2,97.8 323.8,97.8" class="hd"/>
+<line x1="540.0" y1="73.0" x2="540.0" y2="106.0" class="ln"/>
+<polygon points="540.0,106.0 536.2,97.8 543.8,97.8" class="hd"/>
+<polyline points="320.0,138.0 320.0,160.0 190.0,160.0" class="ln gr"/>
+<polygon points="190.0,160.0 198.2,156.2 198.2,163.8" class="hd gr"/>
+<text x="255.0" y="149.0" text-anchor="middle" dominant-baseline="central" class="s">÷ 1.1</text>
+<polyline points="540.0,138.0 540.0,195.0 190.0,195.0" class="ln gr"/>
+<polygon points="190.0,195.0 198.2,191.2 198.2,198.8" class="hd gr"/>
+<text x="430.0" y="184.0" text-anchor="middle" dominant-baseline="central" class="s">÷ 1.21</text>
+<text x="140.0" y="160.0" text-anchor="middle" dominant-baseline="central" class="g">100</text>
+<text x="140.0" y="195.0" text-anchor="middle" dominant-baseline="central" class="g">100</text>
+<text x="60.0" y="178.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:12px">今の価値</text>
+</svg>

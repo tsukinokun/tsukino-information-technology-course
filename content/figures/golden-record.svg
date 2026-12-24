@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" style="max-width:640px">
+<rect x="10.0" y="12.0" width="70.0" height="36.0" rx="0" class="bx"/>
+<text x="45.0" y="30.0" text-anchor="middle" dominant-baseline="central">販売</text>
+<rect x="80.0" y="12.0" width="110.0" height="36.0" rx="0" class="ac"/>
+<text x="135.0" y="30.0" text-anchor="middle" dominant-baseline="central">山田太郎</text>
+<rect x="190.0" y="12.0" width="120.0" height="36.0" rx="0" class="pl"/>
+<text x="250.0" y="30.0" text-anchor="middle" dominant-baseline="central">090-1111</text>
+<rect x="10.0" y="48.0" width="70.0" height="36.0" rx="0" class="bx"/>
+<text x="45.0" y="66.0" text-anchor="middle" dominant-baseline="central">会計</text>
+<rect x="80.0" y="48.0" width="110.0" height="36.0" rx="0" class="pl"/>
+<text x="135.0" y="66.0" text-anchor="middle" dominant-baseline="central">ヤマダ タロウ</text>
+<rect x="190.0" y="48.0" width="120.0" height="36.0" rx="0" class="ac"/>
+<text x="250.0" y="66.0" text-anchor="middle" dominant-baseline="central">東京都港区</text>
+<rect x="10.0" y="84.0" width="70.0" height="36.0" rx="0" class="bx"/>
+<text x="45.0" y="102.0" text-anchor="middle" dominant-baseline="central">サポート</text>
+<rect x="80.0" y="84.0" width="110.0" height="36.0" rx="0" class="pl"/>
+<text x="135.0" y="102.0" text-anchor="middle" dominant-baseline="central">山田 太郎</text>
+<rect x="190.0" y="84.0" width="120.0" height="36.0" rx="0" class="ac"/>
+<text x="250.0" y="102.0" text-anchor="middle" dominant-baseline="central">090-2222（新）</text>
+<line x1="314.0" y1="66.0" x2="376.0" y2="66.0" class="ln"/>
+<polygon points="376.0,66.0 367.8,69.8 367.8,62.2" class="hd"/>
+<text x="345.0" y="55.0" text-anchor="middle" dominant-baseline="central" class="s">名寄せ</text>
+<rect x="382.0" y="12.0" width="70.0" height="36.0" rx="0" class="wn"/>
+<text x="417.0" y="30.0" text-anchor="middle" dominant-baseline="central" class="b">氏名</text>
+<rect x="452.0" y="12.0" width="170.0" height="36.0" rx="0" class="pl"/>
+<text x="537.0" y="30.0" text-anchor="middle" dominant-baseline="central" class="b">山田太郎</text>
+<rect x="382.0" y="48.0" width="70.0" height="36.0" rx="0" class="wn"/>
+<text x="417.0" y="66.0" text-anchor="middle" dominant-baseline="central" class="b">住所</text>
+<rect x="452.0" y="48.0" width="170.0" height="36.0" rx="0" class="pl"/>
+<text x="537.0" y="66.0" text-anchor="middle" dominant-baseline="central" class="b">東京都港区</text>
+<rect x="382.0" y="84.0" width="70.0" height="36.0" rx="0" class="wn"/>
+<text x="417.0" y="102.0" text-anchor="middle" dominant-baseline="central" class="b">電話</text>
+<rect x="452.0" y="84.0" width="170.0" height="36.0" rx="0" class="pl"/>
+<text x="537.0" y="102.0" text-anchor="middle" dominant-baseline="central" class="b">090-2222</text>
+<text x="502.0" y="140.0" text-anchor="middle" dominant-baseline="central" class="g">ゴールデンレコード</text>
+<text x="160.0" y="140.0" text-anchor="middle" dominant-baseline="central" class="s">緑の値を採用</text>
+<rect x="110.0" y="170.0" width="420.0" height="60.0" rx="6" class="pl"/>
+<text x="320.0" y="192.0" text-anchor="middle" dominant-baseline="central" class="b">項目ごとのルール</text>
+<text x="320.0" y="211.0" text-anchor="middle" dominant-baseline="central" class="s">氏名は販売、住所は会計、電話は最も新しいもの</text>
+</svg>

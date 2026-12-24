@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200" style="max-width:640px">
+<rect x="15.0" y="110.0" width="112.0" height="40.0" rx="6" class="bx"/>
+<text x="71.0" y="130.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">犬が</text>
+<rect x="140.0" y="110.0" width="112.0" height="40.0" rx="6" class="ac"/>
+<text x="196.0" y="130.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:13px">ボールを</text>
+<rect x="265.0" y="110.0" width="112.0" height="40.0" rx="6" class="bx"/>
+<text x="321.0" y="130.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">追いかけた。</text>
+<rect x="390.0" y="110.0" width="112.0" height="40.0" rx="6" class="wn"/>
+<text x="446.0" y="130.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:13px">それは</text>
+<rect x="515.0" y="110.0" width="112.0" height="40.0" rx="6" class="bx"/>
+<text x="571.0" y="130.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">赤かった。</text>
+<path d="M446.0,106.0 Q321.0,5.0 196.0,106.0" class="ln gr"/>
+<polygon points="196.0,106.0 200.0,97.9 204.7,103.8" class="hd gr"/>
+<text x="321.0" y="40.0" text-anchor="middle" dominant-baseline="central" class="g">強く注目 0.8</text>
+<path d="M436.0,106.0 Q383.5,62.0 321.0,106.0" class="ln d"/>
+<polygon points="321.0,106.0 325.5,98.2 329.9,104.4" class="hd"/>
+<text x="379.5" y="98.0" text-anchor="middle" dominant-baseline="central" class="s">0.05</text>
+<path d="M466.0,106.0 Q513.5,62.0 571.0,106.0" class="ln d"/>
+<polygon points="571.0,106.0 562.2,104.1 566.8,98.0" class="hd"/>
+<text x="516.5" y="98.0" text-anchor="middle" dominant-baseline="central" class="s">0.05</text>
+<path d="M446.0,154.0 Q258.5,200.0 71.0,154.0" class="ln d"/>
+<polygon points="71.0,154.0 79.8,152.2 78.0,159.6" class="hd"/>
+<text x="258.5" y="166.0" text-anchor="middle" dominant-baseline="central" class="s">0.1</text>
+<text x="530.0" y="185.0" text-anchor="middle" dominant-baseline="central" class="s">数値は例</text>
+</svg>

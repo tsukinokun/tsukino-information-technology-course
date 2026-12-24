@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 225" style="max-width:640px">
+<rect x="20.0" y="12.0" width="36.0" height="34.0" rx="0" class="ac"/>
+<rect x="56.0" y="12.0" width="100.0" height="34.0" rx="0" class="ac"/>
+<text x="106.0" y="29.0" text-anchor="middle" dominant-baseline="central" class="b">OS</text>
+<rect x="156.0" y="12.0" width="100.0" height="34.0" rx="0" class="ac"/>
+<text x="206.0" y="29.0" text-anchor="middle" dominant-baseline="central" class="b">ブラウザ</text>
+<rect x="256.0" y="12.0" width="100.0" height="34.0" rx="0" class="ac"/>
+<text x="306.0" y="29.0" text-anchor="middle" dominant-baseline="central" class="b">言語</text>
+<rect x="20.0" y="46.0" width="36.0" height="34.0" rx="0" class="pl"/>
+<text x="38.0" y="63.0" text-anchor="middle" dominant-baseline="central">1</text>
+<rect x="56.0" y="46.0" width="100.0" height="34.0" rx="0" class="pl"/>
+<text x="106.0" y="63.0" text-anchor="middle" dominant-baseline="central">Windows</text>
+<rect x="156.0" y="46.0" width="100.0" height="34.0" rx="0" class="pl"/>
+<text x="206.0" y="63.0" text-anchor="middle" dominant-baseline="central">Chrome</text>
+<rect x="256.0" y="46.0" width="100.0" height="34.0" rx="0" class="pl"/>
+<text x="306.0" y="63.0" text-anchor="middle" dominant-baseline="central">日本語</text>
+<rect x="20.0" y="80.0" width="36.0" height="34.0" rx="0" class="pl"/>
+<text x="38.0" y="97.0" text-anchor="middle" dominant-baseline="central">2</text>
+<rect x="56.0" y="80.0" width="100.0" height="34.0" rx="0" class="pl"/>
+<text x="106.0" y="97.0" text-anchor="middle" dominant-baseline="central">Windows</text>
+<rect x="156.0" y="80.0" width="100.0" height="34.0" rx="0" class="pl"/>
+<text x="206.0" y="97.0" text-anchor="middle" dominant-baseline="central">Edge</text>
+<rect x="256.0" y="80.0" width="100.0" height="34.0" rx="0" class="pl"/>
+<text x="306.0" y="97.0" text-anchor="middle" dominant-baseline="central">英語</text>
+<rect x="20.0" y="114.0" width="36.0" height="34.0" rx="0" class="pl"/>
+<text x="38.0" y="131.0" text-anchor="middle" dominant-baseline="central">3</text>
+<rect x="56.0" y="114.0" width="100.0" height="34.0" rx="0" class="pl"/>
+<text x="106.0" y="131.0" text-anchor="middle" dominant-baseline="central">macOS</text>
+<rect x="156.0" y="114.0" width="100.0" height="34.0" rx="0" class="pl"/>
+<text x="206.0" y="131.0" text-anchor="middle" dominant-baseline="central">Chrome</text>
+<rect x="256.0" y="114.0" width="100.0" height="34.0" rx="0" class="pl"/>
+<text x="306.0" y="131.0" text-anchor="middle" dominant-baseline="central">英語</text>
+<rect x="20.0" y="148.0" width="36.0" height="34.0" rx="0" class="pl"/>
+<text x="38.0" y="165.0" text-anchor="middle" dominant-baseline="central">4</text>
+<rect x="56.0" y="148.0" width="100.0" height="34.0" rx="0" class="pl"/>
+<text x="106.0" y="165.0" text-anchor="middle" dominant-baseline="central">macOS</text>
+<rect x="156.0" y="148.0" width="100.0" height="34.0" rx="0" class="pl"/>
+<text x="206.0" y="165.0" text-anchor="middle" dominant-baseline="central">Edge</text>
+<rect x="256.0" y="148.0" width="100.0" height="34.0" rx="0" class="pl"/>
+<text x="306.0" y="165.0" text-anchor="middle" dominant-baseline="central">日本語</text>
+<text x="500.0" y="45.0" text-anchor="middle" dominant-baseline="central" class="b">どの2列を見ても</text>
+<text x="500.0" y="73.0" text-anchor="middle" dominant-baseline="central" class="s">OS × ブラウザ：4通りすべて</text>
+<text x="500.0" y="95.0" text-anchor="middle" dominant-baseline="central" class="s">OS × 言語：4通りすべて</text>
+<text x="500.0" y="117.0" text-anchor="middle" dominant-baseline="central" class="s">ブラウザ × 言語：4通りすべて</text>
+<text x="500.0" y="150.0" text-anchor="middle" dominant-baseline="central" class="g" style="font-size:17px">8件 → 4件</text>
+<text x="320.0" y="208.0" text-anchor="middle" dominant-baseline="central" class="s">3つの組合せの全部は試していないが、2つの組合せはもれていない</text>
+</svg>

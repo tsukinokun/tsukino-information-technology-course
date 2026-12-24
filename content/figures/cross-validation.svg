@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 230" style="max-width:640px">
+<text x="60.0" y="32.0" text-anchor="middle" dominant-baseline="central" class="s">1回目</text>
+<rect x="95.0" y="18.0" width="78.0" height="28.0" rx="2" class="wn"/>
+<text x="134.0" y="32.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">検証</text>
+<rect x="175.0" y="18.0" width="78.0" height="28.0" rx="2" class="bx"/>
+<text x="214.0" y="32.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">訓練</text>
+<rect x="255.0" y="18.0" width="78.0" height="28.0" rx="2" class="bx"/>
+<text x="294.0" y="32.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">訓練</text>
+<rect x="335.0" y="18.0" width="78.0" height="28.0" rx="2" class="bx"/>
+<text x="374.0" y="32.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">訓練</text>
+<rect x="415.0" y="18.0" width="78.0" height="28.0" rx="2" class="bx"/>
+<text x="454.0" y="32.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">訓練</text>
+<line x1="497.0" y1="32.0" x2="525.0" y2="32.0" class="ln"/>
+<polygon points="525.0,32.0 516.8,35.8 516.8,28.2" class="hd"/>
+<text x="560.0" y="32.0" text-anchor="middle" dominant-baseline="central" class="s">成績1</text>
+<text x="60.0" y="66.0" text-anchor="middle" dominant-baseline="central" class="s">2回目</text>
+<rect x="95.0" y="52.0" width="78.0" height="28.0" rx="2" class="bx"/>
+<text x="134.0" y="66.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">訓練</text>
+<rect x="175.0" y="52.0" width="78.0" height="28.0" rx="2" class="wn"/>
+<text x="214.0" y="66.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">検証</text>
+<rect x="255.0" y="52.0" width="78.0" height="28.0" rx="2" class="bx"/>
+<text x="294.0" y="66.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">訓練</text>
+<rect x="335.0" y="52.0" width="78.0" height="28.0" rx="2" class="bx"/>
+<text x="374.0" y="66.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">訓練</text>
+<rect x="415.0" y="52.0" width="78.0" height="28.0" rx="2" class="bx"/>
+<text x="454.0" y="66.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">訓練</text>
+<line x1="497.0" y1="66.0" x2="525.0" y2="66.0" class="ln"/>
+<polygon points="525.0,66.0 516.8,69.8 516.8,62.2" class="hd"/>
+<text x="560.0" y="66.0" text-anchor="middle" dominant-baseline="central" class="s">成績2</text>
+<text x="60.0" y="100.0" text-anchor="middle" dominant-baseline="central" class="s">3回目</text>
+<rect x="95.0" y="86.0" width="78.0" height="28.0" rx="2" class="bx"/>
+<text x="134.0" y="100.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">訓練</text>
+<rect x="175.0" y="86.0" width="78.0" height="28.0" rx="2" class="bx"/>
+<text x="214.0" y="100.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">訓練</text>
+<rect x="255.0" y="86.0" width="78.0" height="28.0" rx="2" class="wn"/>
+<text x="294.0" y="100.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">検証</text>
+<rect x="335.0" y="86.0" width="78.0" height="28.0" rx="2" class="bx"/>
+<text x="374.0" y="100.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">訓練</text>
+<rect x="415.0" y="86.0" width="78.0" height="28.0" rx="2" class="bx"/>
+<text x="454.0" y="100.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">訓練</text>
+<line x1="497.0" y1="100.0" x2="525.0" y2="100.0" class="ln"/>
+<polygon points="525.0,100.0 516.8,103.8 516.8,96.2" class="hd"/>
+<text x="560.0" y="100.0" text-anchor="middle" dominant-baseline="central" class="s">成績3</text>
+<text x="60.0" y="134.0" text-anchor="middle" dominant-baseline="central" class="s">4回目</text>
+<rect x="95.0" y="120.0" width="78.0" height="28.0" rx="2" class="bx"/>
+<text x="134.0" y="134.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">訓練</text>
+<rect x="175.0" y="120.0" width="78.0" height="28.0" rx="2" class="bx"/>
+<text x="214.0" y="134.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">訓練</text>
+<rect x="255.0" y="120.0" width="78.0" height="28.0" rx="2" class="bx"/>
+<text x="294.0" y="134.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">訓練</text>
+<rect x="335.0" y="120.0" width="78.0" height="28.0" rx="2" class="wn"/>
+<text x="374.0" y="134.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">検証</text>
+<rect x="415.0" y="120.0" width="78.0" height="28.0" rx="2" class="bx"/>
+<text x="454.0" y="134.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">訓練</text>
+<line x1="497.0" y1="134.0" x2="525.0" y2="134.0" class="ln"/>
+<polygon points="525.0,134.0 516.8,137.8 516.8,130.2" class="hd"/>
+<text x="560.0" y="134.0" text-anchor="middle" dominant-baseline="central" class="s">成績4</text>
+<text x="60.0" y="168.0" text-anchor="middle" dominant-baseline="central" class="s">5回目</text>
+<rect x="95.0" y="154.0" width="78.0" height="28.0" rx="2" class="bx"/>
+<text x="134.0" y="168.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">訓練</text>
+<rect x="175.0" y="154.0" width="78.0" height="28.0" rx="2" class="bx"/>
+<text x="214.0" y="168.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">訓練</text>
+<rect x="255.0" y="154.0" width="78.0" height="28.0" rx="2" class="bx"/>
+<text x="294.0" y="168.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">訓練</text>
+<rect x="335.0" y="154.0" width="78.0" height="28.0" rx="2" class="bx"/>
+<text x="374.0" y="168.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">訓練</text>
+<rect x="415.0" y="154.0" width="78.0" height="28.0" rx="2" class="wn"/>
+<text x="454.0" y="168.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">検証</text>
+<line x1="497.0" y1="168.0" x2="525.0" y2="168.0" class="ln"/>
+<polygon points="525.0,168.0 516.8,171.8 516.8,164.2" class="hd"/>
+<text x="560.0" y="168.0" text-anchor="middle" dominant-baseline="central" class="s">成績5</text>
+<text x="320.0" y="208.0" text-anchor="middle" dominant-baseline="central" class="s">5つの成績を平均する。どのデータも、一度だけ検証役になる</text>
+</svg>

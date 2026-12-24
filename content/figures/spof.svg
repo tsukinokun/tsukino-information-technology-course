@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 230" style="max-width:640px">
+<text x="20.0" y="14.0" text-anchor="start" dominant-baseline="central" class="b" style="font-size:13px">元の構成</text>
+<text x="20.0" y="112.0" text-anchor="start" dominant-baseline="central" class="b" style="font-size:13px">Webを2台にした構成</text>
+<rect x="40.0" y="32.0" width="90.0" height="44.0" rx="6" class="pl"/>
+<text x="85.0" y="54.0" text-anchor="middle" dominant-baseline="central">利用者</text>
+<rect x="230.0" y="32.0" width="110.0" height="44.0" rx="6" class="ng"/>
+<text x="285.0" y="54.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">Web 99%</text>
+<rect x="430.0" y="32.0" width="120.0" height="44.0" rx="6" class="bx"/>
+<text x="490.0" y="54.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">DB 99.9%</text>
+<line x1="133.0" y1="54.0" x2="226.0" y2="54.0" class="ln"/>
+<polygon points="226.0,54.0 217.8,57.8 217.8,50.2" class="hd"/>
+<line x1="343.0" y1="54.0" x2="426.0" y2="54.0" class="ln"/>
+<polygon points="426.0,54.0 417.8,57.8 417.8,50.2" class="hd"/>
+<text x="595.0" y="54.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:13px">約98.9%</text>
+<rect x="40.0" y="148.0" width="90.0" height="44.0" rx="6" class="pl"/>
+<text x="85.0" y="170.0" text-anchor="middle" dominant-baseline="central">利用者</text>
+<rect x="230.0" y="125.0" width="110.0" height="40.0" rx="6" class="ac"/>
+<text x="285.0" y="145.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">Web 99%</text>
+<rect x="230.0" y="175.0" width="110.0" height="40.0" rx="6" class="ac"/>
+<text x="285.0" y="195.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">Web 99%</text>
+<rect x="430.0" y="148.0" width="120.0" height="44.0" rx="6" class="wn"/>
+<text x="490.0" y="170.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">DB 99.9%</text>
+<line x1="133.0" y1="163.0" x2="226.0" y2="146.0" class="ln"/>
+<polygon points="226.0,146.0 218.7,151.2 217.3,143.7" class="hd"/>
+<line x1="133.0" y1="177.0" x2="226.0" y2="194.0" class="ln"/>
+<polygon points="226.0,194.0 217.3,196.3 218.7,188.8" class="hd"/>
+<line x1="343.0" y1="146.0" x2="426.0" y2="163.0" class="ln"/>
+<polygon points="426.0,163.0 417.2,165.1 418.8,157.6" class="hd"/>
+<line x1="343.0" y1="194.0" x2="426.0" y2="177.0" class="ln"/>
+<polygon points="426.0,177.0 418.8,182.4 417.2,174.9" class="hd"/>
+<text x="595.0" y="170.0" text-anchor="middle" dominant-baseline="central" class="g" style="font-size:13px">約99.89%</text>
+<text x="490.0" y="212.0" text-anchor="middle" dominant-baseline="central" class="s">次に弱いのはここ</text>
+</svg>

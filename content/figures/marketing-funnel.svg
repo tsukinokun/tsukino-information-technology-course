@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 245" style="max-width:640px">
+<polygon points="10.0,15.0 450.0,15.0 405.0,65.0 55.0,65.0" class="bx"/>
+<text x="230.0" y="40.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:13px">表示 100,000回</text>
+<polygon points="80.0,87.0 380.0,87.0 335.0,137.0 125.0,137.0" class="ac"/>
+<text x="230.0" y="112.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:13px">クリック 2,000回</text>
+<polygon points="150.0,159.0 310.0,159.0 265.0,209.0 195.0,209.0" class="wn"/>
+<text x="230.0" y="184.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:13px">購入 50件</text>
+<text x="480.0" y="76.0" text-anchor="middle" dominant-baseline="central" class="g" style="font-size:12px">CTR ＝ 2,000 ÷ 100,000 ＝ 2%</text>
+<text x="455.0" y="148.0" text-anchor="middle" dominant-baseline="central" class="g" style="font-size:12px">CVR ＝ 50 ÷ 2,000 ＝ 2.5%</text>
+<text x="320.0" y="230.0" text-anchor="middle" dominant-baseline="central" class="s">どの段で人が減っているかがわかると、直す場所が決まる（数値は例）</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" style="max-width:640px">
+<rect x="230.0" y="80.0" width="180.0" height="100.0" rx="6" class="ac"/>
+<text x="320.0" y="97.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:13px">売上（ファクト表）</text>
+<text x="320.0" y="125.4" text-anchor="middle" dominant-baseline="central" class="s">日付ID・商品ID・店ID</text>
+<text x="320.0" y="141.0" text-anchor="middle" dominant-baseline="central" class="s">顧客ID</text>
+<text x="320.0" y="156.6" text-anchor="middle" dominant-baseline="central" class="s">数量・金額</text>
+<rect x="20.0" y="12.0" width="160.0" height="52.0" rx="6" class="wn"/>
+<text x="100.0" y="30.0" text-anchor="middle" dominant-baseline="central" class="b">日付</text>
+<text x="100.0" y="49.0" text-anchor="middle" dominant-baseline="central" class="s">年・月・曜日</text>
+<line x1="180.0" y1="38.0" x2="230.0" y2="105.0" class="ln"/>
+<rect x="460.0" y="12.0" width="160.0" height="52.0" rx="6" class="wn"/>
+<text x="540.0" y="30.0" text-anchor="middle" dominant-baseline="central" class="b">商品</text>
+<text x="540.0" y="49.0" text-anchor="middle" dominant-baseline="central" class="s">商品名・分類</text>
+<line x1="460.0" y1="38.0" x2="410.0" y2="105.0" class="ln"/>
+<rect x="20.0" y="196.0" width="160.0" height="52.0" rx="6" class="wn"/>
+<text x="100.0" y="214.0" text-anchor="middle" dominant-baseline="central" class="b">店舗</text>
+<text x="100.0" y="233.0" text-anchor="middle" dominant-baseline="central" class="s">店名・地域</text>
+<line x1="180.0" y1="222.0" x2="230.0" y2="155.0" class="ln"/>
+<rect x="460.0" y="196.0" width="160.0" height="52.0" rx="6" class="wn"/>
+<text x="540.0" y="214.0" text-anchor="middle" dominant-baseline="central" class="b">顧客</text>
+<text x="540.0" y="233.0" text-anchor="middle" dominant-baseline="central" class="s">年代・会員種別</text>
+<line x1="460.0" y1="222.0" x2="410.0" y2="155.0" class="ln"/>
+<text x="100.0" y="122.2" text-anchor="middle" dominant-baseline="central" class="s">まわりが切り口</text>
+<text x="100.0" y="137.8" text-anchor="middle" dominant-baseline="central" class="s">（ディメンション表）</text>
+</svg>

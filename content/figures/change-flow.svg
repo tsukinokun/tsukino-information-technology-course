@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 190" style="max-width:640px">
+<rect x="12.0" y="60.0" width="104.0" height="48.0" rx="6" class="bx"/>
+<text x="64.0" y="76.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">変更要求</text>
+<text x="64.0" y="95.0" text-anchor="middle" dominant-baseline="central" class="s">RFC</text>
+<line x1="118.0" y1="84.0" x2="137.0" y2="84.0" class="ln"/>
+<polygon points="137.0,84.0 128.8,87.8 128.8,80.2" class="hd"/>
+<rect x="140.0" y="60.0" width="104.0" height="48.0" rx="6" class="bx"/>
+<text x="192.0" y="84.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">影響の評価</text>
+<line x1="246.0" y1="84.0" x2="265.0" y2="84.0" class="ln"/>
+<polygon points="265.0,84.0 256.8,87.8 256.8,80.2" class="hd"/>
+<rect x="268.0" y="60.0" width="104.0" height="48.0" rx="6" class="wn"/>
+<text x="320.0" y="84.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">承認</text>
+<line x1="374.0" y1="84.0" x2="393.0" y2="84.0" class="ln"/>
+<polygon points="393.0,84.0 384.8,87.8 384.8,80.2" class="hd"/>
+<rect x="396.0" y="60.0" width="104.0" height="48.0" rx="6" class="bx"/>
+<text x="448.0" y="84.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">実装・テスト</text>
+<line x1="502.0" y1="84.0" x2="521.0" y2="84.0" class="ln"/>
+<polygon points="521.0,84.0 512.8,87.8 512.8,80.2" class="hd"/>
+<rect x="524.0" y="60.0" width="104.0" height="48.0" rx="6" class="bx"/>
+<text x="576.0" y="84.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">見直し</text>
+<polyline points="576.0,112.0 576.0,150.0 448.0,150.0 448.0,111.0" class="ln rd"/>
+<polygon points="448.0,111.0 451.8,119.2 444.2,119.2" class="hd rd"/>
+<text x="512.0" y="165.0" text-anchor="middle" dominant-baseline="central" class="s">うまくいかなければ切り戻す</text>
+<polyline points="64.0,57.0 64.0,25.0 448.0,25.0 448.0,57.0" class="ln gr"/>
+<polygon points="448.0,57.0 444.2,48.8 451.8,48.8" class="hd gr"/>
+<text x="256.0" y="14.0" text-anchor="middle" dominant-baseline="central" class="s">標準変更（承認済みの手順）はここを通る</text>
+</svg>

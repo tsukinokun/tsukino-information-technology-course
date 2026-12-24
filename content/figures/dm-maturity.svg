@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" style="max-width:640px">
+<rect x="15.0" y="145.0" width="118.0" height="50.0" rx="2" class="bx"/>
+<text x="74.0" y="159.0" text-anchor="middle" dominant-baseline="central" class="b">1</text>
+<text x="74.0" y="177.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:13px">場当たり</text>
+<text x="74.0" y="209.0" text-anchor="middle" dominant-baseline="central" class="s">個人の頑張り</text>
+<rect x="138.0" y="117.0" width="118.0" height="78.0" rx="2" class="bx"/>
+<text x="197.0" y="131.0" text-anchor="middle" dominant-baseline="central" class="b">2</text>
+<text x="197.0" y="149.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:13px">反復できる</text>
+<text x="197.0" y="209.0" text-anchor="middle" dominant-baseline="central" class="s">部署で同じやり方</text>
+<rect x="261.0" y="89.0" width="118.0" height="106.0" rx="2" class="bx"/>
+<text x="320.0" y="103.0" text-anchor="middle" dominant-baseline="central" class="b">3</text>
+<text x="320.0" y="121.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:13px">定義されている</text>
+<text x="320.0" y="209.0" text-anchor="middle" dominant-baseline="central" class="s">全社の標準</text>
+<rect x="384.0" y="61.0" width="118.0" height="134.0" rx="2" class="bx"/>
+<text x="443.0" y="75.0" text-anchor="middle" dominant-baseline="central" class="b">4</text>
+<text x="443.0" y="93.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:13px">管理されている</text>
+<text x="443.0" y="209.0" text-anchor="middle" dominant-baseline="central" class="s">数字で測る</text>
+<rect x="507.0" y="33.0" width="118.0" height="162.0" rx="2" class="ac"/>
+<text x="566.0" y="47.0" text-anchor="middle" dominant-baseline="central" class="b">5</text>
+<text x="566.0" y="65.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:13px">最適化</text>
+<text x="566.0" y="209.0" text-anchor="middle" dominant-baseline="central" class="s">改善し続ける</text>
+</svg>

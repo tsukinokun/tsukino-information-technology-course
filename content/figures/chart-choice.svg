@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 175" style="max-width:640px">
+<rect x="8.0" y="8.0" width="120.0" height="158.0" rx="6" class="nf"/>
+<text x="68.0" y="26.0" text-anchor="middle" dominant-baseline="central" class="b">比較</text>
+<text x="68.0" y="152.0" text-anchor="middle" dominant-baseline="central" class="s">棒</text>
+<line x1="22.0" y1="132.0" x2="116.0" y2="132.0" class="ln mu"/>
+<rect x="28.0" y="62.0" width="20.0" height="70.0" rx="2" class="ac"/>
+<rect x="57.0" y="87.0" width="20.0" height="45.0" rx="2" class="bx"/>
+<rect x="86.0" y="74.0" width="20.0" height="58.0" rx="2" class="bx"/>
+<rect x="134.0" y="8.0" width="120.0" height="158.0" rx="6" class="nf"/>
+<text x="194.0" y="26.0" text-anchor="middle" dominant-baseline="central" class="b">推移</text>
+<text x="194.0" y="152.0" text-anchor="middle" dominant-baseline="central" class="s">折れ線</text>
+<line x1="148.0" y1="132.0" x2="242.0" y2="132.0" class="ln mu"/>
+<polyline points="150.0,118.0 174.0,95.0 198.0,102.0 238.0,55.0" class="ln gr"/>
+<rect x="260.0" y="8.0" width="120.0" height="158.0" rx="6" class="nf"/>
+<text x="320.0" y="26.0" text-anchor="middle" dominant-baseline="central" class="b">構成</text>
+<text x="320.0" y="152.0" text-anchor="middle" dominant-baseline="central" class="s">帯</text>
+<rect x="272.0" y="50.0" width="50.0" height="20.0" rx="0" class="ac"/>
+<rect x="322.0" y="50.0" width="30.0" height="20.0" rx="0" class="wn"/>
+<rect x="352.0" y="50.0" width="16.0" height="20.0" rx="0" class="bx"/>
+<rect x="272.0" y="78.0" width="35.0" height="20.0" rx="0" class="ac"/>
+<rect x="307.0" y="78.0" width="40.0" height="20.0" rx="0" class="wn"/>
+<rect x="347.0" y="78.0" width="21.0" height="20.0" rx="0" class="bx"/>
+<rect x="272.0" y="106.0" width="25.0" height="20.0" rx="0" class="ac"/>
+<rect x="297.0" y="106.0" width="35.0" height="20.0" rx="0" class="wn"/>
+<rect x="332.0" y="106.0" width="36.0" height="20.0" rx="0" class="bx"/>
+<rect x="386.0" y="8.0" width="120.0" height="158.0" rx="6" class="nf"/>
+<text x="446.0" y="26.0" text-anchor="middle" dominant-baseline="central" class="b">分布</text>
+<text x="446.0" y="152.0" text-anchor="middle" dominant-baseline="central" class="s">ヒストグラム</text>
+<line x1="400.0" y1="132.0" x2="494.0" y2="132.0" class="ln mu"/>
+<rect x="401.0" y="118.0" width="18.0" height="14.0" rx="0" class="ac"/>
+<rect x="419.0" y="94.0" width="18.0" height="38.0" rx="0" class="ac"/>
+<rect x="437.0" y="58.0" width="18.0" height="74.0" rx="0" class="ac"/>
+<rect x="455.0" y="80.0" width="18.0" height="52.0" rx="0" class="ac"/>
+<rect x="473.0" y="112.0" width="18.0" height="20.0" rx="0" class="ac"/>
+<rect x="512.0" y="8.0" width="120.0" height="158.0" rx="6" class="nf"/>
+<text x="572.0" y="26.0" text-anchor="middle" dominant-baseline="central" class="b">関係</text>
+<text x="572.0" y="152.0" text-anchor="middle" dominant-baseline="central" class="s">散布図</text>
+<line x1="526.0" y1="132.0" x2="620.0" y2="132.0" class="ln mu"/>
+<circle cx="530.0" cy="112.0" r="4" class="ac"/>
+<circle cx="542.0" cy="118.0" r="4" class="ac"/>
+<circle cx="550.0" cy="96.0" r="4" class="ac"/>
+<circle cx="564.0" cy="100.0" r="4" class="ac"/>
+<circle cx="572.0" cy="80.0" r="4" class="ac"/>
+<circle cx="586.0" cy="84.0" r="4" class="ac"/>
+<circle cx="594.0" cy="62.0" r="4" class="ac"/>
+<circle cx="610.0" cy="58.0" r="4" class="ac"/>
+</svg>

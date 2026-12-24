@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 180" style="max-width:640px">
+<rect x="20.0" y="20.0" width="142.0" height="56.0" rx="6" class="bx"/>
+<text x="91.0" y="40.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:13px">完全定額</text>
+<text x="91.0" y="59.0" text-anchor="middle" dominant-baseline="central" class="s">決めた金額</text>
+<rect x="172.0" y="20.0" width="142.0" height="56.0" rx="6" class="bx"/>
+<text x="243.0" y="40.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:13px">定額インセンティブ</text>
+<text x="243.0" y="59.0" text-anchor="middle" dominant-baseline="central" class="s">定額＋上乗せ</text>
+<rect x="324.0" y="20.0" width="142.0" height="56.0" rx="6" class="bx"/>
+<text x="395.0" y="39.5" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:13px">タイムアンド</text>
+<text x="395.0" y="56.5" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:13px">マテリアル</text>
+<rect x="476.0" y="20.0" width="142.0" height="56.0" rx="6" class="bx"/>
+<text x="547.0" y="40.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:13px">実費償還</text>
+<text x="547.0" y="59.0" text-anchor="middle" dominant-baseline="central" class="s">実費＋報酬</text>
+<polygon points="20.0,135.0 618.0,95.0 618.0,135.0" class="wn"/>
+<text x="500.0" y="122.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:13px">発注者のリスク</text>
+<polygon points="20.0,135.0 20.0,172.0 618.0,135.0" class="ac"/>
+<text x="105.0" y="149.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:13px">受注者のリスク</text>
+</svg>

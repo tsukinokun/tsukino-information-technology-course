@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" style="max-width:640px">
+<line x1="40.0" y1="175.0" x2="620.0" y2="175.0" class="ln"/>
+<polygon points="620.0,175.0 611.8,178.8 611.8,171.2" class="hd"/>
+<line x1="40.0" y1="175.0" x2="40.0" y2="25.0" class="ln"/>
+<polygon points="40.0,25.0 43.8,33.2 36.2,33.2" class="hd"/>
+<text x="620.0" y="193.0" text-anchor="end" dominant-baseline="central" class="s">時間</text>
+<text x="46.0" y="27.0" text-anchor="start" dominant-baseline="central" class="s">チームの成果</text>
+<path d="M50,110 C120,110 130,155 190,155 S290,100 340,85 S430,45 470,42 S560,45 600,60" class="ln gr"/>
+<text x="85.0" y="92.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:13px">形成期</text>
+<text x="190.0" y="135.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:13px">混乱期</text>
+<text x="315.0" y="72.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:13px">統一期</text>
+<text x="445.0" y="28.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:13px">機能期</text>
+<text x="580.0" y="38.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:13px">解散期</text>
+<text x="320.0" y="206.0" text-anchor="middle" dominant-baseline="central" class="s">混乱期に成果がいったん下がるのは、ふつうのこと</text>
+</svg>

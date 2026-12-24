@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 215" style="max-width:640px">
+<text x="55.0" y="42.2" text-anchor="middle" dominant-baseline="central" class="s">デューティ比</text>
+<text x="55.0" y="57.8" text-anchor="middle" dominant-baseline="central" class="s">30%</text>
+<polyline points="120.0,75.0 120.0,75.0 120.0,25.0 150.0,25.0 150.0,75.0 220.0,75.0 220.0,75.0 220.0,25.0 250.0,25.0 250.0,75.0 320.0,75.0 320.0,75.0 320.0,25.0 350.0,25.0 350.0,75.0 420.0,75.0 420.0,75.0 420.0,25.0 450.0,25.0 450.0,75.0 520.0,75.0" class="ln gr"/>
+<line x1="120.0" y1="60.0" x2="520.0" y2="60.0" class="ln am d"/>
+<text x="530.0" y="60.0" text-anchor="start" dominant-baseline="central" class="b" style="font-size:13px">平均 3.6V</text>
+<text x="55.0" y="132.2" text-anchor="middle" dominant-baseline="central" class="s">デューティ比</text>
+<text x="55.0" y="147.8" text-anchor="middle" dominant-baseline="central" class="s">70%</text>
+<polyline points="120.0,165.0 120.0,165.0 120.0,115.0 190.0,115.0 190.0,165.0 220.0,165.0 220.0,165.0 220.0,115.0 290.0,115.0 290.0,165.0 320.0,165.0 320.0,165.0 320.0,115.0 390.0,115.0 390.0,165.0 420.0,165.0 420.0,165.0 420.0,115.0 490.0,115.0 490.0,165.0 520.0,165.0" class="ln gr"/>
+<line x1="120.0" y1="130.0" x2="520.0" y2="130.0" class="ln am d"/>
+<text x="530.0" y="130.0" text-anchor="start" dominant-baseline="central" class="b" style="font-size:13px">平均 8.4V</text>
+<line x1="120.0" y1="182.0" x2="220.0" y2="182.0" class="ln"/>
+<polygon points="220.0,182.0 211.8,185.8 211.8,178.2" class="hd"/>
+<polygon points="120.0,182.0 128.2,178.2 128.2,185.8" class="hd"/>
+<text x="170.0" y="196.0" text-anchor="middle" dominant-baseline="central" class="s">1周期</text>
+<text x="400.0" y="196.0" text-anchor="middle" dominant-baseline="central" class="s">電源12V。オンの時間が長いほど、平均が高くなる</text>
+</svg>

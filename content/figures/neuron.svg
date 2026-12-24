@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 210" style="max-width:640px">
+<circle cx="60.0" cy="50.0" r="24" class="bx"/>
+<text x="60.0" y="50.0" text-anchor="middle" dominant-baseline="central" class="b">2</text>
+<line x1="87.0" y1="50.0" x2="224.0" y2="85.0" class="ln"/>
+<polygon points="224.0,85.0 215.2,86.7 217.0,79.3" class="hd"/>
+<text x="145.5" y="55.5" text-anchor="middle" dominant-baseline="central" class="s">× 0.5</text>
+<circle cx="60.0" cy="145.0" r="24" class="bx"/>
+<text x="60.0" y="145.0" text-anchor="middle" dominant-baseline="central" class="b">3</text>
+<line x1="87.0" y1="145.0" x2="224.0" y2="110.0" class="ln"/>
+<polygon points="224.0,110.0 217.0,115.7 215.2,108.3" class="hd"/>
+<text x="141.5" y="143.5" text-anchor="middle" dominant-baseline="central" class="s">× (－1)</text>
+<rect x="228.0" y="65.0" width="130.0" height="64.0" rx="6" class="ac"/>
+<text x="293.0" y="89.2" text-anchor="middle" dominant-baseline="central" style="font-size:12px">2×0.5 ＋ 3×(－1)</text>
+<text x="293.0" y="104.8" text-anchor="middle" dominant-baseline="central" style="font-size:12px">＋ 4 ＝ 2</text>
+<line x1="361.0" y1="97.0" x2="401.0" y2="97.0" class="ln"/>
+<polygon points="401.0,97.0 392.8,100.8 392.8,93.2" class="hd"/>
+<rect x="405.0" y="65.0" width="110.0" height="64.0" rx="6" class="wn"/>
+<text x="460.0" y="89.0" text-anchor="middle" dominant-baseline="central" class="b">ReLU</text>
+<text x="460.0" y="108.0" text-anchor="middle" dominant-baseline="central" class="s">負なら0にする</text>
+<line x1="518.0" y1="97.0" x2="556.0" y2="97.0" class="ln"/>
+<polygon points="556.0,97.0 547.8,100.8 547.8,93.2" class="hd"/>
+<circle cx="586.0" cy="97.0" r="24" class="bx"/>
+<text x="586.0" y="97.0" text-anchor="middle" dominant-baseline="central" class="b">2</text>
+<line x1="293.0" y1="168.0" x2="293.0" y2="133.0" class="ln"/>
+<polygon points="293.0,133.0 296.8,141.2 289.2,141.2" class="hd"/>
+<text x="293.0" y="181.0" text-anchor="middle" dominant-baseline="central" class="s">バイアス ＋4</text>
+<text x="60.0" y="190.0" text-anchor="middle" dominant-baseline="central" class="s">入力</text>
+<text x="586.0" y="135.0" text-anchor="middle" dominant-baseline="central" class="s">出力</text>
+</svg>

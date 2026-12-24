@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" style="max-width:640px">
+<text x="440.0" y="30.0" text-anchor="start" dominant-baseline="central" class="s">出発点（1段）</text>
+<text x="440.0" y="105.0" text-anchor="start" dominant-baseline="central" class="s">1回目のくり返し（2段）</text>
+<text x="440.0" y="180.0" text-anchor="start" dominant-baseline="central" class="s">2回目のくり返し（3段）</text>
+<rect x="170.0" y="12.0" width="110.0" height="36.0" rx="6" class="ac"/>
+<text x="225.0" y="30.0" text-anchor="middle" dominant-baseline="central" class="b">社長</text>
+<rect x="70.0" y="87.0" width="110.0" height="36.0" rx="6" class="wn"/>
+<text x="125.0" y="105.0" text-anchor="middle" dominant-baseline="central">部長</text>
+<rect x="270.0" y="87.0" width="110.0" height="36.0" rx="6" class="wn"/>
+<text x="325.0" y="105.0" text-anchor="middle" dominant-baseline="central">別の部長</text>
+<rect x="70.0" y="162.0" width="110.0" height="36.0" rx="6" class="bx"/>
+<text x="125.0" y="180.0" text-anchor="middle" dominant-baseline="central">課長</text>
+<line x1="205.0" y1="51.0" x2="135.0" y2="84.0" class="ln"/>
+<polygon points="135.0,84.0 140.8,77.1 144.0,84.0" class="hd"/>
+<line x1="245.0" y1="51.0" x2="315.0" y2="84.0" class="ln"/>
+<polygon points="315.0,84.0 306.0,84.0 309.2,77.1" class="hd"/>
+<line x1="125.0" y1="126.0" x2="125.0" y2="159.0" class="ln"/>
+<polygon points="125.0,159.0 121.2,150.8 128.8,150.8" class="hd"/>
+<text x="320.0" y="212.0" text-anchor="middle" dominant-baseline="central" class="s">新しい行がなくなったら終わり</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" style="max-width:640px">
+<polygon points="220.0,15.0 220.0,15.0 285.0,71.0 155.0,71.0" class="ng"/>
+<text x="220.0" y="51.0" text-anchor="middle" dominant-baseline="central" class="b">画面</text>
+<polygon points="155.0,75.0 285.0,75.0 350.0,131.0 90.0,131.0" class="wn"/>
+<text x="220.0" y="104.0" text-anchor="middle" dominant-baseline="central" class="b">結合</text>
+<polygon points="90.0,135.0 350.0,135.0 415.0,191.0 25.0,191.0" class="ac"/>
+<text x="220.0" y="164.0" text-anchor="middle" dominant-baseline="central" class="b">単体</text>
+<text x="440.0" y="45.0" text-anchor="start" dominant-baseline="central" style="font-size:13px">少なく：遅い・壊れやすい</text>
+<text x="440.0" y="105.0" text-anchor="start" dominant-baseline="central" style="font-size:13px">ほどほどに：部品のつながり</text>
+<text x="440.0" y="165.0" text-anchor="start" dominant-baseline="central" style="font-size:13px">たくさん：速い・原因がわかる</text>
+<text x="320.0" y="208.0" text-anchor="middle" dominant-baseline="central" class="s">土台の単体テストが多いほど、安心して速く直せる</text>
+</svg>

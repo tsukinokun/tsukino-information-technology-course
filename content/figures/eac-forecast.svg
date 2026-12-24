@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 270" style="max-width:640px">
+<line x1="50.0" y1="230.0" x2="625.0" y2="230.0" class="ln"/>
+<polygon points="625.0,230.0 616.8,233.8 616.8,226.2" class="hd"/>
+<line x1="50.0" y1="230.0" x2="50.0" y2="10.0" class="ln"/>
+<polygon points="50.0,10.0 53.8,18.2 46.2,18.2" class="hd"/>
+<text x="625.0" y="248.0" text-anchor="end" dominant-baseline="central" class="s">終わった作業の割合</text>
+<text x="56.0" y="12.0" text-anchor="start" dominant-baseline="central" class="s">使った費用（万円）</text>
+<line x1="50.0" y1="230.0" x2="460.0" y2="80.0" class="ln"/>
+<line x1="50.0" y1="230.0" x2="214.0" y2="155.0" class="ln am"/>
+<line x1="214.0" y1="155.0" x2="460.0" y2="42.5" class="ln am d"/>
+<line x1="214.0" y1="155.0" x2="460.0" y2="65.0" class="ln gr d"/>
+<line x1="214.0" y1="230.0" x2="214.0" y2="155.0" class="ln mu d"/>
+<line x1="460.0" y1="230.0" x2="460.0" y2="42.5" class="ln mu d"/>
+<text x="214.0" y="243.0" text-anchor="middle" dominant-baseline="central" class="s">今 40%</text>
+<text x="460.0" y="243.0" text-anchor="middle" dominant-baseline="central" class="s">100%</text>
+<circle cx="214.0" cy="155.0" r="5" class="wn"/>
+<text x="204.0" y="143.0" text-anchor="end" dominant-baseline="central" class="s">AC 500</text>
+<text x="468.0" y="42.5" text-anchor="start" dominant-baseline="central" class="b" style="font-size:12px">1,250 今の効率が続く</text>
+<text x="468.0" y="67.0" text-anchor="start" dominant-baseline="central" class="g" style="font-size:12px">1,100 残りは計画どおり</text>
+<text x="468.0" y="86.0" text-anchor="start" dominant-baseline="central" class="s">1,000 計画（BAC）</text>
+</svg>

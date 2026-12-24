@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200" style="max-width:640px">
+<rect x="10.0" y="10.0" width="300.0" height="180.0" rx="10" class="nf"/>
+<text x="160.0" y="28.0" text-anchor="middle" dominant-baseline="central" class="b">請負</text>
+<rect x="26.0" y="60.0" width="84.0" height="44.0" rx="6" class="bx"/>
+<text x="68.0" y="82.0" text-anchor="middle" dominant-baseline="central">発注者</text>
+<rect x="210.0" y="60.0" width="84.0" height="44.0" rx="6" class="bx"/>
+<text x="252.0" y="82.0" text-anchor="middle" dominant-baseline="central">受注者</text>
+<line x1="207.0" y1="82.0" x2="114.0" y2="82.0" class="ln gr"/>
+<polygon points="114.0,82.0 122.2,78.2 122.2,85.8" class="hd gr"/>
+<rect x="50.0" y="122.0" width="220.0" height="32.0" rx="6" class="ac"/>
+<text x="160.0" y="138.0" text-anchor="middle" dominant-baseline="central" class="b">仕事の完成</text>
+<text x="160.0" y="172.0" text-anchor="middle" dominant-baseline="central" class="s">完成したものに責任を負う</text>
+<text x="160.0" y="69.0" text-anchor="middle" dominant-baseline="central" class="s">約束</text>
+<rect x="330.0" y="10.0" width="300.0" height="180.0" rx="10" class="nf"/>
+<text x="480.0" y="28.0" text-anchor="middle" dominant-baseline="central" class="b">準委任</text>
+<rect x="346.0" y="60.0" width="84.0" height="44.0" rx="6" class="bx"/>
+<text x="388.0" y="82.0" text-anchor="middle" dominant-baseline="central">発注者</text>
+<rect x="530.0" y="60.0" width="84.0" height="44.0" rx="6" class="bx"/>
+<text x="572.0" y="82.0" text-anchor="middle" dominant-baseline="central">受注者</text>
+<line x1="527.0" y1="82.0" x2="434.0" y2="82.0" class="ln gr"/>
+<polygon points="434.0,82.0 442.2,78.2 442.2,85.8" class="hd gr"/>
+<rect x="370.0" y="122.0" width="220.0" height="32.0" rx="6" class="wn"/>
+<text x="480.0" y="138.0" text-anchor="middle" dominant-baseline="central" class="b">業務をきちんと行う</text>
+<text x="480.0" y="172.0" text-anchor="middle" dominant-baseline="central" class="s">行い方に責任を負う</text>
+<text x="480.0" y="69.0" text-anchor="middle" dominant-baseline="central" class="s">約束</text>
+</svg>

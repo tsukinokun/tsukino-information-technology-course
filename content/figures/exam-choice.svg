@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 230" style="max-width:640px">
+<rect x="15.0" y="92.0" width="130.0" height="46.0" rx="6" class="wn"/>
+<text x="80.0" y="106.5" text-anchor="middle" dominant-baseline="central" style="font-size:13px">何をしている</text>
+<text x="80.0" y="123.5" text-anchor="middle" dominant-baseline="central" style="font-size:13px">ときが楽しい？</text>
+<line x1="148.0" y1="100.0" x2="197.0" y2="43.0" class="ln"/>
+<polygon points="197.0,43.0 194.6,51.7 188.8,46.7" class="hd"/>
+<rect x="200.0" y="21.0" width="180.0" height="44.0" rx="6" class="pl"/>
+<text x="290.0" y="43.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">人や組織を動かす</text>
+<line x1="383.0" y1="43.0" x2="420.0" y2="43.0" class="ln"/>
+<polygon points="420.0,43.0 411.8,46.8 411.8,39.2" class="hd"/>
+<rect x="424.0" y="15.0" width="200.0" height="56.0" rx="6" class="ac"/>
+<text x="524.0" y="35.0" text-anchor="middle" dominant-baseline="central" class="b">マネジメント（MG）</text>
+<text x="524.0" y="54.0" text-anchor="middle" dominant-baseline="central" class="s">第7部へ</text>
+<line x1="148.0" y1="115.0" x2="197.0" y2="115.0" class="ln"/>
+<polygon points="197.0,115.0 188.8,118.8 188.8,111.2" class="hd"/>
+<rect x="200.0" y="93.0" width="180.0" height="44.0" rx="6" class="pl"/>
+<text x="290.0" y="115.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">数字から意味を見つける</text>
+<line x1="383.0" y1="115.0" x2="420.0" y2="115.0" class="ln"/>
+<polygon points="420.0,115.0 411.8,118.8 411.8,111.2" class="hd"/>
+<rect x="424.0" y="87.0" width="200.0" height="56.0" rx="6" class="ac"/>
+<text x="524.0" y="107.0" text-anchor="middle" dominant-baseline="central" class="b">データ・AI（DA）</text>
+<text x="524.0" y="126.0" text-anchor="middle" dominant-baseline="central" class="s">第8部へ</text>
+<line x1="148.0" y1="130.0" x2="197.0" y2="187.0" class="ln"/>
+<polygon points="197.0,187.0 188.8,183.3 194.6,178.3" class="hd"/>
+<rect x="200.0" y="165.0" width="180.0" height="44.0" rx="6" class="pl"/>
+<text x="290.0" y="187.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">作って、守る</text>
+<line x1="383.0" y1="187.0" x2="420.0" y2="187.0" class="ln"/>
+<polygon points="420.0,187.0 411.8,190.8 411.8,183.2" class="hd"/>
+<rect x="424.0" y="159.0" width="200.0" height="56.0" rx="6" class="ac"/>
+<text x="524.0" y="179.0" text-anchor="middle" dominant-baseline="central" class="b">システム（SY）</text>
+<text x="524.0" y="198.0" text-anchor="middle" dominant-baseline="central" class="s">第9部へ</text>
+</svg>

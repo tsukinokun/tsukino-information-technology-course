@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 215" style="max-width:640px">
+<rect x="10.0" y="10.0" width="200.0" height="160.0" rx="10" class="nf"/>
+<text x="110.0" y="28.0" text-anchor="middle" dominant-baseline="central" class="b">メトリクス</text>
+<text x="110.0" y="153.0" text-anchor="middle" dominant-baseline="central" class="s">何かがおかしい</text>
+<rect x="220.0" y="10.0" width="200.0" height="160.0" rx="10" class="nf"/>
+<text x="320.0" y="28.0" text-anchor="middle" dominant-baseline="central" class="b">トレース</text>
+<text x="320.0" y="153.0" text-anchor="middle" dominant-baseline="central" class="s">どこで遅いか</text>
+<rect x="430.0" y="10.0" width="200.0" height="160.0" rx="10" class="nf"/>
+<text x="530.0" y="28.0" text-anchor="middle" dominant-baseline="central" class="b">ログ</text>
+<text x="530.0" y="153.0" text-anchor="middle" dominant-baseline="central" class="s">何が起きたか</text>
+<polyline points="25.0,115.0 55.0,108.0 85.0,112.0 115.0,106.0 145.0,58.0 175.0,52.0" class="ln rd"/>
+<line x1="25.0" y1="128.0" x2="190.0" y2="128.0" class="ln mu"/>
+<rect x="235.0" y="42.0" width="170.0" height="18.0" rx="3" class="bx"/>
+<rect x="245.0" y="68.0" width="40.0" height="18.0" rx="3" class="ac"/>
+<rect x="288.0" y="94.0" width="112.0" height="18.0" rx="3" class="ng"/>
+<text x="344.0" y="103.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px">ここが遅い</text>
+<text x="445.0" y="61.0" text-anchor="start" dominant-baseline="central" class="s">10:02:11 INFO 受付</text>
+<text x="445.0" y="85.0" text-anchor="start" dominant-baseline="central" class="s">10:02:12 WARN 再試行</text>
+<text x="445.0" y="109.0" text-anchor="start" dominant-baseline="central" class="s">10:02:15 ERROR 時間切れ</text>
+<text x="320.0" y="200.0" text-anchor="middle" dominant-baseline="central" class="s">気づく → 場所をしぼる → 原因を読む</text>
+</svg>

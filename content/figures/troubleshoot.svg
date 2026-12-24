@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 215" style="max-width:640px">
+<rect x="10.0" y="75.0" width="80.0" height="44.0" rx="6" class="pl"/>
+<text x="50.0" y="97.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">自分のPC</text>
+<rect x="150.0" y="75.0" width="110.0" height="44.0" rx="6" class="bx"/>
+<text x="205.0" y="97.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">スイッチ</text>
+<rect x="310.0" y="75.0" width="110.0" height="44.0" rx="6" class="bx"/>
+<text x="365.0" y="97.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">ゲートウェイ</text>
+<rect x="470.0" y="75.0" width="110.0" height="44.0" rx="6" class="bx"/>
+<text x="525.0" y="97.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">外のサーバ</text>
+<line x1="90.0" y1="97.0" x2="150.0" y2="97.0" class="ln"/>
+<line x1="260.0" y1="97.0" x2="310.0" y2="97.0" class="ln"/>
+<line x1="420.0" y1="97.0" x2="470.0" y2="97.0" class="ln"/>
+<rect x="470.0" y="15.0" width="110.0" height="36.0" rx="6" class="wn"/>
+<text x="525.0" y="33.0" text-anchor="middle" dominant-baseline="central" class="b">DNS</text>
+<line x1="400.0" y1="75.0" x2="468.0" y2="35.0" class="ln"/>
+<line x1="50.0" y1="146.0" x2="365.0" y2="146.0" class="ln gr"/>
+<polygon points="365.0,146.0 356.8,149.8 356.8,142.2" class="hd gr"/>
+<text x="210.0" y="135.0" text-anchor="middle" dominant-baseline="central" class="s">② ゲートウェイへ ping</text>
+<line x1="50.0" y1="174.0" x2="525.0" y2="174.0" class="ln gr"/>
+<polygon points="525.0,174.0 516.8,177.8 516.8,170.2" class="hd gr"/>
+<text x="210.0" y="163.0" text-anchor="middle" dominant-baseline="central" class="s">③ 外のIPアドレスへ ping</text>
+<text x="120.0" y="50.0" text-anchor="middle" dominant-baseline="central" class="s">① ランプとIPアドレス</text>
+<text x="330.0" y="28.0" text-anchor="middle" dominant-baseline="central" class="s">④ 名前でつなぐ</text>
+<text x="320.0" y="200.0" text-anchor="middle" dominant-baseline="central" class="s">近いところから順に。最初に失敗した場所の手前までは、大丈夫</text>
+</svg>

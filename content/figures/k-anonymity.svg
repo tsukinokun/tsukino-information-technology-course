@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 235" style="max-width:640px">
+<text x="150.0" y="12.0" text-anchor="middle" dominant-baseline="central" class="b">加工前</text>
+<text x="490.0" y="12.0" text-anchor="middle" dominant-baseline="central" class="b">加工後</text>
+<rect x="20.0" y="28.0" width="60.0" height="30.0" rx="0" class="ac"/>
+<text x="50.0" y="43.0" text-anchor="middle" dominant-baseline="central" class="b">年齢</text>
+<rect x="80.0" y="28.0" width="90.0" height="30.0" rx="0" class="ac"/>
+<text x="125.0" y="43.0" text-anchor="middle" dominant-baseline="central" class="b">住所</text>
+<rect x="170.0" y="28.0" width="110.0" height="30.0" rx="0" class="ac"/>
+<text x="225.0" y="43.0" text-anchor="middle" dominant-baseline="central" class="b">病名</text>
+<rect x="20.0" y="58.0" width="60.0" height="30.0" rx="0" class="pl"/>
+<text x="50.0" y="73.0" text-anchor="middle" dominant-baseline="central">34</text>
+<rect x="80.0" y="58.0" width="90.0" height="30.0" rx="0" class="pl"/>
+<text x="125.0" y="73.0" text-anchor="middle" dominant-baseline="central">港区</text>
+<rect x="170.0" y="58.0" width="110.0" height="30.0" rx="0" class="pl"/>
+<text x="225.0" y="73.0" text-anchor="middle" dominant-baseline="central">かぜ</text>
+<rect x="20.0" y="88.0" width="60.0" height="30.0" rx="0" class="pl"/>
+<text x="50.0" y="103.0" text-anchor="middle" dominant-baseline="central">37</text>
+<rect x="80.0" y="88.0" width="90.0" height="30.0" rx="0" class="pl"/>
+<text x="125.0" y="103.0" text-anchor="middle" dominant-baseline="central">渋谷区</text>
+<rect x="170.0" y="88.0" width="110.0" height="30.0" rx="0" class="pl"/>
+<text x="225.0" y="103.0" text-anchor="middle" dominant-baseline="central">骨折</text>
+<rect x="20.0" y="118.0" width="60.0" height="30.0" rx="0" class="pl"/>
+<text x="50.0" y="133.0" text-anchor="middle" dominant-baseline="central">31</text>
+<rect x="80.0" y="118.0" width="90.0" height="30.0" rx="0" class="pl"/>
+<text x="125.0" y="133.0" text-anchor="middle" dominant-baseline="central">港区</text>
+<rect x="170.0" y="118.0" width="110.0" height="30.0" rx="0" class="pl"/>
+<text x="225.0" y="133.0" text-anchor="middle" dominant-baseline="central">ぜんそく</text>
+<rect x="20.0" y="148.0" width="60.0" height="30.0" rx="0" class="pl"/>
+<text x="50.0" y="163.0" text-anchor="middle" dominant-baseline="central">52</text>
+<rect x="80.0" y="148.0" width="90.0" height="30.0" rx="0" class="pl"/>
+<text x="125.0" y="163.0" text-anchor="middle" dominant-baseline="central">堺市</text>
+<rect x="170.0" y="148.0" width="110.0" height="30.0" rx="0" class="pl"/>
+<text x="225.0" y="163.0" text-anchor="middle" dominant-baseline="central">かぜ</text>
+<line x1="288.0" y1="100.0" x2="348.0" y2="100.0" class="ln"/>
+<polygon points="348.0,100.0 339.8,103.8 339.8,96.2" class="hd"/>
+<text x="318.0" y="89.0" text-anchor="middle" dominant-baseline="central" class="s">一般化</text>
+<rect x="360.0" y="28.0" width="60.0" height="30.0" rx="0" class="ac"/>
+<text x="390.0" y="43.0" text-anchor="middle" dominant-baseline="central" class="b">年齢</text>
+<rect x="420.0" y="28.0" width="90.0" height="30.0" rx="0" class="ac"/>
+<text x="465.0" y="43.0" text-anchor="middle" dominant-baseline="central" class="b">住所</text>
+<rect x="510.0" y="28.0" width="110.0" height="30.0" rx="0" class="ac"/>
+<text x="565.0" y="43.0" text-anchor="middle" dominant-baseline="central" class="b">病名</text>
+<rect x="360.0" y="58.0" width="60.0" height="30.0" rx="0" class="wn"/>
+<text x="390.0" y="73.0" text-anchor="middle" dominant-baseline="central">30代</text>
+<rect x="420.0" y="58.0" width="90.0" height="30.0" rx="0" class="wn"/>
+<text x="465.0" y="73.0" text-anchor="middle" dominant-baseline="central">東京都</text>
+<rect x="510.0" y="58.0" width="110.0" height="30.0" rx="0" class="pl"/>
+<text x="565.0" y="73.0" text-anchor="middle" dominant-baseline="central">かぜ</text>
+<rect x="360.0" y="88.0" width="60.0" height="30.0" rx="0" class="wn"/>
+<text x="390.0" y="103.0" text-anchor="middle" dominant-baseline="central">30代</text>
+<rect x="420.0" y="88.0" width="90.0" height="30.0" rx="0" class="wn"/>
+<text x="465.0" y="103.0" text-anchor="middle" dominant-baseline="central">東京都</text>
+<rect x="510.0" y="88.0" width="110.0" height="30.0" rx="0" class="pl"/>
+<text x="565.0" y="103.0" text-anchor="middle" dominant-baseline="central">骨折</text>
+<rect x="360.0" y="118.0" width="60.0" height="30.0" rx="0" class="wn"/>
+<text x="390.0" y="133.0" text-anchor="middle" dominant-baseline="central">30代</text>
+<rect x="420.0" y="118.0" width="90.0" height="30.0" rx="0" class="wn"/>
+<text x="465.0" y="133.0" text-anchor="middle" dominant-baseline="central">東京都</text>
+<rect x="510.0" y="118.0" width="110.0" height="30.0" rx="0" class="pl"/>
+<text x="565.0" y="133.0" text-anchor="middle" dominant-baseline="central">ぜんそく</text>
+<line x1="20.0" y1="163.0" x2="280.0" y2="163.0" class="ln rd"/>
+<text x="150.0" y="192.0" text-anchor="middle" dominant-baseline="central" class="r" style="font-size:12px">同じ組が1人だけの行は除く</text>
+<text x="490.0" y="170.0" text-anchor="middle" dominant-baseline="central" class="g" style="font-size:13px">「30代・東京都」が3人 → k＝3</text>
+<text x="320.0" y="220.0" text-anchor="middle" dominant-baseline="central" class="s">だれの行か、3人のうちの1人までしか絞れない</text>
+</svg>

@@ -1,0 +1,144 @@
+---
+syllabus: 案 Ver.2.0.2
+card: window-function
+---
+
+<Talk who="you">
+GROUP BY を使うと、1人ひとりの行が消えてしまうのが不便で……。
+</Talk>
+
+<Talk who="tsukino">
+まさにその悩みを解決するのが**ウィンドウ関数**です。[SQLの集計](/lessons/sql-join)は行を**まとめて減らす**。ウィンドウ関数は、行を**残したまま**、まわりの行を見て計算します。
+</Talk>
+
+## ■ GROUP BYとの違い
+
+<Fig name="window-function" title="GROUP BYとウィンドウ関数" />
+
+売上表（社員, 支店, 金額）を使います。
+
+<Pseudo title="支店ごとの合計と順位">
+
+```
+SELECT 社員, 支店, 金額,
+       SUM(金額) OVER (PARTITION BY 支店) AS 支店合計,
+       RANK()   OVER (PARTITION BY 支店 ORDER BY 金額 DESC) AS 支店内順位
+FROM 売上
+```
+
+</Pseudo>
+
+| 社員 | 支店 | 金額 | 支店合計 | 支店内順位 |
+| --- | --- | --- | --- | --- |
+| 佐藤 | 東京 | 500 | 1,200 | 1 |
+| 鈴木 | 東京 | 400 | 1,200 | 2 |
+| 高橋 | 東京 | 300 | 1,200 | 3 |
+| 田中 | 大阪 | 600 | 1,000 | 1 |
+| 伊藤 | 大阪 | 400 | 1,000 | 2 |
+
+<Talk who="tsukino">
+**PARTITION BY** が「どの範囲で」、**ORDER BY** が「どの順で」。この2つを読めれば怖くありません。
+</Talk>
+
+## ■ 順位の3兄弟
+
+<Talk who="tsukino">
+点数が 90、80、80、70 のとき、同点の扱いが違います。
+</Talk>
+
+| 関数 | 結果 | 同点のあと |
+| --- | --- | --- |
+| **ROW_NUMBER** | 1, 2, 3, 4 | 同点でも別の番号 |
+| **RANK** | 1, 2, 2, 4 | 番号が**とぶ** |
+| **DENSE_RANK** | 1, 2, 2, 3 | 番号が**とばない** |
+
+## ■ 累計と前の行
+
+<Pseudo title="累計と前月との差">
+
+```
+SELECT 月, 売上,
+       SUM(売上) OVER (ORDER BY 月) AS 累計,
+       売上 - LAG(売上) OVER (ORDER BY 月) AS 前月差
+FROM 月別売上
+```
+
+</Pseudo>
+
+| 月 | 売上 | 累計 | 前月差 |
+| --- | --- | --- | --- |
+| 1 | 100 | 100 | NULL |
+| 2 | 150 | 250 | 50 |
+| 3 | 120 | 370 | －30 |
+
+<Talk who="you">
+1月の前月差は、前の行がないから NULL なんですね。
+</Talk>
+
+<Caution>
+
+ウィンドウ関数の結果は、同じ SELECT 文の **WHERE では使えません**。WHERE のほうが先に処理されるからです。「各支店の1位だけ」がほしいときは、副問合せやWITH句で包んでから絞り込みます。
+
+</Caution>
+
+## ■ 名前を付けて、階層をたどる：WITH
+
+<Talk who="tsukino">
+**WITH句**（共通表式、CTE）は、途中の結果に名前を付けて読みやすくします。さらに **RECURSIVE** を使うと、自分自身をくり返し呼び出して、上司と部下のような**階層**をたどれます。
+</Talk>
+
+<Pseudo title="部下を上から順にたどる">
+
+```
+WITH RECURSIVE 部下 AS (
+  SELECT 社員番号, 氏名, 1 AS 段
+  FROM 社員 WHERE 社員番号 = 1
+  UNION ALL
+  SELECT e.社員番号, e.氏名, b.段 + 1
+  FROM 社員 e JOIN 部下 b ON e.上司番号 = b.社員番号
+)
+SELECT * FROM 部下
+```
+
+</Pseudo>
+
+<Fig name="recursive-cte" title="再帰SQLが階層をたどる順番" />
+
+<Point>
+
+前半が**出発点**、UNION ALL の後ろが**くり返し**。新しい行が1件も見つからなくなったら終わりです。データに循環があると終わらないので、段数の上限を付けます。
+
+</Point>
+
+## ■ 相関副問合せ
+
+<Talk who="tsukino">
+外側の行ごとに内側が実行されるのが**相関副問合せ**です。**EXISTS** は「1件でもあるか」だけを調べます。
+</Talk>
+
+<Pseudo title="一度も注文していない顧客">
+
+```
+SELECT 氏名 FROM 顧客 c
+WHERE NOT EXISTS (
+  SELECT * FROM 注文 o WHERE o.顧客番号 = c.顧客番号
+)
+```
+
+</Pseudo>
+
+<Caution>
+
+同じことを NOT IN で書くと、副問合せの結果に **NULL** が1件でも混ざったとき、1行も返らなくなります。NOT EXISTS のほうが安全です。
+
+</Caution>
+
+<Summary>
+
+- **ウィンドウ関数**は、行を残したまま集計や順位を付ける
+- **RANK** は番号がとび、**DENSE_RANK** はとばない
+- 結果で絞り込むときは、**副問合せやWITH句**で包む
+- **WITH RECURSIVE** は、出発点とくり返しで階層をたどる
+- 「存在しない」を探すなら **NOT EXISTS**
+
+</Summary>

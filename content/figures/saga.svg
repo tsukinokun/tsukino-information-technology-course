@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 210" style="max-width:640px">
+<rect x="30.0" y="30.0" width="160.0" height="48.0" rx="6" class="ac"/>
+<text x="110.0" y="54.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">航空券を予約</text>
+<line x1="192.0" y1="54.0" x2="235.0" y2="54.0" class="ln"/>
+<polygon points="235.0,54.0 226.8,57.8 226.8,50.2" class="hd"/>
+<rect x="238.0" y="30.0" width="160.0" height="48.0" rx="6" class="ac"/>
+<text x="318.0" y="54.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">ホテルを予約</text>
+<line x1="400.0" y1="54.0" x2="443.0" y2="54.0" class="ln"/>
+<polygon points="443.0,54.0 434.8,57.8 434.8,50.2" class="hd"/>
+<rect x="446.0" y="30.0" width="160.0" height="48.0" rx="6" class="ng"/>
+<text x="526.0" y="54.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">決済</text>
+<text x="526.0" y="92.0" text-anchor="middle" dominant-baseline="central" class="r">✕ 失敗</text>
+<rect x="30.0" y="130.0" width="160.0" height="48.0" rx="6" class="wn"/>
+<text x="110.0" y="154.0" text-anchor="middle" dominant-baseline="central">航空券を取り消す</text>
+<rect x="238.0" y="130.0" width="160.0" height="48.0" rx="6" class="wn"/>
+<text x="318.0" y="154.0" text-anchor="middle" dominant-baseline="central">ホテルを取り消す</text>
+<polyline points="526.0,104.0 526.0,154.0 402.0,154.0" class="ln rd"/>
+<polygon points="402.0,154.0 410.2,150.2 410.2,157.8" class="hd rd"/>
+<line x1="234.0" y1="154.0" x2="194.0" y2="154.0" class="ln rd"/>
+<polygon points="194.0,154.0 202.2,150.2 202.2,157.8" class="hd rd"/>
+<text x="320.0" y="198.0" text-anchor="middle" dominant-baseline="central" class="s">補償トランザクション：完了したものを、逆の順に取り消す</text>
+</svg>

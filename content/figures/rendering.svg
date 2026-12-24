@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 225" style="max-width:640px">
+<rect x="10.0" y="8.0" width="200.0" height="210.0" rx="10" class="nf"/>
+<text x="110.0" y="26.0" text-anchor="middle" dominant-baseline="central" class="b">SPA</text>
+<text x="110.0" y="200.0" text-anchor="middle" dominant-baseline="central" class="s">操作がなめらか</text>
+<rect x="32.0" y="40.0" width="156.0" height="52.0" rx="6" class="bx"/>
+<text x="110.0" y="58.0" text-anchor="middle" dominant-baseline="central" class="b">サーバ</text>
+<text x="110.0" y="77.0" text-anchor="middle" dominant-baseline="central" class="s">材料だけ送る</text>
+<rect x="32.0" y="120.0" width="156.0" height="52.0" rx="6" class="ac"/>
+<text x="110.0" y="138.0" text-anchor="middle" dominant-baseline="central" class="b">ブラウザ</text>
+<text x="110.0" y="157.0" text-anchor="middle" dominant-baseline="central" class="s">ここで作る</text>
+<line x1="110.0" y1="95.0" x2="110.0" y2="117.0" class="ln"/>
+<polygon points="110.0,117.0 106.2,108.8 113.8,108.8" class="hd"/>
+<rect x="220.0" y="8.0" width="200.0" height="210.0" rx="10" class="nf"/>
+<text x="320.0" y="26.0" text-anchor="middle" dominant-baseline="central" class="b">SSR</text>
+<text x="320.0" y="200.0" text-anchor="middle" dominant-baseline="central" class="s">最初の表示が早い</text>
+<rect x="242.0" y="40.0" width="156.0" height="52.0" rx="6" class="ac"/>
+<text x="320.0" y="58.0" text-anchor="middle" dominant-baseline="central" class="b">サーバ</text>
+<text x="320.0" y="77.0" text-anchor="middle" dominant-baseline="central" class="s">毎回ここで作る</text>
+<rect x="242.0" y="120.0" width="156.0" height="52.0" rx="6" class="bx"/>
+<text x="320.0" y="138.0" text-anchor="middle" dominant-baseline="central" class="b">ブラウザ</text>
+<text x="320.0" y="157.0" text-anchor="middle" dominant-baseline="central" class="s">受け取って表示</text>
+<line x1="320.0" y1="95.0" x2="320.0" y2="117.0" class="ln"/>
+<polygon points="320.0,117.0 316.2,108.8 323.8,108.8" class="hd"/>
+<rect x="430.0" y="8.0" width="200.0" height="210.0" rx="10" class="nf"/>
+<text x="530.0" y="26.0" text-anchor="middle" dominant-baseline="central" class="b">SSG</text>
+<text x="530.0" y="200.0" text-anchor="middle" dominant-baseline="central" class="s">とても速い</text>
+<rect x="452.0" y="40.0" width="156.0" height="52.0" rx="6" class="ac"/>
+<text x="530.0" y="58.0" text-anchor="middle" dominant-baseline="central" class="b">公開前</text>
+<text x="530.0" y="77.0" text-anchor="middle" dominant-baseline="central" class="s">ここで作っておく</text>
+<rect x="452.0" y="120.0" width="156.0" height="52.0" rx="6" class="bx"/>
+<text x="530.0" y="138.0" text-anchor="middle" dominant-baseline="central" class="b">CDN</text>
+<text x="530.0" y="157.0" text-anchor="middle" dominant-baseline="central" class="s">そのまま配る</text>
+<line x1="530.0" y1="95.0" x2="530.0" y2="117.0" class="ln"/>
+<polygon points="530.0,117.0 526.2,108.8 533.8,108.8" class="hd"/>
+</svg>

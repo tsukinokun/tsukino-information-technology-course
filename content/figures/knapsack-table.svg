@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 215" style="max-width:640px">
+<rect x="30.0" y="12.0" width="100.0" height="38.0" rx="0" class="nf"/>
+<rect x="130.0" y="12.0" width="80.0" height="38.0" rx="0" class="ac"/>
+<text x="170.0" y="31.0" text-anchor="middle" dominant-baseline="central" class="b">0kg</text>
+<rect x="210.0" y="12.0" width="80.0" height="38.0" rx="0" class="ac"/>
+<text x="250.0" y="31.0" text-anchor="middle" dominant-baseline="central" class="b">1kg</text>
+<rect x="290.0" y="12.0" width="80.0" height="38.0" rx="0" class="ac"/>
+<text x="330.0" y="31.0" text-anchor="middle" dominant-baseline="central" class="b">2kg</text>
+<rect x="370.0" y="12.0" width="80.0" height="38.0" rx="0" class="ac"/>
+<text x="410.0" y="31.0" text-anchor="middle" dominant-baseline="central" class="b">3kg</text>
+<rect x="450.0" y="12.0" width="80.0" height="38.0" rx="0" class="ac"/>
+<text x="490.0" y="31.0" text-anchor="middle" dominant-baseline="central" class="b">4kg</text>
+<rect x="530.0" y="12.0" width="80.0" height="38.0" rx="0" class="ac"/>
+<text x="570.0" y="31.0" text-anchor="middle" dominant-baseline="central" class="b">5kg</text>
+<rect x="30.0" y="50.0" width="100.0" height="38.0" rx="0" class="pl"/>
+<text x="80.0" y="69.0" text-anchor="middle" dominant-baseline="central">Aまで</text>
+<rect x="130.0" y="50.0" width="80.0" height="38.0" rx="0" class="pl"/>
+<text x="170.0" y="69.0" text-anchor="middle" dominant-baseline="central">0</text>
+<rect x="210.0" y="50.0" width="80.0" height="38.0" rx="0" class="pl"/>
+<text x="250.0" y="69.0" text-anchor="middle" dominant-baseline="central">0</text>
+<rect x="290.0" y="50.0" width="80.0" height="38.0" rx="0" class="pl"/>
+<text x="330.0" y="69.0" text-anchor="middle" dominant-baseline="central">3</text>
+<rect x="370.0" y="50.0" width="80.0" height="38.0" rx="0" class="pl"/>
+<text x="410.0" y="69.0" text-anchor="middle" dominant-baseline="central">3</text>
+<rect x="450.0" y="50.0" width="80.0" height="38.0" rx="0" class="pl"/>
+<text x="490.0" y="69.0" text-anchor="middle" dominant-baseline="central">3</text>
+<rect x="530.0" y="50.0" width="80.0" height="38.0" rx="0" class="pl"/>
+<text x="570.0" y="69.0" text-anchor="middle" dominant-baseline="central">3</text>
+<rect x="30.0" y="88.0" width="100.0" height="38.0" rx="0" class="pl"/>
+<text x="80.0" y="107.0" text-anchor="middle" dominant-baseline="central">Bまで</text>
+<rect x="130.0" y="88.0" width="80.0" height="38.0" rx="0" class="pl"/>
+<text x="170.0" y="107.0" text-anchor="middle" dominant-baseline="central">0</text>
+<rect x="210.0" y="88.0" width="80.0" height="38.0" rx="0" class="bx"/>
+<text x="250.0" y="107.0" text-anchor="middle" dominant-baseline="central">0</text>
+<rect x="290.0" y="88.0" width="80.0" height="38.0" rx="0" class="pl"/>
+<text x="330.0" y="107.0" text-anchor="middle" dominant-baseline="central">3</text>
+<rect x="370.0" y="88.0" width="80.0" height="38.0" rx="0" class="pl"/>
+<text x="410.0" y="107.0" text-anchor="middle" dominant-baseline="central">4</text>
+<rect x="450.0" y="88.0" width="80.0" height="38.0" rx="0" class="pl"/>
+<text x="490.0" y="107.0" text-anchor="middle" dominant-baseline="central">4</text>
+<rect x="530.0" y="88.0" width="80.0" height="38.0" rx="0" class="ac"/>
+<text x="570.0" y="107.0" text-anchor="middle" dominant-baseline="central">7</text>
+<rect x="30.0" y="126.0" width="100.0" height="38.0" rx="0" class="pl"/>
+<text x="80.0" y="145.0" text-anchor="middle" dominant-baseline="central">Cまで</text>
+<rect x="130.0" y="126.0" width="80.0" height="38.0" rx="0" class="pl"/>
+<text x="170.0" y="145.0" text-anchor="middle" dominant-baseline="central">0</text>
+<rect x="210.0" y="126.0" width="80.0" height="38.0" rx="0" class="pl"/>
+<text x="250.0" y="145.0" text-anchor="middle" dominant-baseline="central">0</text>
+<rect x="290.0" y="126.0" width="80.0" height="38.0" rx="0" class="pl"/>
+<text x="330.0" y="145.0" text-anchor="middle" dominant-baseline="central">3</text>
+<rect x="370.0" y="126.0" width="80.0" height="38.0" rx="0" class="pl"/>
+<text x="410.0" y="145.0" text-anchor="middle" dominant-baseline="central">4</text>
+<rect x="450.0" y="126.0" width="80.0" height="38.0" rx="0" class="pl"/>
+<text x="490.0" y="145.0" text-anchor="middle" dominant-baseline="central">6</text>
+<rect x="530.0" y="126.0" width="80.0" height="38.0" rx="0" class="wn"/>
+<text x="570.0" y="145.0" text-anchor="middle" dominant-baseline="central">7</text>
+<text x="320.0" y="185.0" text-anchor="middle" dominant-baseline="central" class="s">黄色のマス：上の 7（Cを入れない）と、残り1kgの 0 ＋ 6（Cを入れる）の大きいほう</text>
+</svg>

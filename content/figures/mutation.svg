@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 210" style="max-width:640px">
+<rect x="15.0" y="70.0" width="150.0" height="50.0" rx="6" class="bx"/>
+<text x="90.0" y="87.0" text-anchor="middle" dominant-baseline="central">元のプログラム</text>
+<text x="90.0" y="106.0" text-anchor="middle" dominant-baseline="central" class="s">x ≧ 60 なら合格</text>
+<line x1="168.0" y1="95.0" x2="238.0" y2="95.0" class="ln"/>
+<polygon points="238.0,95.0 229.8,98.8 229.8,91.2" class="hd"/>
+<text x="203.0" y="84.0" text-anchor="middle" dominant-baseline="central" class="s">わざと壊す</text>
+<rect x="242.0" y="70.0" width="150.0" height="50.0" rx="6" class="wn"/>
+<text x="317.0" y="87.0" text-anchor="middle" dominant-baseline="central">変えたもの</text>
+<text x="317.0" y="106.0" text-anchor="middle" dominant-baseline="central" class="s">x &gt; 60 なら合格</text>
+<line x1="395.0" y1="85.0" x2="450.0" y2="50.0" class="ln"/>
+<polygon points="450.0,50.0 445.2,57.6 441.1,51.2" class="hd"/>
+<line x1="395.0" y1="105.0" x2="450.0" y2="142.0" class="ln"/>
+<polygon points="450.0,142.0 441.1,140.6 445.4,134.3" class="hd"/>
+<rect x="454.0" y="20.0" width="175.0" height="56.0" rx="6" class="ac"/>
+<text x="541.5" y="40.0" text-anchor="middle" dominant-baseline="central" class="b">テストが失敗した</text>
+<text x="541.5" y="59.0" text-anchor="middle" dominant-baseline="central" class="s">違いに気づけるテスト</text>
+<rect x="454.0" y="115.0" width="175.0" height="56.0" rx="6" class="ng"/>
+<text x="541.5" y="135.0" text-anchor="middle" dominant-baseline="central" class="b">全部合格した</text>
+<text x="541.5" y="154.0" text-anchor="middle" dominant-baseline="central" class="s">60のテストが足りない</text>
+<text x="230.0" y="192.0" text-anchor="middle" dominant-baseline="central" class="s">「60点ちょうど」を試していないと、この変化を見逃す</text>
+</svg>

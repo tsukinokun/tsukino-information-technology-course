@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" style="max-width:640px">
+<ellipse cx="320.0" cy="105.0" rx="130" ry="88" class="ac" fill-opacity="0.55"/>
+<ellipse cx="240.0" cy="195.0" rx="130" ry="88" class="wn" fill-opacity="0.55"/>
+<ellipse cx="400.0" cy="195.0" rx="130" ry="88" class="bx" fill-opacity="0.55"/>
+<text x="320.0" y="50.0" text-anchor="middle" dominant-baseline="central" class="b">マネジメント</text>
+<text x="320.0" y="72.0" text-anchor="middle" dominant-baseline="central" class="s">投資・約束・人</text>
+<text x="172.0" y="215.0" text-anchor="middle" dominant-baseline="central" class="b">データ・AI</text>
+<text x="172.0" y="236.0" text-anchor="middle" dominant-baseline="central" class="s">予測・分析</text>
+<text x="470.0" y="215.0" text-anchor="middle" dominant-baseline="central" class="b">システム</text>
+<text x="465.0" y="236.0" text-anchor="middle" dominant-baseline="central" class="s">設計・開発</text>
+<text x="320.0" y="160.0" text-anchor="middle" dominant-baseline="central" class="b">現場の問題</text>
+</svg>

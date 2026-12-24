@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 215" style="max-width:640px">
+<rect x="10.0" y="10.0" width="305.0" height="165.0" rx="10" class="nf"/>
+<text x="162.5" y="28.0" text-anchor="middle" dominant-baseline="central" class="b">品質をよくするためのお金</text>
+<rect x="325.0" y="10.0" width="305.0" height="165.0" rx="10" class="nf"/>
+<text x="477.5" y="28.0" text-anchor="middle" dominant-baseline="central" class="b">失敗したときのお金</text>
+<rect x="25.0" y="45.0" width="132.0" height="110.0" rx="6" class="ac"/>
+<text x="91.0" y="92.0" text-anchor="middle" dominant-baseline="central" class="b">予防</text>
+<text x="91.0" y="111.0" text-anchor="middle" dominant-baseline="central" class="s">教育・標準化</text>
+<rect x="168.0" y="45.0" width="132.0" height="110.0" rx="6" class="ac"/>
+<text x="234.0" y="92.0" text-anchor="middle" dominant-baseline="central" class="b">評価</text>
+<text x="234.0" y="111.0" text-anchor="middle" dominant-baseline="central" class="s">テスト・レビュー</text>
+<rect x="340.0" y="45.0" width="132.0" height="110.0" rx="6" class="wn"/>
+<text x="406.0" y="92.0" text-anchor="middle" dominant-baseline="central" class="b">内部失敗</text>
+<text x="406.0" y="111.0" text-anchor="middle" dominant-baseline="central" class="s">出荷前の手直し</text>
+<rect x="483.0" y="45.0" width="132.0" height="110.0" rx="6" class="ng"/>
+<text x="549.0" y="92.0" text-anchor="middle" dominant-baseline="central" class="b">外部失敗</text>
+<text x="549.0" y="111.0" text-anchor="middle" dominant-baseline="central" class="s">出荷後の苦情・回収</text>
+<text x="320.0" y="196.0" text-anchor="middle" dominant-baseline="central" class="s">左に使うお金は、右の大きな損失を減らすための投資</text>
+</svg>

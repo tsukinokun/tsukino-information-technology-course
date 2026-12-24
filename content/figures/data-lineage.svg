@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" style="max-width:640px">
+<rect x="15.0" y="25.0" width="110.0" height="40.0" rx="6" class="bx"/>
+<text x="70.0" y="45.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">注文システム</text>
+<rect x="15.0" y="105.0" width="110.0" height="40.0" rx="6" class="bx"/>
+<text x="70.0" y="125.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">会員システム</text>
+<rect x="185.0" y="65.0" width="110.0" height="40.0" rx="6" class="wn"/>
+<text x="240.0" y="85.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">結合・加工</text>
+<rect x="355.0" y="65.0" width="110.0" height="40.0" rx="6" class="ac"/>
+<text x="410.0" y="85.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">売上の表</text>
+<rect x="520.0" y="25.0" width="110.0" height="40.0" rx="6" class="pl"/>
+<text x="575.0" y="45.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">月次レポート</text>
+<rect x="520.0" y="105.0" width="110.0" height="40.0" rx="6" class="pl"/>
+<text x="575.0" y="125.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">需要予測</text>
+<line x1="127.0" y1="45.0" x2="182.0" y2="78.0" class="ln"/>
+<polygon points="182.0,78.0 173.0,77.1 177.0,70.5" class="hd"/>
+<line x1="127.0" y1="125.0" x2="182.0" y2="92.0" class="ln"/>
+<polygon points="182.0,92.0 177.0,99.5 173.0,92.9" class="hd"/>
+<line x1="297.0" y1="85.0" x2="352.0" y2="85.0" class="ln"/>
+<polygon points="352.0,85.0 343.8,88.8 343.8,81.2" class="hd"/>
+<line x1="467.0" y1="78.0" x2="517.0" y2="48.0" class="ln"/>
+<polygon points="517.0,48.0 512.0,55.5 508.0,48.9" class="hd"/>
+<line x1="467.0" y1="92.0" x2="517.0" y2="122.0" class="ln"/>
+<polygon points="517.0,122.0 508.0,121.1 512.0,114.5" class="hd"/>
+<line x1="400.0" y1="175.0" x2="30.0" y2="175.0" class="ln am"/>
+<polygon points="30.0,175.0 38.2,171.2 38.2,178.8" class="hd am"/>
+<text x="215.0" y="195.0" text-anchor="middle" dominant-baseline="central" class="s">上流へ：おかしい数字の原因をさがす</text>
+<line x1="420.0" y1="175.0" x2="625.0" y2="175.0" class="ln gr"/>
+<polygon points="625.0,175.0 616.8,178.8 616.8,171.2" class="hd gr"/>
+<text x="522.0" y="195.0" text-anchor="middle" dominant-baseline="central" class="s">下流へ：変更の影響をさがす</text>
+</svg>

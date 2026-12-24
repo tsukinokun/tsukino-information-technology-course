@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 190" style="max-width:640px">
+<text x="32.0" y="40.0" text-anchor="middle" dominant-baseline="central" class="b">ETL</text>
+<rect x="70.0" y="15.0" width="160.0" height="50.0" rx="6" class="bx"/>
+<text x="150.0" y="40.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">元のシステム</text>
+<line x1="232.0" y1="40.0" x2="267.0" y2="40.0" class="ln"/>
+<polygon points="267.0,40.0 258.8,43.8 258.8,36.2" class="hd"/>
+<rect x="270.0" y="15.0" width="160.0" height="50.0" rx="6" class="wn"/>
+<text x="350.0" y="40.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">変換</text>
+<line x1="432.0" y1="40.0" x2="467.0" y2="40.0" class="ln"/>
+<polygon points="467.0,40.0 458.8,43.8 458.8,36.2" class="hd"/>
+<rect x="470.0" y="15.0" width="160.0" height="50.0" rx="6" class="ac"/>
+<text x="550.0" y="40.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">基盤（整ったデータ）</text>
+<text x="32.0" y="130.0" text-anchor="middle" dominant-baseline="central" class="b">ELT</text>
+<rect x="70.0" y="105.0" width="160.0" height="50.0" rx="6" class="bx"/>
+<text x="150.0" y="130.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">元のシステム</text>
+<line x1="232.0" y1="130.0" x2="267.0" y2="130.0" class="ln"/>
+<polygon points="267.0,130.0 258.8,133.8 258.8,126.2" class="hd"/>
+<rect x="270.0" y="105.0" width="160.0" height="50.0" rx="6" class="ac"/>
+<text x="350.0" y="130.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">基盤（生データ）</text>
+<line x1="432.0" y1="130.0" x2="467.0" y2="130.0" class="ln"/>
+<polygon points="467.0,130.0 458.8,133.8 458.8,126.2" class="hd"/>
+<rect x="470.0" y="105.0" width="160.0" height="50.0" rx="6" class="wn"/>
+<text x="550.0" y="130.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">基盤の中で変換</text>
+<text x="320.0" y="80.0" text-anchor="middle" dominant-baseline="central" class="s">変換してから入れる：入れる前に、不要な情報を消せる</text>
+<text x="320.0" y="172.0" text-anchor="middle" dominant-baseline="central" class="s">入れてから変換する：生データが残るので、後からやり直せる</text>
+</svg>

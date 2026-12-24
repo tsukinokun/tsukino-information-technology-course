@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 195" style="max-width:640px">
+<text x="320.0" y="14.0" text-anchor="middle" dominant-baseline="central" class="b">1か月に失敗してよい数：1,000件</text>
+<rect x="40.0" y="34.0" width="560.0" height="44.0" rx="4" class="ac"/>
+<rect x="40.0" y="34.0" width="392.0" height="44.0" rx="4" class="ng"/>
+<text x="236.0" y="56.0" text-anchor="middle" dominant-baseline="central" class="b">使った 700件</text>
+<text x="516.0" y="56.0" text-anchor="middle" dominant-baseline="central" class="b">残り 300件</text>
+<rect x="40.0" y="110.0" width="260.0" height="50.0" rx="6" class="ac"/>
+<text x="170.0" y="127.0" text-anchor="middle" dominant-baseline="central" class="b">残っている</text>
+<text x="170.0" y="146.0" text-anchor="middle" dominant-baseline="central" class="s">新しい機能を出してよい</text>
+<rect x="340.0" y="110.0" width="260.0" height="50.0" rx="6" class="ng"/>
+<text x="470.0" y="127.0" text-anchor="middle" dominant-baseline="central" class="b">使い切った</text>
+<text x="470.0" y="146.0" text-anchor="middle" dominant-baseline="central" class="s">信頼性の改善を優先する</text>
+<text x="320.0" y="180.0" text-anchor="middle" dominant-baseline="central" class="s">SLO 99.9%、要求100万件の例</text>
+</svg>

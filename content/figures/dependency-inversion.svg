@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" style="max-width:640px">
+<text x="150.0" y="14.0" text-anchor="middle" dominant-baseline="central" class="r">変更に弱い</text>
+<text x="470.0" y="14.0" text-anchor="middle" dominant-baseline="central" class="g">変更に強い</text>
+<rect x="70.0" y="35.0" width="160.0" height="44.0" rx="6" class="bx"/>
+<text x="150.0" y="57.0" text-anchor="middle" dominant-baseline="central">注文の業務処理</text>
+<rect x="70.0" y="165.0" width="160.0" height="44.0" rx="6" class="ng"/>
+<text x="150.0" y="187.0" text-anchor="middle" dominant-baseline="central">製品Xへの保存</text>
+<line x1="150.0" y1="82.0" x2="150.0" y2="161.0" class="ln"/>
+<polygon points="150.0,161.0 146.2,152.8 153.8,152.8" class="hd"/>
+<text x="186.0" y="121.5" text-anchor="middle" dominant-baseline="central" class="s">直接依存</text>
+<rect x="390.0" y="35.0" width="160.0" height="44.0" rx="6" class="bx"/>
+<text x="470.0" y="57.0" text-anchor="middle" dominant-baseline="central">注文の業務処理</text>
+<rect x="390.0" y="105.0" width="160.0" height="38.0" rx="6" class="ac"/>
+<text x="470.0" y="124.0" text-anchor="middle" dominant-baseline="central" class="b">保存する（約束）</text>
+<rect x="320.0" y="185.0" width="140.0" height="40.0" rx="6" class="wn"/>
+<text x="390.0" y="205.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">製品Xへの保存</text>
+<rect x="480.0" y="185.0" width="140.0" height="40.0" rx="6" class="wn"/>
+<text x="550.0" y="205.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">製品Yへの保存</text>
+<line x1="470.0" y1="82.0" x2="470.0" y2="101.0" class="ln"/>
+<polygon points="470.0,101.0 466.2,92.8 473.8,92.8" class="hd"/>
+<line x1="390.0" y1="182.0" x2="440.0" y2="147.0" class="ln"/>
+<polygon points="440.0,147.0 435.5,154.8 431.1,148.6" class="hd"/>
+<line x1="550.0" y1="182.0" x2="500.0" y2="147.0" class="ln"/>
+<polygon points="500.0,147.0 508.9,148.6 504.5,154.8" class="hd"/>
+<line x1="300.0" y1="10.0" x2="300.0" y2="240.0" class="ln d mu"/>
+<text x="470.0" y="240.0" text-anchor="middle" dominant-baseline="central" class="s">矢印（依存）が、どちらも抽象に向く</text>
+</svg>

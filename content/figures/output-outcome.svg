@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 140" style="max-width:640px">
+<rect x="15.0" y="25.0" width="180.0" height="60.0" rx="6" class="bx"/>
+<text x="105.0" y="47.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:15px">アウトプット</text>
+<text x="105.0" y="66.0" text-anchor="middle" dominant-baseline="central" class="s">新しい予約システム</text>
+<line x1="197.0" y1="55.0" x2="226.0" y2="55.0" class="ln"/>
+<polygon points="226.0,55.0 217.8,58.8 217.8,51.2" class="hd"/>
+<rect x="229.0" y="25.0" width="180.0" height="60.0" rx="6" class="ac"/>
+<text x="319.0" y="47.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:15px">アウトカム</text>
+<text x="319.0" y="66.0" text-anchor="middle" dominant-baseline="central" class="s">電話の予約が8割減った</text>
+<line x1="411.0" y1="55.0" x2="440.0" y2="55.0" class="ln"/>
+<polygon points="440.0,55.0 431.8,58.8 431.8,51.2" class="hd"/>
+<rect x="443.0" y="25.0" width="180.0" height="60.0" rx="6" class="wn"/>
+<text x="533.0" y="47.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:15px">便益</text>
+<text x="533.0" y="66.0" text-anchor="middle" dominant-baseline="central" class="s">年600万円の人件費削減</text>
+<text x="105.0" y="110.0" text-anchor="middle" dominant-baseline="central" class="s">作ったもの</text>
+<text x="319.0" y="110.0" text-anchor="middle" dominant-baseline="central" class="s">起きた変化</text>
+<text x="533.0" y="110.0" text-anchor="middle" dominant-baseline="central" class="s">組織が得る価値</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 230" style="max-width:640px">
+<rect x="20.0" y="90.0" width="120.0" height="44.0" rx="6" class="ng"/>
+<text x="80.0" y="104.0" text-anchor="middle" dominant-baseline="central" class="b">DBサーバ</text>
+<text x="80.0" y="123.0" text-anchor="middle" dominant-baseline="central" class="s">これを変更する</text>
+<rect x="190.0" y="40.0" width="120.0" height="40.0" rx="6" class="wn"/>
+<text x="250.0" y="60.0" text-anchor="middle" dominant-baseline="central">販売システム</text>
+<rect x="190.0" y="144.0" width="120.0" height="40.0" rx="6" class="wn"/>
+<text x="250.0" y="164.0" text-anchor="middle" dominant-baseline="central">会計システム</text>
+<rect x="360.0" y="10.0" width="120.0" height="40.0" rx="6" class="wn"/>
+<text x="420.0" y="30.0" text-anchor="middle" dominant-baseline="central">Webストア</text>
+<rect x="360.0" y="72.0" width="120.0" height="40.0" rx="6" class="wn"/>
+<text x="420.0" y="92.0" text-anchor="middle" dominant-baseline="central">店舗レジ</text>
+<rect x="360.0" y="144.0" width="120.0" height="40.0" rx="6" class="wn"/>
+<text x="420.0" y="164.0" text-anchor="middle" dominant-baseline="central">月次決算</text>
+<rect x="530.0" y="90.0" width="100.0" height="44.0" rx="6" class="pl"/>
+<text x="580.0" y="104.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">社内ポータル</text>
+<text x="580.0" y="123.0" text-anchor="middle" dominant-baseline="central" class="s">関係なし</text>
+<line x1="142.0" y1="105.0" x2="187.0" y2="65.0" class="ln"/>
+<polygon points="187.0,65.0 183.4,73.3 178.4,67.6" class="hd"/>
+<line x1="142.0" y1="120.0" x2="187.0" y2="160.0" class="ln"/>
+<polygon points="187.0,160.0 178.4,157.4 183.4,151.7" class="hd"/>
+<line x1="312.0" y1="55.0" x2="357.0" y2="33.0" class="ln"/>
+<polygon points="357.0,33.0 351.3,40.0 348.0,33.2" class="hd"/>
+<line x1="312.0" y1="65.0" x2="357.0" y2="90.0" class="ln"/>
+<polygon points="357.0,90.0 348.0,89.4 351.7,82.7" class="hd"/>
+<line x1="312.0" y1="164.0" x2="357.0" y2="164.0" class="ln"/>
+<polygon points="357.0,164.0 348.8,167.8 348.8,160.2" class="hd"/>
+<text x="320.0" y="212.0" text-anchor="middle" dominant-baseline="central" class="s">つながりをたどると、変更の影響を受ける範囲（黄色）がわかる</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 170" style="max-width:640px">
+<rect x="10.0" y="45.0" width="90.0" height="42.0" rx="6" class="bx"/>
+<text x="55.0" y="66.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">監査計画</text>
+<line x1="102.0" y1="66.0" x2="117.0" y2="66.0" class="ln"/>
+<polygon points="117.0,66.0 108.8,69.8 108.8,62.2" class="hd"/>
+<rect x="120.0" y="45.0" width="90.0" height="42.0" rx="6" class="bx"/>
+<text x="165.0" y="66.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">予備調査</text>
+<line x1="212.0" y1="66.0" x2="227.0" y2="66.0" class="ln"/>
+<polygon points="227.0,66.0 218.8,69.8 218.8,62.2" class="hd"/>
+<rect x="230.0" y="45.0" width="90.0" height="42.0" rx="6" class="bx"/>
+<text x="275.0" y="66.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">本調査</text>
+<line x1="322.0" y1="66.0" x2="337.0" y2="66.0" class="ln"/>
+<polygon points="337.0,66.0 328.8,69.8 328.8,62.2" class="hd"/>
+<rect x="340.0" y="45.0" width="90.0" height="42.0" rx="6" class="bx"/>
+<text x="385.0" y="66.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">評価・結論</text>
+<line x1="432.0" y1="66.0" x2="447.0" y2="66.0" class="ln"/>
+<polygon points="447.0,66.0 438.8,69.8 438.8,62.2" class="hd"/>
+<rect x="450.0" y="45.0" width="90.0" height="42.0" rx="6" class="wn"/>
+<text x="495.0" y="66.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">報告</text>
+<rect x="560.0" y="45.0" width="72.0" height="42.0" rx="6" class="ac"/>
+<text x="596.0" y="58.2" text-anchor="middle" dominant-baseline="central" style="font-size:12px">フォロー</text>
+<text x="596.0" y="73.8" text-anchor="middle" dominant-baseline="central" style="font-size:12px">アップ</text>
+<line x1="542.0" y1="66.0" x2="557.0" y2="66.0" class="ln"/>
+<polygon points="557.0,66.0 548.8,69.8 548.8,62.2" class="hd"/>
+<polyline points="596.0,90.0 596.0,130.0 55.0,130.0 55.0,90.0" class="ln"/>
+<polygon points="55.0,90.0 58.8,98.2 51.2,98.2" class="hd"/>
+<text x="320.0" y="118.0" text-anchor="middle" dominant-baseline="central" class="s">結果を、次の計画に活かす</text>
+<text x="275.0" y="22.0" text-anchor="middle" dominant-baseline="central" class="s">証拠を集めて記録する（監査証拠・監査調書）</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 270" style="max-width:640px">
+<line x1="388.0" y1="45.4" x2="455.5" y2="60.6" class="ln"/>
+<polygon points="455.5,60.6 446.7,62.5 448.4,55.1" class="hd"/>
+<line x1="523.5" y1="100.0" x2="523.5" y2="144.0" class="ln"/>
+<polygon points="523.5,144.0 519.7,135.8 527.3,135.8" class="hd"/>
+<line x1="455.5" y1="183.4" x2="388.0" y2="198.6" class="ln"/>
+<polygon points="388.0,198.6 395.1,193.1 396.8,200.5" class="hd"/>
+<line x1="252.0" y1="198.6" x2="184.5" y2="183.4" class="ln"/>
+<polygon points="184.5,183.4 193.3,181.5 191.6,188.9" class="hd"/>
+<line x1="116.5" y1="144.0" x2="116.5" y2="100.0" class="ln"/>
+<polygon points="116.5,100.0 120.3,108.2 112.7,108.2" class="hd"/>
+<line x1="184.5" y1="60.6" x2="252.0" y2="45.4" class="ln"/>
+<polygon points="252.0,45.4 244.9,50.9 243.2,43.5" class="hd"/>
+<rect x="256.0" y="10.0" width="128.0" height="40.0" rx="6" class="ac"/>
+<text x="320.0" y="30.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">ビジネスの理解</text>
+<rect x="459.5" y="56.0" width="128.0" height="40.0" rx="6" class="bx"/>
+<text x="523.5" y="76.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">データの理解</text>
+<rect x="459.5" y="148.0" width="128.0" height="40.0" rx="6" class="bx"/>
+<text x="523.5" y="168.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">データの準備</text>
+<rect x="256.0" y="194.0" width="128.0" height="40.0" rx="6" class="bx"/>
+<text x="320.0" y="214.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">モデリング</text>
+<rect x="52.5" y="148.0" width="128.0" height="40.0" rx="6" class="wn"/>
+<text x="116.5" y="168.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">評価</text>
+<rect x="52.5" y="56.0" width="128.0" height="40.0" rx="6" class="bx"/>
+<text x="116.5" y="76.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">展開</text>
+<line x1="184.5" y1="162.0" x2="280.0" y2="54.0" class="ln am d"/>
+<polygon points="280.0,54.0 277.4,62.6 271.7,57.6" class="hd am"/>
+<text x="300.0" y="126.0" text-anchor="middle" dominant-baseline="central" class="s">目的に届かなければ戻る</text>
+<text x="320.0" y="255.0" text-anchor="middle" dominant-baseline="central" class="s">一方通行ではなく、行ったり来たりする</text>
+</svg>

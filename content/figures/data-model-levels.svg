@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 225" style="max-width:640px">
+<rect x="10.0" y="10.0" width="190.0" height="205.0" rx="10" class="nf"/>
+<text x="105.0" y="28.0" text-anchor="middle" dominant-baseline="central" class="b">概念</text>
+<text x="105.0" y="196.0" text-anchor="middle" dominant-baseline="central" class="s">業務のものと関係</text>
+<line x1="203.0" y1="112.0" x2="221.0" y2="112.0" class="ln"/>
+<polygon points="221.0,112.0 212.8,115.8 212.8,108.2" class="hd"/>
+<rect x="225.0" y="10.0" width="190.0" height="205.0" rx="10" class="nf"/>
+<text x="320.0" y="28.0" text-anchor="middle" dominant-baseline="central" class="b">論理</text>
+<text x="320.0" y="196.0" text-anchor="middle" dominant-baseline="central" class="s">表・列・キー</text>
+<line x1="418.0" y1="112.0" x2="436.0" y2="112.0" class="ln"/>
+<polygon points="436.0,112.0 427.8,115.8 427.8,108.2" class="hd"/>
+<rect x="440.0" y="10.0" width="190.0" height="205.0" rx="10" class="nf"/>
+<text x="535.0" y="28.0" text-anchor="middle" dominant-baseline="central" class="b">物理</text>
+<text x="535.0" y="196.0" text-anchor="middle" dominant-baseline="central" class="s">型・索引・分割</text>
+<rect x="60.0" y="48.0" width="90.0" height="34.0" rx="6" class="ac"/>
+<text x="105.0" y="65.0" text-anchor="middle" dominant-baseline="central">顧客</text>
+<rect x="60.0" y="134.0" width="90.0" height="34.0" rx="6" class="ac"/>
+<text x="105.0" y="151.0" text-anchor="middle" dominant-baseline="central">注文</text>
+<line x1="105.0" y1="82.0" x2="105.0" y2="134.0" class="ln"/>
+<text x="132.0" y="108.0" text-anchor="middle" dominant-baseline="central" class="s">注文する</text>
+<rect x="240.0" y="46.0" width="160.0" height="30.0" rx="0" class="ac"/>
+<text x="320.0" y="61.0" text-anchor="middle" dominant-baseline="central" class="b">注文</text>
+<rect x="240.0" y="76.0" width="160.0" height="30.0" rx="0" class="pl"/>
+<text x="320.0" y="91.0" text-anchor="middle" dominant-baseline="central">注文番号（主）</text>
+<rect x="240.0" y="106.0" width="160.0" height="30.0" rx="0" class="pl"/>
+<text x="320.0" y="121.0" text-anchor="middle" dominant-baseline="central">顧客番号（外）</text>
+<rect x="240.0" y="136.0" width="160.0" height="30.0" rx="0" class="pl"/>
+<text x="320.0" y="151.0" text-anchor="middle" dominant-baseline="central">注文日</text>
+<rect x="450.0" y="46.0" width="160.0" height="30.0" rx="0" class="ac"/>
+<text x="530.0" y="61.0" text-anchor="middle" dominant-baseline="central" class="b">orders</text>
+<rect x="450.0" y="76.0" width="160.0" height="30.0" rx="0" class="pl"/>
+<text x="530.0" y="91.0" text-anchor="middle" dominant-baseline="central">id BIGINT</text>
+<rect x="450.0" y="106.0" width="160.0" height="30.0" rx="0" class="pl"/>
+<text x="530.0" y="121.0" text-anchor="middle" dominant-baseline="central">customer_id 索引</text>
+<rect x="450.0" y="136.0" width="160.0" height="30.0" rx="0" class="pl"/>
+<text x="530.0" y="151.0" text-anchor="middle" dominant-baseline="central">月ごとに分割</text>
+</svg>

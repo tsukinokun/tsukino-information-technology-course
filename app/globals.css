@@ -2295,6 +2295,7 @@ code {
 .trace-block figcaption,
 .calc-block figcaption {
   margin-bottom: 8px;
+  overflow-wrap: anywhere;
 }
 .trace {
   border-collapse: collapse;
@@ -2318,6 +2319,7 @@ code {
   font-family: var(--font-mono);
   margin: 0;
   padding-left: 1.6em;
+  overflow-wrap: anywhere;
 }
 .calc-answer {
   font-weight: 700;

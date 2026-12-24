@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" style="max-width:640px">
+<text x="15.0" y="16.0" text-anchor="start" dominant-baseline="central" class="b">準備</text>
+<rect x="15.0" y="30.0" width="112.0" height="42.0" rx="6" class="bx"/>
+<text x="71.0" y="51.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">社内の文書</text>
+<line x1="129.0" y1="51.0" x2="148.0" y2="51.0" class="ln"/>
+<polygon points="148.0,51.0 139.8,54.8 139.8,47.2" class="hd"/>
+<rect x="151.0" y="30.0" width="112.0" height="42.0" rx="6" class="bx"/>
+<text x="207.0" y="51.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">切り分け</text>
+<line x1="265.0" y1="51.0" x2="284.0" y2="51.0" class="ln"/>
+<polygon points="284.0,51.0 275.8,54.8 275.8,47.2" class="hd"/>
+<rect x="287.0" y="30.0" width="112.0" height="42.0" rx="6" class="bx"/>
+<text x="343.0" y="51.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">埋め込み</text>
+<rect x="425.0" y="30.0" width="195.0" height="42.0" rx="6" class="ac"/>
+<text x="522.5" y="51.0" text-anchor="middle" dominant-baseline="central" class="b" style="font-size:13px">ベクトルデータベース</text>
+<line x1="401.0" y1="51.0" x2="421.0" y2="51.0" class="ln"/>
+<polygon points="421.0,51.0 412.8,54.8 412.8,47.2" class="hd"/>
+<text x="15.0" y="110.0" text-anchor="start" dominant-baseline="central" class="b">質問のたびに</text>
+<rect x="15.0" y="125.0" width="112.0" height="42.0" rx="6" class="bx"/>
+<text x="71.0" y="146.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">質問</text>
+<line x1="129.0" y1="146.0" x2="148.0" y2="146.0" class="ln"/>
+<polygon points="148.0,146.0 139.8,149.8 139.8,142.2" class="hd"/>
+<rect x="151.0" y="125.0" width="112.0" height="42.0" rx="6" class="bx"/>
+<text x="207.0" y="146.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">埋め込み</text>
+<rect x="425.0" y="125.0" width="195.0" height="42.0" rx="6" class="ac"/>
+<text x="522.5" y="146.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">近いものを検索</text>
+<line x1="265.0" y1="146.0" x2="421.0" y2="146.0" class="ln"/>
+<polygon points="421.0,146.0 412.8,149.8 412.8,142.2" class="hd"/>
+<line x1="522.0" y1="75.0" x2="522.0" y2="121.0" class="ln"/>
+<polygon points="522.0,121.0 518.2,112.8 525.8,112.8" class="hd"/>
+<polygon points="522.0,75.0 525.8,83.2 518.2,83.2" class="hd"/>
+<rect x="425.0" y="205.0" width="195.0" height="42.0" rx="6" class="wn"/>
+<text x="522.5" y="226.0" text-anchor="middle" dominant-baseline="central" style="font-size:13px">質問＋見つけた文書</text>
+<line x1="522.0" y1="170.0" x2="522.0" y2="201.0" class="ln"/>
+<polygon points="522.0,201.0 518.2,192.8 525.8,192.8" class="hd"/>
+<line x1="421.0" y1="226.0" x2="294.0" y2="226.0" class="ln"/>
+<polygon points="294.0,226.0 302.2,222.2 302.2,229.8" class="hd"/>
+<rect x="180.0" y="205.0" width="110.0" height="42.0" rx="6" class="bx"/>
+<text x="235.0" y="226.0" text-anchor="middle" dominant-baseline="central" class="b">LLM</text>
+<line x1="177.0" y1="226.0" x2="131.0" y2="226.0" class="ln"/>
+<polygon points="131.0,226.0 139.2,222.2 139.2,229.8" class="hd"/>
+<rect x="15.0" y="205.0" width="112.0" height="42.0" rx="6" class="ac"/>
+<text x="71.0" y="218.2" text-anchor="middle" dominant-baseline="central" style="font-size:12px">根拠つき</text>
+<text x="71.0" y="233.8" text-anchor="middle" dominant-baseline="central" style="font-size:12px">の回答</text>
+</svg>

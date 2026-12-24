@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 215" style="max-width:640px">
+<rect x="15.0" y="70.0" width="150.0" height="60.0" rx="6" class="ac"/>
+<text x="90.0" y="92.0" text-anchor="middle" dominant-baseline="central" class="b">管理装置</text>
+<text x="90.0" y="111.0" text-anchor="middle" dominant-baseline="central" class="s">マネージャ</text>
+<rect x="440.0" y="70.0" width="185.0" height="60.0" rx="6" class="bx"/>
+<text x="532.5" y="92.0" text-anchor="middle" dominant-baseline="central" class="b">ルータ・スイッチ</text>
+<text x="532.5" y="111.0" text-anchor="middle" dominant-baseline="central" class="s">エージェント（MIBを持つ）</text>
+<line x1="168.0" y1="82.0" x2="436.0" y2="82.0" class="ln"/>
+<polygon points="436.0,82.0 427.8,85.8 427.8,78.2" class="hd"/>
+<text x="302.0" y="72.0" text-anchor="middle" dominant-baseline="central" class="s">ポーリング：今の状態は？</text>
+<line x1="436.0" y1="97.0" x2="168.0" y2="97.0" class="ln"/>
+<polygon points="168.0,97.0 176.2,93.2 176.2,100.8" class="hd"/>
+<text x="302.0" y="107.0" text-anchor="middle" dominant-baseline="central" class="s">通信量・CPU・温度</text>
+<line x1="436.0" y1="124.0" x2="168.0" y2="124.0" class="ln rd"/>
+<polygon points="168.0,124.0 176.2,120.2 176.2,127.8" class="hd rd"/>
+<text x="302.0" y="137.0" text-anchor="middle" dominant-baseline="central" class="r">トラップ：異常です！</text>
+<text x="320.0" y="185.0" text-anchor="middle" dominant-baseline="central" class="s">ふだんは聞きに行き、急ぎの異常は機器のほうから知らせる</text>
+</svg>

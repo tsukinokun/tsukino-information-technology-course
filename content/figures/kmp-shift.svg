@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 235" style="max-width:640px">
+<text x="60.0" y="47.0" text-anchor="middle" dominant-baseline="central" class="s">本文</text>
+<rect x="125.0" y="30.0" width="46.0" height="34.0" rx="0" class="pl"/>
+<text x="148.0" y="47.0" text-anchor="middle" dominant-baseline="central" class="m">A</text>
+<text x="148.0" y="19.0" text-anchor="middle" dominant-baseline="central" class="s">1</text>
+<rect x="171.0" y="30.0" width="46.0" height="34.0" rx="0" class="pl"/>
+<text x="194.0" y="47.0" text-anchor="middle" dominant-baseline="central" class="m">B</text>
+<text x="194.0" y="19.0" text-anchor="middle" dominant-baseline="central" class="s">2</text>
+<rect x="217.0" y="30.0" width="46.0" height="34.0" rx="0" class="pl"/>
+<text x="240.0" y="47.0" text-anchor="middle" dominant-baseline="central" class="m">A</text>
+<text x="240.0" y="19.0" text-anchor="middle" dominant-baseline="central" class="s">3</text>
+<rect x="263.0" y="30.0" width="46.0" height="34.0" rx="0" class="pl"/>
+<text x="286.0" y="47.0" text-anchor="middle" dominant-baseline="central" class="m">B</text>
+<text x="286.0" y="19.0" text-anchor="middle" dominant-baseline="central" class="s">4</text>
+<rect x="309.0" y="30.0" width="46.0" height="34.0" rx="0" class="pl"/>
+<text x="332.0" y="47.0" text-anchor="middle" dominant-baseline="central" class="m">D</text>
+<text x="332.0" y="19.0" text-anchor="middle" dominant-baseline="central" class="s">5</text>
+<rect x="355.0" y="30.0" width="46.0" height="34.0" rx="0" class="pl"/>
+<text x="378.0" y="47.0" text-anchor="middle" dominant-baseline="central" class="m">A</text>
+<text x="378.0" y="19.0" text-anchor="middle" dominant-baseline="central" class="s">6</text>
+<rect x="401.0" y="30.0" width="46.0" height="34.0" rx="0" class="pl"/>
+<text x="424.0" y="47.0" text-anchor="middle" dominant-baseline="central" class="m">B</text>
+<text x="424.0" y="19.0" text-anchor="middle" dominant-baseline="central" class="s">7</text>
+<rect x="447.0" y="30.0" width="46.0" height="34.0" rx="0" class="pl"/>
+<text x="470.0" y="47.0" text-anchor="middle" dominant-baseline="central" class="m">A</text>
+<text x="470.0" y="19.0" text-anchor="middle" dominant-baseline="central" class="s">8</text>
+<rect x="493.0" y="30.0" width="46.0" height="34.0" rx="0" class="pl"/>
+<text x="516.0" y="47.0" text-anchor="middle" dominant-baseline="central" class="m">B</text>
+<text x="516.0" y="19.0" text-anchor="middle" dominant-baseline="central" class="s">9</text>
+<rect x="539.0" y="30.0" width="46.0" height="34.0" rx="0" class="pl"/>
+<text x="562.0" y="47.0" text-anchor="middle" dominant-baseline="central" class="m">C</text>
+<text x="562.0" y="19.0" text-anchor="middle" dominant-baseline="central" class="s">10</text>
+<text x="60.0" y="107.0" text-anchor="middle" dominant-baseline="central" class="s">比べる</text>
+<rect x="125.0" y="90.0" width="46.0" height="34.0" rx="0" class="ac"/>
+<text x="148.0" y="107.0" text-anchor="middle" dominant-baseline="central" class="m">A</text>
+<rect x="171.0" y="90.0" width="46.0" height="34.0" rx="0" class="ac"/>
+<text x="194.0" y="107.0" text-anchor="middle" dominant-baseline="central" class="m">B</text>
+<rect x="217.0" y="90.0" width="46.0" height="34.0" rx="0" class="ac"/>
+<text x="240.0" y="107.0" text-anchor="middle" dominant-baseline="central" class="m">A</text>
+<rect x="263.0" y="90.0" width="46.0" height="34.0" rx="0" class="ac"/>
+<text x="286.0" y="107.0" text-anchor="middle" dominant-baseline="central" class="m">B</text>
+<rect x="309.0" y="90.0" width="46.0" height="34.0" rx="0" class="ng"/>
+<text x="332.0" y="107.0" text-anchor="middle" dominant-baseline="central" class="m">C</text>
+<text x="490.0" y="107.0" text-anchor="middle" dominant-baseline="central" class="r" style="font-size:12px">5文字目で不一致</text>
+<text x="60.0" y="167.0" text-anchor="middle" dominant-baseline="central" class="s">ずらす</text>
+<rect x="217.0" y="150.0" width="46.0" height="34.0" rx="0" class="wn"/>
+<text x="240.0" y="167.0" text-anchor="middle" dominant-baseline="central" class="m">A</text>
+<rect x="263.0" y="150.0" width="46.0" height="34.0" rx="0" class="wn"/>
+<text x="286.0" y="167.0" text-anchor="middle" dominant-baseline="central" class="m">B</text>
+<rect x="309.0" y="150.0" width="46.0" height="34.0" rx="0" class="pl"/>
+<text x="332.0" y="167.0" text-anchor="middle" dominant-baseline="central" class="m">A</text>
+<rect x="355.0" y="150.0" width="46.0" height="34.0" rx="0" class="pl"/>
+<text x="378.0" y="167.0" text-anchor="middle" dominant-baseline="central" class="m">B</text>
+<rect x="401.0" y="150.0" width="46.0" height="34.0" rx="0" class="pl"/>
+<text x="424.0" y="167.0" text-anchor="middle" dominant-baseline="central" class="m">C</text>
+<text x="520.0" y="167.0" text-anchor="middle" dominant-baseline="central" class="g" style="font-size:12px">2つずらす</text>
+<text x="320.0" y="212.0" text-anchor="middle" dominant-baseline="central" class="s">黄色の AB は一致しているとわかっているので、比べ直さない</text>
+</svg>
